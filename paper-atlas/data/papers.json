@@ -103,7 +103,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.34128",
-          "verified_at": "2026-11-28T22:42:29+08:00"
+          "verified_at": "2026-11-29T12:27:46+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -118,7 +118,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.34128",
-          "verified_at": "2026-11-28T22:42:51+08:00"
+          "verified_at": "2026-11-29T12:28:14+08:00"
         }
       ],
       "review_status": "included",
@@ -262,12 +262,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.29276",
-          "verified_at": "2026-11-28T22:42:57+08:00"
+          "verified_at": "2026-11-29T12:28:24+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.29276",
-          "verified_at": "2026-11-28T22:42:31+08:00"
+          "verified_at": "2026-11-29T12:27:48+08:00"
         }
       ],
       "review_status": "included",
@@ -366,12 +366,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.29600",
-          "verified_at": "2026-11-28T22:42:57+08:00"
+          "verified_at": "2026-11-29T12:28:24+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.29600",
-          "verified_at": "2026-11-28T22:42:31+08:00"
+          "verified_at": "2026-11-29T12:27:48+08:00"
         }
       ],
       "review_status": "acceptance-confirmed",
@@ -448,12 +448,12 @@
       "source_url": "https://doi.org/10.1177/02783649261504458",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261504458",
       "evidence_url": "https://api.crossref.org/works/10.1177%2F02783649261504458",
-      "verified_at": "2026-11-28T13:26:34+08:00",
+      "verified_at": "2026-11-29T12:29:40+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261504458",
-          "verified_at": "2026-11-28T13:26:34+08:00"
+          "verified_at": "2026-11-29T12:29:40+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -507,7 +507,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.26516",
-          "verified_at": "2026-11-28T22:43:04+08:00"
+          "verified_at": "2026-11-29T12:28:35+08:00"
         }
       ],
       "review_status": "acceptance-confirmed",
@@ -518,7 +518,6 @@
       "year": 2026,
       "summary_status": "pending",
       "venue_track": "Main Conference",
-      "publication_date_note": "",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-20T00:00:00-05:00",
       "arxiv_subjects": [
@@ -527,6 +526,7 @@
       "earliest_known_date": "2026-11-19",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-20T12:47:46+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -574,7 +574,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.23754",
-          "verified_at": "2026-11-28T22:43:04+08:00"
+          "verified_at": "2026-11-29T12:28:35+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -590,7 +590,6 @@
       "year": 2026,
       "summary_status": "pending",
       "venue_track": "Main Conference",
-      "publication_date_note": "",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-19T00:00:00-05:00",
       "arxiv_subjects": [
@@ -599,6 +598,7 @@
       "earliest_known_date": "2026-11-18",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-18T13:02:19+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -690,22 +690,19 @@
         "Yunzhong Hou",
         "Chi Liu"
       ],
-      "year": 2026,
       "published": "2026-11-12",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "uav-navigation"
       ],
       "abstract": "Vision language navigation (VLN) is very challenging for Unmanned Aerial Vehicles (UAVs) since small errors in 3D motion prediction can lead to navigation errors and collisions. Unable to fathom execution outcomes in 3D environments, existing methods often struggle to predict accurate navigation waypoints from language instructions. To solve this, we introduce the Prototypical Visual Imagination framework, shortened as ProtoVis-Nav, which forces the model to imagine an outcome-associated local visual representation for the intended next UAV movement. Specifically, we predict feature prototypes and use their linear combination to estimate the visual feature of the target region. In this manner, the VLN model first imagines the local visual representation of the next intended location, and then uses predicted prototypes as context for generating the final action, promoting alignment between visual context and waypoint outputs. Extensive experiments demonstrate the effectiveness of the ProtoVis-Nav framework and show substantial improvements over existing baselines.",
-      "summary_status": "reviewed",
+      "arxiv_id": "2611.17330",
+      "doi": "10.48550/arxiv.2611.17330",
       "source_url": "https://neurips.cc/virtual/2026/poster/149783",
+      "pdf_url": "https://arxiv.org/pdf/2611.17330",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149783",
       "verified_at": "2026-11-28T22:43:57+08:00",
-      "review_status": "included",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -741,7 +738,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.17330",
-          "verified_at": "2026-11-28T13:24:56+08:00"
+          "verified_at": "2026-11-29T12:27:53+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -759,10 +756,9 @@
           "verified_at": "2026-11-28T13:26:18+08:00"
         }
       ],
-      "id": "paper-fa91ba4ed65b608d",
-      "arxiv_id": "2611.17330",
-      "doi": "10.48550/arxiv.2611.17330",
-      "pdf_url": "https://arxiv.org/pdf/2611.17330",
+      "review_status": "included",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-13T08:49:59Z",
       "registry_updated_at": "2026-11-13T08:50:00Z",
       "registry_registered_at": "2026-11-13T08:50:00Z",
@@ -790,6 +786,10 @@
           "dateInformation": "v1"
         }
       ],
+      "id": "paper-fa91ba4ed65b608d",
+      "year": 2026,
+      "summary_status": "reviewed",
+      "venue_track": "Main Conference",
       "arxiv_updated_at": "2026-11-12T18:59:49Z",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-13T00:00:00-05:00",
@@ -834,22 +834,18 @@
         "Chuanxia Zheng",
         "Andrea Vedaldi"
       ],
-      "year": 2026,
       "published": "2026-11-11",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing"
       ],
       "abstract": "We study how to repurpose video diffusion models (VDMs), pretrained on millions of videos, for dense 3D point tracking, where training data is scarce. Doing so is non-trivial, as it requires representing 3D tracks as video-like signals that may lie outside the natural-video distribution on which the VDM was trained. We thus systematically assess the effectiveness of two such video representations. The first, Residual 3D Tracking Video (RTV), encodes per-pixel 3D offsets relative to a query frame and allows recovery of 3D trajectories directly from the generated video. The second, Normalized Coordinate Map Video (NCMV), labels each pixel with a canonical coordinate invariant through time. This is closer to a natural video and easier for the VDM to learn, but requires additional post-processing with an off-the-shelf 2D tracker to recover 3D tracks. RTV tracks more accurately, while NCMV shows that a VDM can generate dense correspondence as a video. We instantiate both representations with LoRA adaptation of a frozen Wan backbone, conditioned on point maps from an off-the-shelf 3D reconstructor as a geometric scaffold. Trained with a single dynamic 3D tracking dataset, Track4D achieves competitive zero-shot tracking on four real and synthetic benchmarks. A regression readout that bypasses the video VAE and uses additional training data brings further improvement, demonstrating the potential of this direction for dense 3D tracking. We hope our analysis will inspire future work that leverages VDM priors for dense 3D tracking and 4D reconstruction. More details can be found on our project page: https://nirvanalan.github.io/projects/track4d",
-      "summary_status": "generated",
+      "arxiv_id": "2611.15287",
       "source_url": "https://neurips.cc/virtual/2026/poster/155695",
+      "pdf_url": "https://arxiv.org/pdf/2611.15287",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155695",
       "verified_at": "2026-11-28T22:43:56+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -864,7 +860,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.15287",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -872,11 +868,14 @@
           "verified_at": "2026-11-14T11:56:36+08:00"
         }
       ],
-      "id": "paper-105ed17d862243ee",
-      "arxiv_id": "2611.15287",
-      "pdf_url": "https://arxiv.org/pdf/2611.15287",
+      "review_status": "acceptance-confirmed",
       "author_comment": "NeurIPS 2026. Project page: https://nirvanalan.github.io/projects/track4d",
       "arxiv_updated_at": "2026-11-11T10:24:21Z",
+      "publication_date_basis": "arxiv-api-published",
+      "id": "paper-105ed17d862243ee",
+      "year": 2026,
+      "summary_status": "generated",
+      "venue_track": "Main Conference",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-13T00:00:00-05:00",
       "arxiv_subjects": [
@@ -888,6 +887,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T14:08:40+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -926,12 +926,12 @@
       "source_url": "https://doi.org/10.1177/02783649261480153",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261480153",
       "evidence_url": "https://api.crossref.org/works/10.1177%2F02783649261480153",
-      "verified_at": "2026-11-28T13:26:34+08:00",
+      "verified_at": "2026-11-29T12:29:40+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261480153",
-          "verified_at": "2026-11-28T13:26:34+08:00"
+          "verified_at": "2026-11-29T12:29:40+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -955,27 +955,24 @@
         "Ayush Tewari",
         "Yilun Du"
       ],
-      "year": 2026,
       "published": "2026-11-10",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "visual-localization"
       ],
       "abstract": "Understanding 4D scenes is a core challenge in visual intelligence, requiring models to jointly capture scene geometry, appearance, and dynamics from partial observations. However, existing approaches are subdivided into feedforward models for direct geometric prediction, and generative models for visual synthesis. We introduce UGG, a unified framework for 4D scene understanding that jointly models RGB video and geometric representations such as depth and camera pose. By assigning different noise levels across modalities and time, UGG formulates visual generation and geometric prediction as conditional completion within a single generative model. This flexible formulation enables the model to learn from diverse, heterogeneous datasets with different subsets of geometric and visual annotations. Furthermore, our generative formulation enables inference-time search over multiple plausible scene hypotheses, using geometric evidence extracted from observed RGB frames to improve geometric prediction without ground truth geometry. We demonstrate UGG's effectiveness over non-unified baselines across camera-controlled video generation, depth estimation, and camera pose prediction, including in challenging sparse observation settings. Code and visualizations are available at [ugg-model.github.io](https://ugg-model.github.io/).",
-      "summary_status": "generated",
+      "arxiv_id": "2611.14440",
+      "doi": "10.48550/arxiv.2611.14440",
       "source_url": "https://neurips.cc/virtual/2026/poster/155625",
+      "pdf_url": "https://arxiv.org/pdf/2611.14440",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155625",
       "verified_at": "2026-11-28T22:43:57+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.14440",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -995,7 +992,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.14440",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         },
         {
           "name": "NeurIPS official accepted programme",
@@ -1008,10 +1005,9 @@
           "verified_at": "2026-11-28T22:43:57+08:00"
         }
       ],
-      "id": "paper-009a14fe453a7728",
-      "arxiv_id": "2611.14440",
-      "doi": "10.48550/arxiv.2611.14440",
-      "pdf_url": "https://arxiv.org/pdf/2611.14440",
+      "review_status": "acceptance-confirmed",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-11T05:29:49Z",
       "registry_updated_at": "2026-11-11T05:29:50Z",
       "registry_registered_at": "2026-11-11T05:29:50Z",
@@ -1040,7 +1036,11 @@
         }
       ],
       "author_comment": "Accepted at NeurIPS 2026. 31 pages, 7 figures, 6 tables. Project page: https://ugg-model.github.io/",
+      "id": "paper-009a14fe453a7728",
+      "year": 2026,
+      "summary_status": "generated",
       "arxiv_updated_at": "2026-11-10T18:11:40Z",
+      "venue_track": "Main Conference",
       "earliest_known_date": "2026-11-10",
       "summary_zh": "研究动机在于4D场景理解需联合捕捉几何、外观与动态，但现有方法割裂为直接几何预测的前馈模型与视觉合成的生成模型。核心方法是提出统一生成-预测框架，用单一联合生成模型共同建模RGB视频与深度、相机位姿等几何表示，从而能从异质且标注不全的数据集学习，并支持以任意输入子集为条件，实现跨模态生成、几何预测与基于部分观测的未来场景推断，还可在测试时搜索多种候选场景补全以改进稀疏观测下的几何预测。",
       "summary_generated_at": "2026-10-28T14:08:27+08:00",
@@ -1141,22 +1141,19 @@
         "Ryan Swindle",
         "Justin Fletcher"
       ],
-      "year": 2026,
       "published": "2026-11-10",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing"
       ],
       "abstract": "Open-weight Vision-Language Models (VLMs) score 85-94% on existing spatial benchmarks (BLINK Spatial, What's Up CLEVR) yet collapse to chance on simple geometric questions when object, scene, and texture priors are stripped away. We introduce and open-source Sophon, a procedurally generated diagnostic of paired colored point-cloud stimuli across three coordinate systems (1D linear, 2D Cartesian, 2D polar) and four question types (binary, categorical, comparative, quantitative). Across four open architectures (LLaVA-NeXT, LLaVA-OneVision, Qwen2.5-VL, Idefics3), accuracy clusters at 47-52% while frontier models (Opus 4.6, Gemini 2.5 Pro, GPT-5.4) clear 77-83% and humans reach 84-94%. We use linear probes and low-rank adaptation (LoRA) to trace the open-weight failures end-to-end. Probes of the vision encoder (ViT) and language decoder (LLM) recover Sophon spatial information at 83-85% and 80-86% accuracy, respectively, and the language tower's reasoning circuit answers text-only controls (point clouds as sets of coordinates) at +40 pp over visual stimuli. Language tower per-layer attention attribution localizes visual integration to mid-stack layers. Yet, at readout, models elevate the correct answer-set tokens but select among them randomly. We localize the mechanism by tuning individual and grouped components across every architecture's stack, including the vision tower (ViT workspace and reader), the projector, and the language tower (LLM workspace and reader). These experiments demonstrate that this mid-stack workspace holds circuitry capable of organizing the spatial signal so that the frozen reader can decode it. LoRA fine-tuning adjusts that circuitry such that 7B-class VLMs answer Sophon spatial reasoning questions at frontier aggregate accuracy. This work suggests that these models do not have a capability gap for spatial reasoning, but instead suffer from a routing bottleneck that targeted fine-tuning repairs.",
-      "summary_status": "pending",
+      "arxiv_id": "2611.14838",
+      "doi": "10.48550/arxiv.2611.14838",
       "source_url": "https://neurips.cc/virtual/2026/poster/153057",
+      "pdf_url": "https://arxiv.org/pdf/2611.14838",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153057",
       "verified_at": "2026-11-28T22:43:57+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -1171,12 +1168,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.14838",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.14838",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1189,10 +1186,9 @@
           "verified_at": "2026-11-14T11:56:43+08:00"
         }
       ],
-      "id": "paper-39b75434cd4a22c2",
-      "arxiv_id": "2611.14838",
-      "doi": "10.48550/arxiv.2611.14838",
-      "pdf_url": "https://arxiv.org/pdf/2611.14838",
+      "review_status": "acceptance-confirmed",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-13T07:44:55Z",
       "registry_updated_at": "2026-11-13T07:44:56Z",
       "registry_registered_at": "2026-11-13T07:44:56Z",
@@ -1221,7 +1217,11 @@
         }
       ],
       "author_comment": "NeurIPS 2026 (Evaluations & Datasets Track). 10 page main text, 44 pages total. Code and data: https://github.com/zgazak/sophon",
+      "id": "paper-39b75434cd4a22c2",
+      "year": 2026,
+      "summary_status": "pending",
       "arxiv_updated_at": "2026-11-10T23:40:14Z",
+      "venue_track": "Main Conference",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-13T00:00:00-05:00",
       "arxiv_subjects": [
@@ -1256,22 +1256,19 @@
         "Abhinav Valada",
         "Bin Yang"
       ],
-      "year": 2026,
       "published": "2026-11-09",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing"
       ],
       "abstract": "Raw radar spectra are widely viewed as too cluttered and noisy to support direct representation learning. This has led to handcrafted reductions, sparse point clouds, or compact Doppler descriptors as the default preprocessing step in radar perception. In this work, we challenge this assumption and argue that the main limitation is not the raw spectral representation itself, but rather the absence of a learning objective capable of separating the structured signal from noise. Handcrafted reductions partially address this problem, but they impose rigid assumptions about what counts as signal, discarding weak but informative structure while retaining artifacts that match the reduction model. Once such information is removed, supervised learning cannot recover it or question what was preserved. We propose a principled alternative: structure is the component of the radar spectrum that remains reconstructable under localized corruption, while noise is the component that does not. This perspective makes self-supervised masked modeling a natural learning paradigm for dense radar spectra, without imposing a predefined signal–noise separation. We instantiate it with Leakage-aware Spectral MAE, a masked autoencoding framework for raw radar cubes that incorporates a corruption strategy inspired by the cross-bin energy spreading caused by spectral leakage. We also show that Doppler organization is crucial: treating Doppler as a primary spatial dimension, using an x-y-D representation with height encoded as features, substantially outperforms naive channel stacking and is essential for exploiting dense 4D spectra. Without any handcrafted reductions, our approach consistently outperforms state-of-the-art radar-based detectors and point-cloud-based self-supervised learning (SSL) counterparts. These results establish raw radar spectra as a highly effective representation for 3D perception when paired with an appropriate pretraining objective.",
-      "summary_status": "generated",
+      "arxiv_id": "2611.12334",
+      "doi": "10.48550/arxiv.2611.12334",
       "source_url": "https://neurips.cc/virtual/2026/poster/154355",
+      "pdf_url": "https://arxiv.org/pdf/2611.12334",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154355",
       "verified_at": "2026-11-28T22:43:56+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -1286,7 +1283,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.12334",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1306,13 +1303,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.12334",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         }
       ],
-      "id": "paper-81864270a35f040f",
-      "arxiv_id": "2611.12334",
-      "doi": "10.48550/arxiv.2611.12334",
-      "pdf_url": "https://arxiv.org/pdf/2611.12334",
+      "review_status": "acceptance-confirmed",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:37:01Z",
       "registry_updated_at": "2026-11-10T09:37:02Z",
       "registry_registered_at": "2026-11-10T09:37:02Z",
@@ -1341,7 +1337,11 @@
         }
       ],
       "author_comment": "19 pages, 5 figures, 18 tables. Accepted at NeurIPS 2026. Miao Zhang and Mohamed Abdelsamad contributed equally",
+      "id": "paper-81864270a35f040f",
+      "year": 2026,
+      "summary_status": "generated",
       "arxiv_updated_at": "2026-11-09T12:54:27Z",
+      "venue_track": "Main Conference",
       "rss_announce_type": "cross",
       "rss_announced_at": "2026-11-10T00:00:00-05:00",
       "arxiv_subjects": [
@@ -1388,12 +1388,12 @@
       "source_url": "https://arxiv.org/abs/2611.12072",
       "pdf_url": "https://arxiv.org/pdf/2611.12072",
       "evidence_url": "https://arxiv.org/abs/2611.12072",
-      "verified_at": "2026-11-28T13:26:10+08:00",
+      "verified_at": "2026-11-29T12:28:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.12072",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1403,11 +1403,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.12072",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         }
       ],
       "review_status": "acceptance-claimed",
       "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:30:17Z",
       "registry_updated_at": "2026-11-10T09:30:18Z",
       "registry_registered_at": "2026-11-10T09:30:18Z",
@@ -1447,7 +1448,6 @@
       "earliest_known_date": "2026-11-09",
       "catalogue_year": 2026,
       "arxiv_updated_at": "2026-11-09T08:44:36Z",
-      "publication_date_note": "",
       "accepted_venue": "IROS",
       "accepted_year": 2026,
       "acceptance_basis": "author_claim",
@@ -1467,28 +1467,25 @@
         "Kenneth Yang",
         "Frank Wang"
       ],
-      "year": 2026,
       "published": "2026-11-09",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing",
         "visual-localization"
       ],
       "abstract": "Streaming 3D reconstruction with recurrent states enables long-video scene understanding under bounded memory, but turns reconstruction into a state-evolution problem: each incoming frame updates a compact scene memory on which all subsequent predictions depend, so unreliable updates overwrite historical context and accumulate into long-horizon geometric drift. We analyze CUT3R-style recurrent updates through a direction--magnitude decomposition, in which the magnitude sets the update gain, i.e., how strongly an observation is written into the state, and the direction encodes the geometric intent, i.e., where the update drives the state. This decomposition provides a unified view of CUT3R and its variants, revealing that existing training-free extensions perform magnitude-only control: they can attenuate an unreliable update but cannot correct its direction. We propose HIST3R, a training-free framework built on CUT3R that controls both components using history. HIST3R rectifies the update direction using locally consistent historical states, and modulates the update magnitude according to the visual discrepancy between the current observation and its history, suppressing redundant updates while preserving complementary evidence. Across camera pose estimation, 3D reconstruction, and video depth estimation, HIST3R consistently improves long-horizon performance while retaining the memory footprint and inference speed of CUT3R. With 1000 input frames, it reduces ATE by 23.87\\% on ScanNet and 33.65\\% on TUM-Dynamics relative to the strongest competing method; with 500 frames, it improves median reconstruction accuracy over the strongest CUT3R-based variant by 56.52\\% on 7-Scenes and 33.96\\% on NRGBD.",
-      "summary_status": "reviewed",
+      "arxiv_id": "2611.12011",
+      "doi": "10.48550/arxiv.2611.12011",
       "source_url": "https://neurips.cc/virtual/2026/poster/155909",
+      "pdf_url": "https://arxiv.org/pdf/2611.12011",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155909",
       "verified_at": "2026-11-28T22:43:57+08:00",
-      "review_status": "included",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.12011",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1498,7 +1495,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.12011",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         },
         {
           "name": "NeurIPS official accepted programme",
@@ -1531,10 +1528,9 @@
           "source_group": "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"
         }
       ],
-      "id": "paper-e3ac4f2ca7b79097",
-      "arxiv_id": "2611.12011",
-      "doi": "10.48550/arxiv.2611.12011",
-      "pdf_url": "https://arxiv.org/pdf/2611.12011",
+      "review_status": "included",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:28:39Z",
       "registry_updated_at": "2026-11-10T09:28:40Z",
       "registry_registered_at": "2026-11-10T09:28:40Z",
@@ -1563,7 +1559,11 @@
         }
       ],
       "author_comment": "Accepted at NeurIPS 2026. Project page: https://kennethyangg.github.io/HIST3R/",
+      "id": "paper-e3ac4f2ca7b79097",
+      "year": 2026,
+      "summary_status": "reviewed",
       "arxiv_updated_at": "2026-11-09T07:50:03Z",
+      "venue_track": "Main Conference",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-10T00:00:00-05:00",
       "arxiv_subjects": [
@@ -1623,7 +1623,7 @@
       "source_url": "https://arxiv.org/abs/2611.11697",
       "pdf_url": "https://arxiv.org/pdf/2611.11697",
       "evidence_url": "https://arxiv.org/abs/2611.11697",
-      "verified_at": "2026-11-28T13:26:10+08:00",
+      "verified_at": "2026-11-29T12:28:55+08:00",
       "source_records": [
         {
           "name": "arXiv RSS",
@@ -1638,7 +1638,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.11697",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         }
       ],
       "review_status": "acceptance-claimed",
@@ -1709,7 +1709,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.11334",
-          "verified_at": "2026-11-28T22:42:31+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1719,7 +1719,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.11334",
-          "verified_at": "2026-11-28T22:42:57+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         }
       ],
       "review_status": "acceptance-confirmed",
@@ -1787,22 +1787,19 @@
         "Zixuan Hu",
         "LINGYU DUAN"
       ],
-      "year": 2026,
       "published": "2026-11-06",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing"
       ],
       "abstract": "LiDAR-based 3D Object Detection (L3OD) is a fundamental 3D perception task, yet its performance is often compromised by domain shifts arising from diverse sensor configurations and environmental conditions. Existing Test-Time Adaptation (TTA) methods primarily leverage self-supervision in the spatial domain, yet they frequently confound semantic content with domain style due to the sparse, non-Euclidean nature of point clouds. To overcome this limitation, we propose FIND (Frequency INvariance Disentanglement), a novel TTA framework that precisely disentangles domain-invariant content from domain-specific interference within the frequency domain. Our methodology utilizes B-Spline fitting to construct locally adaptive filters integrated into a dual-stream architecture: an Invariant Stream extracts robust features to guide pseudo-labeling, while a Specific Stream enforces consistency against domain perturbations. By combining invariance-driven alignment with stability-guided regularization, our approach dynamically extracts robust domain-invariant features while suppressing domain-specific interference. Extensive experiments on cross-dataset adaptation and robust corruption benchmarks demonstrate that FIND significantly outperforms state-of-the-art methods. The source code is publicly available at https://github.com/llldx03/FIND.",
-      "summary_status": "reviewed",
+      "arxiv_id": "2611.09170",
+      "doi": "10.48550/arxiv.2611.09170",
       "source_url": "https://neurips.cc/virtual/2026/poster/155504",
+      "pdf_url": "https://arxiv.org/pdf/2611.09170",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155504",
       "verified_at": "2026-11-28T22:43:56+08:00",
-      "review_status": "included",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS 2026 official poster",
@@ -1833,12 +1830,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.09170",
-          "verified_at": "2026-11-28T13:26:10+08:00"
+          "verified_at": "2026-11-29T12:28:55+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.09170",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1846,10 +1843,9 @@
           "verified_at": "2026-11-10T13:05:06+08:00"
         }
       ],
-      "id": "paper-4d88489ba51c5605",
-      "arxiv_id": "2611.09170",
-      "doi": "10.48550/arxiv.2611.09170",
-      "pdf_url": "https://arxiv.org/pdf/2611.09170",
+      "review_status": "included",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-09T05:00:57Z",
       "registry_updated_at": "2026-11-09T05:00:58Z",
       "registry_registered_at": "2026-11-09T05:00:58Z",
@@ -1878,7 +1874,11 @@
         }
       ],
       "author_comment": "Accepted at NeurIPS 2026",
+      "id": "paper-4d88489ba51c5605",
+      "year": 2026,
+      "summary_status": "reviewed",
       "arxiv_updated_at": "2026-11-06T08:51:47Z",
+      "venue_track": "Main Conference",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-09T00:00:00-05:00",
       "arxiv_subjects": [
@@ -1940,12 +1940,12 @@
       "source_url": "https://doi.org/10.1177/02783649261495584",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261495584",
       "evidence_url": "https://api.crossref.org/works/10.1177%2F02783649261495584",
-      "verified_at": "2026-11-28T13:26:34+08:00",
+      "verified_at": "2026-11-29T12:29:40+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261495584",
-          "verified_at": "2026-11-28T13:26:34+08:00"
+          "verified_at": "2026-11-29T12:29:40+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -1964,24 +1964,21 @@
         "David G Shatwell",
         "Mubarak Shah"
       ],
-      "year": 2026,
       "published": "2026-11-05",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "官方海报目录（轨道待核验）",
       "categories": [
         "place-recognition",
         "point-processing",
         "visual-localization"
       ],
       "abstract": "Georeferenced 3D reconstruction from ground images requires recovering not only the local scene geometry, but also localizing every camera center and 3D point in a geographic coordinate frame. Existing cross-view geo-localization methods are able to estimate the GPS coordinate of a single ground camera, but do not reconstruct dense 3D geometry, while recent feed-forward multi-view 3D reconstruction models predict point maps and camera poses only in a local coordinate frame. We introduce X-VGGT, a feed-forward cross-view geometry transformer that unifies these tasks by jointly processing a set of ground-level images and a georeferenced satellite image to predict ground-view camera poses, dense 3D point maps, and a scene-level transform parameterized by gravity, scale, yaw and translation. This transform projects the local reconstruction into the satellite plane, resulting in the geo-registration of all ground images with the georeferenced satellite image. We further propose an evaluation protocol for this joint task and show that, across multiple cross-view datasets, X-VGGT produces accurate georeferenced reconstructions and outperforms prior cross-view geo-localization and multi-view 3D reconstruction models.",
-      "summary_status": "reviewed",
+      "arxiv_id": "2611.07575",
+      "doi": "10.48550/arxiv.2611.07575",
       "source_url": "https://neurips.cc/virtual/2026/poster/150592",
+      "pdf_url": "https://arxiv.org/pdf/2611.07575",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150592",
       "verified_at": "2026-11-28T22:43:57+08:00",
-      "review_status": "included",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -2008,12 +2005,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.07575",
-          "verified_at": "2026-11-28T13:26:04+08:00"
+          "verified_at": "2026-11-29T12:28:45+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.07575",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2021,10 +2018,9 @@
           "verified_at": "2026-11-07T11:39:05+08:00"
         }
       ],
-      "id": "paper-9f6e6e25d1cb3503",
-      "arxiv_id": "2611.07575",
-      "doi": "10.48550/arxiv.2611.07575",
-      "pdf_url": "https://arxiv.org/pdf/2611.07575",
+      "review_status": "included",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-06T05:12:30Z",
       "registry_updated_at": "2026-11-06T05:12:31Z",
       "registry_registered_at": "2026-11-06T05:12:31Z",
@@ -2053,7 +2049,11 @@
         }
       ],
       "author_comment": "Accepted in NeurIPS 2026",
+      "id": "paper-9f6e6e25d1cb3503",
+      "year": 2026,
+      "summary_status": "reviewed",
       "arxiv_updated_at": "2026-11-05T07:26:29Z",
+      "venue_track": "官方海报目录（轨道待核验）",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-06T00:00:00-05:00",
       "arxiv_subjects": [
@@ -2160,32 +2160,29 @@
         "Roman Pflugfelder",
         "Daniel Cremers"
       ],
-      "year": 2026,
       "published": "2026-11-05",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Evaluations and Datasets",
       "categories": [
         "uav-navigation"
       ],
       "abstract": "Optical flow is an important cue for drone analysis in aerial surveillance, airspace monitoring, and long-range target tracking, where motion remains informative when appearance is weak. Estimating the motion of small Unmanned Aerial Vehicles (UAVs), however, is difficult because distant targets occupy few pixels, have low contrast, and move against complex dynamic backgrounds. Standard optical-flow benchmarks emphasize large, object-centric motions and therefore do not characterize distant aerial targets well. We introduce FlyingDrones, a generated benchmark with dense ground-truth optical flow and segmentation masks derived from physically based rendering, and define resolution-normalized metrics (EPE Norm) that normalize flow by image dimensions. We evaluate 16 state-of-the-art model families (88 public checkpoints) on a motion- and size-stratified subset of 999 flow pairs at three resolutions, with bootstrap confidence intervals and a zero-flow reference. Every family recovers drone motion better than the zero-flow reference, but the gap between families widens with resolution: at $1920\\times1080$, global-matching, recurrent, transformer, and short-window temporal models separate clearly from pyramid, classical, self-supervised, lightweight, and diffusion models. Within-family checkpoint spread is comparable to or larger than between-family spread, so the training curriculum is as important as the architecture. Two complementary studies test the benchmark beyond synthetic accuracy: a ground-truth-free motion-alignment evaluation on 21 cameras of real UAV footage shows that the synthetic ranking carries a moderate, significant signal about real-world performance (Spearman $\\rho=0.63$ over 41 checkpoints) while the exact top ranks differ, and a fine-tuning study shows that 800 FlyingDrones pairs reduce held-out drone-region error by up to $37$% and improve drone localization on the real footage for all four architectures tested.",
-      "summary_status": "pending",
+      "arxiv_id": "2611.07705",
+      "doi": "10.48550/arxiv.2611.07705",
       "source_url": "https://neurips.cc/virtual/2026/poster/138996",
+      "pdf_url": "https://arxiv.org/pdf/2611.07705",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/138996",
       "verified_at": "2026-11-28T22:43:56+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.07705",
-          "verified_at": "2026-11-28T13:24:55+08:00"
+          "verified_at": "2026-11-29T12:27:52+08:00"
         },
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.07705",
-          "verified_at": "2026-11-28T13:26:04+08:00"
+          "verified_at": "2026-11-29T12:28:45+08:00"
         },
         {
           "name": "NeurIPS official accepted programme",
@@ -2198,10 +2195,9 @@
           "verified_at": "2026-11-28T22:43:56+08:00"
         }
       ],
-      "id": "paper-c29645ecf1b4af3f",
-      "arxiv_id": "2611.07705",
-      "doi": "10.48550/arxiv.2611.07705",
-      "pdf_url": "https://arxiv.org/pdf/2611.07705",
+      "review_status": "acceptance-confirmed",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-06T05:15:48Z",
       "registry_updated_at": "2026-11-06T05:15:49Z",
       "registry_registered_at": "2026-11-06T05:15:49Z",
@@ -2230,7 +2226,11 @@
         }
       ],
       "author_comment": "NeurIPS 2026, https://neurips.cc/virtual/2026/loc/sydney/poster/138996",
+      "id": "paper-c29645ecf1b4af3f",
+      "year": 2026,
+      "summary_status": "pending",
       "arxiv_updated_at": "2026-11-05T09:26:36Z",
+      "venue_track": "Evaluations and Datasets",
       "earliest_known_date": "2026-11-05",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-22T11:57:58+08:00",
@@ -2254,22 +2254,18 @@
         "Quang-Binh Nguyen",
         "Khoi Nguyen"
       ],
-      "year": 2026,
       "published": "2026-11-05",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing"
       ],
       "abstract": "Articulated 3D assets are essential for robotic simulation and training, yet their generation from casual images poses a key challenge: recovering part geometry and kinematics that remain mutually consistent. We present ArtCrafter, a novel feed-forward generative model for controllable generation of articulated 3D objects from a pair of images, one depicting the object in the rest state and the other in the open state. At the core of ArtCrafter is a DiT-based generative model that jointly produces part-level meshes for both articulation states in a single forward pass. Inspired by Slot Attention, its denoising process operates on a $1+2N$ slot layout comprising one shared base slot and $N$ paired rest/open slots, encouraging each pair to bind to the same kinematic part. To ensure geometrically consistent and disjoint part generation, we introduce Triplet Attention to enforce cross-state geometric consistency between paired rest/open slots anchored through the shared base slot, and a repulsion loss $\\mathcal{L}_{\\mathrm{rep}}$ on decoded part point clouds to prevent inter-part penetration throughout denoising. Given the resulting paired meshes, URDF joint parameters---type, axis, origin, and range---are derived analytically from the rigid transformation between each rest/open pair, providing an interpretable alternative to learned joint-parameter regression. Extensive experiments on both in-distribution and out-of-distribution datasets demonstrate that ArtCrafter outperforms existing method under the same dual-state setting in geometry quality and articulation precision, while remaining competitive with methods operating under different input settings and paradigms.",
-      "summary_status": "pending",
+      "arxiv_id": "2611.07658",
       "source_url": "https://neurips.cc/virtual/2026/poster/151536",
+      "pdf_url": "https://arxiv.org/pdf/2611.07658",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151536",
       "verified_at": "2026-11-28T22:43:57+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -2284,7 +2280,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.07658",
-          "verified_at": "2026-11-28T13:26:04+08:00"
+          "verified_at": "2026-11-29T12:28:45+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2292,11 +2288,14 @@
           "verified_at": "2026-11-07T11:39:05+08:00"
         }
       ],
-      "id": "paper-9af7e5367a81a30e",
-      "arxiv_id": "2611.07658",
-      "pdf_url": "https://arxiv.org/pdf/2611.07658",
+      "review_status": "acceptance-confirmed",
       "author_comment": "Accepted to NeurIPS 2026",
       "arxiv_updated_at": "2026-11-05T08:40:54Z",
+      "publication_date_basis": "arxiv-api-published",
+      "id": "paper-9af7e5367a81a30e",
+      "year": 2026,
+      "summary_status": "pending",
+      "venue_track": "Main Conference",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-06T00:00:00-05:00",
       "arxiv_subjects": [
@@ -2305,6 +2304,7 @@
       "earliest_known_date": "2026-11-05",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-05T21:43:00+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -2324,22 +2324,19 @@
         "Matteo Ballegeer",
         "Dries Benoit"
       ],
-      "year": 2026,
       "published": "2026-11-03",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing"
       ],
       "abstract": "Learning on boundary representations (B-reps) requires robustness to the pose of a part, since CAD models are not stored in a canonical orientation. Existing B-rep networks either operate on world-frame coordinates and normals, and thus degrade under rotation, or encode each face in a local reference frame. Local frames yield invariance, but reduce inter-face messages to scalars and discard the relative orientation of adjacent faces. We propose SO3brep, an $\\mathrm{SO}(3)$-equivariant graph neural network on the B-rep face-adjacency graph. Node features are computed in local frames and mapped into a shared frame by Wigner $D$-matrices. Clebsch--Gordan tensor products couple these features with the directions between adjacent faces, so that relative orientation is preserved throughout message passing and the output remains $\\mathrm{SE}(3)$-invariant. Across three face-segmentation and two classification benchmarks with randomly rotated test parts, SO3brep achieves the highest accuracy among the compared B-rep networks and equivariant point cloud networks, with the fewest parameters. Its advantage is largest with few labeled parts, a setting typical of industrial CAD. Code is available at https://github.com/UGent-CVAMO/so3brep.",
-      "summary_status": "pending",
+      "arxiv_id": "2611.05449",
+      "doi": "10.48550/arxiv.2611.05449",
       "source_url": "https://neurips.cc/virtual/2026/poster/148985",
+      "pdf_url": "https://arxiv.org/pdf/2611.05449",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148985",
       "verified_at": "2026-11-28T22:43:56+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -2354,12 +2351,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.05449",
-          "verified_at": "2026-11-28T13:26:04+08:00"
+          "verified_at": "2026-11-29T12:28:45+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.05449",
-          "verified_at": "2026-11-28T13:24:54+08:00"
+          "verified_at": "2026-11-29T12:27:50+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2367,10 +2364,9 @@
           "verified_at": "2026-11-06T12:02:36+08:00"
         }
       ],
-      "id": "paper-c7d235d70ec56836",
-      "arxiv_id": "2611.05449",
-      "doi": "10.48550/arxiv.2611.05449",
-      "pdf_url": "https://arxiv.org/pdf/2611.05449",
+      "review_status": "acceptance-confirmed",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-05T04:47:59Z",
       "registry_updated_at": "2026-11-05T04:48:00Z",
       "registry_registered_at": "2026-11-05T04:48:00Z",
@@ -2399,7 +2395,11 @@
         }
       ],
       "author_comment": "Accepted to NeurIPS 2026 main track",
+      "id": "paper-c7d235d70ec56836",
+      "year": 2026,
+      "summary_status": "pending",
       "arxiv_updated_at": "2026-11-03T17:51:02Z",
+      "venue_track": "Main Conference",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-05T00:00:00-05:00",
       "arxiv_subjects": [
@@ -2443,17 +2443,17 @@
       "source_url": "https://arxiv.org/abs/2611.04748",
       "pdf_url": "https://arxiv.org/pdf/2611.04748",
       "evidence_url": "https://arxiv.org/abs/2611.04748",
-      "verified_at": "2026-11-28T13:26:04+08:00",
+      "verified_at": "2026-11-29T12:28:45+08:00",
       "source_records": [
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.04748",
-          "verified_at": "2026-11-28T13:26:04+08:00"
+          "verified_at": "2026-11-29T12:28:45+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.04748",
-          "verified_at": "2026-11-28T13:24:54+08:00"
+          "verified_at": "2026-11-29T12:27:50+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2463,6 +2463,7 @@
       ],
       "review_status": "acceptance-claimed",
       "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-04T05:38:35Z",
       "registry_updated_at": "2026-11-04T05:38:36Z",
       "registry_registered_at": "2026-11-04T05:38:36Z",
@@ -2504,7 +2505,6 @@
       "arxiv_updated_at": "2026-11-10T04:03:48Z",
       "earliest_known_date": "2026-11-03",
       "catalogue_year": 2026,
-      "publication_date_note": "",
       "accepted_venue": "RA-L",
       "accepted_year": null,
       "acceptance_basis": "author_claim",
@@ -2525,22 +2525,19 @@
         "Moritz Heep",
         "Florian Bernard"
       ],
-      "year": 2026,
       "published": "2026-11-03",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "visual-localization"
       ],
       "abstract": "Estimating semantic correspondences between different object instances of similar categories in real-world images is a fundamental challenge in computer vision. While the recent progress in foundation models has significantly advanced solutions for such difficult image correspondence problems, respective methods are often insufficiently regularised. For example, common nearest-neighbour matching with foundation model features often results in noisy correspondences, which is particularly prominent when solving for dense correspondences. In this work, we tackle image matching via functional maps, which have been popularised for 3D shape matching due to their powerful spectral formalism utilising an efficient low-dimensional linear representation. However, functional maps require that domains (in our cases the rectangular image grids) are equipped with an informative and non-trivial geometry. To define a meaningful manifold structure for images, we use Galerkin's method from finite elements to derive a discrete Laplace-Beltrami operator (LBO) based on a manifold embedding of deep image features. Further, we leverage a neural adjoint map that allows to represent non-linear mappings. We demonstrate that our method sets the new state of the art among zero-shot image correspondence methods on multiple dense correspondence benchmarks of real-world images. Our code is publicly available: https://github.com/NafieAmrani/NAMI",
-      "summary_status": "pending",
+      "arxiv_id": "2611.05083",
+      "doi": "10.48550/arxiv.2611.05083",
       "source_url": "https://neurips.cc/virtual/2026/poster/149523",
+      "pdf_url": "https://arxiv.org/pdf/2611.05083",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149523",
       "verified_at": "2026-11-28T22:43:57+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -2560,7 +2557,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.05083",
-          "verified_at": "2026-11-28T13:24:54+08:00"
+          "verified_at": "2026-11-29T12:27:50+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2570,13 +2567,12 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.05083",
-          "verified_at": "2026-11-28T13:26:04+08:00"
+          "verified_at": "2026-11-29T12:28:45+08:00"
         }
       ],
-      "id": "paper-2464f90afcd001e3",
-      "arxiv_id": "2611.05083",
-      "doi": "10.48550/arxiv.2611.05083",
-      "pdf_url": "https://arxiv.org/pdf/2611.05083",
+      "review_status": "acceptance-confirmed",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-04T05:47:00Z",
       "registry_updated_at": "2026-11-04T05:47:01Z",
       "registry_registered_at": "2026-11-04T05:47:01Z",
@@ -2605,7 +2601,11 @@
         }
       ],
       "author_comment": "10 pages main paper, 12 pages appendix",
+      "id": "paper-2464f90afcd001e3",
+      "year": 2026,
+      "summary_status": "pending",
       "arxiv_updated_at": "2026-11-03T15:42:20Z",
+      "venue_track": "Main Conference",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-04T00:00:00-05:00",
       "arxiv_subjects": [
@@ -2713,12 +2713,12 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3734893",
       "pdf_url": "https://arxiv.org/pdf/2610.23635",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3734893",
-      "verified_at": "2026-11-28T13:26:34+08:00",
+      "verified_at": "2026-11-29T12:29:40+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3734893",
-          "verified_at": "2026-11-28T13:26:34+08:00"
+          "verified_at": "2026-11-29T12:29:40+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -2733,7 +2733,6 @@
       ],
       "review_status": "source-confirmed",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-19T02:45:36Z",
       "registry_updated_at": "2026-10-19T02:45:36Z",
       "registry_registered_at": "2026-10-19T02:45:36Z",
@@ -2781,7 +2780,8 @@
       "venue_issns": [
         "2377-3766",
         "2377-3774"
-      ]
+      ],
+      "publication_date_note": ""
     },
     {
       "title": "Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups",
@@ -2804,12 +2804,12 @@
       "source_url": "https://doi.org/10.1109/tpami.2026.3722524",
       "pdf_url": "https://arxiv.org/pdf/2601.02759",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2026.3722524",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2026.3722524",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -2900,12 +2900,12 @@
       "source_url": "https://doi.org/10.1109/tpami.2026.3723656",
       "pdf_url": "https://arxiv.org/pdf/2511.15308",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2026.3723656",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2026.3723656",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -2995,7 +2995,7 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3732906",
       "pdf_url": "https://arxiv.org/pdf/2609.03561",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3732906",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -3005,7 +3005,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3732906",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         },
         {
           "name": "arXiv",
@@ -3082,12 +3082,12 @@
       "doi": "10.1109/lra.2026.3732909",
       "source_url": "https://doi.org/10.1109/lra.2026.3732909",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3732909",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3732909",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3121,7 +3121,7 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3732836",
       "pdf_url": "https://arxiv.org/pdf/2606.00307",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3732836",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -3131,7 +3131,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3732836",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         },
         {
           "name": "arXiv",
@@ -3240,12 +3240,12 @@
       "doi": "10.1109/lra.2026.3734819",
       "source_url": "https://doi.org/10.1109/lra.2026.3734819",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3734819",
-      "verified_at": "2026-11-28T13:26:34+08:00",
+      "verified_at": "2026-11-29T12:29:40+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3734819",
-          "verified_at": "2026-11-28T13:26:34+08:00"
+          "verified_at": "2026-11-29T12:29:40+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3281,12 +3281,12 @@
       "doi": "10.1109/lra.2026.3734896",
       "source_url": "https://doi.org/10.1109/lra.2026.3734896",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3734896",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3734896",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3322,12 +3322,12 @@
       "doi": "10.1109/lra.2026.3737070",
       "source_url": "https://doi.org/10.1109/lra.2026.3737070",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3737070",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3737070",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3361,12 +3361,12 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3728335",
       "pdf_url": "https://arxiv.org/pdf/2603.09653",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3728335",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3728335",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -3452,12 +3452,12 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3742266",
       "pdf_url": "https://ieeexplore.ieee.org/ielam/7083369/11690866/11731445-aam.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3742266",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3742266",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -3550,12 +3550,12 @@
       "doi": "10.1109/lra.2026.3729487",
       "source_url": "https://doi.org/10.1109/lra.2026.3729487",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3729487",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3729487",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3594,12 +3594,12 @@
       "doi": "10.1109/lra.2026.3735179",
       "source_url": "https://doi.org/10.1109/lra.2026.3735179",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3735179",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3735179",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3637,12 +3637,12 @@
       "doi": "10.1109/lra.2026.3741770",
       "source_url": "https://doi.org/10.1109/lra.2026.3741770",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3741770",
-      "verified_at": "2026-11-28T13:26:34+08:00",
+      "verified_at": "2026-11-29T12:29:40+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3741770",
-          "verified_at": "2026-11-28T13:26:34+08:00"
+          "verified_at": "2026-11-29T12:29:40+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3675,12 +3675,12 @@
       "doi": "10.1109/lra.2026.3742279",
       "source_url": "https://doi.org/10.1109/lra.2026.3742279",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3742279",
-      "verified_at": "2026-11-28T13:26:33+08:00",
+      "verified_at": "2026-11-29T12:29:39+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3742279",
-          "verified_at": "2026-11-28T13:26:33+08:00"
+          "verified_at": "2026-11-29T12:29:39+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -3774,7 +3774,6 @@
       "year": 2026,
       "summary_status": "reviewed",
       "venue_track": "Main Conference",
-      "publication_date_note": "",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-02T00:00:00-05:00",
       "arxiv_subjects": [
@@ -3796,6 +3795,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -3864,7 +3864,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-28T03:01:55Z",
       "registry_updated_at": "2026-10-28T03:01:56Z",
       "registry_registered_at": "2026-10-28T03:01:56Z",
@@ -3909,6 +3908,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T14:07:06+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -3955,7 +3955,6 @@
       ],
       "review_status": "acceptance-claimed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-27T04:53:35Z",
       "registry_updated_at": "2026-10-27T04:53:36Z",
       "registry_registered_at": "2026-10-27T04:53:36Z",
@@ -3993,6 +3992,7 @@
       "summary_model": "hy3",
       "arxiv_updated_at": "2026-10-26T15:41:35Z",
       "catalogue_year": 2026,
+      "publication_date_note": "",
       "accepted_venue": "IROS",
       "accepted_year": null,
       "acceptance_basis": "author_claim",
@@ -4084,7 +4084,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-27T04:51:11Z",
       "registry_updated_at": "2026-10-27T04:51:11Z",
       "registry_registered_at": "2026-10-27T04:51:11Z",
@@ -4139,6 +4138,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4172,7 +4172,7 @@
       "source_url": "https://doi.org/10.1177/02783649261494624",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261494624",
       "evidence_url": "https://api.crossref.org/works/10.1177%2F02783649261494624",
-      "verified_at": "2026-11-28T13:26:32+08:00",
+      "verified_at": "2026-11-29T12:29:38+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -4182,7 +4182,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261494624",
-          "verified_at": "2026-11-28T13:26:32+08:00"
+          "verified_at": "2026-11-29T12:29:38+08:00"
         },
         {
           "name": "arXiv",
@@ -4279,12 +4279,12 @@
       "source_url": "https://doi.org/10.1007/s11263-026-03095-5",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-026-03095-5.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1007%2Fs11263-026-03095-5",
-      "verified_at": "2026-11-28T13:26:32+08:00",
+      "verified_at": "2026-11-29T12:29:38+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1007/s11263-026-03095-5",
-          "verified_at": "2026-11-28T13:26:32+08:00"
+          "verified_at": "2026-11-29T12:29:38+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -4348,13 +4348,13 @@
       "year": 2026,
       "summary_status": "generated",
       "venue_track": "Main Conference",
-      "publication_date_note": "",
       "summary_zh": "本研究针对类别级RGB-D物体位姿估计中因类内差异、对称性和部分观测导致的高模糊性，以及现有方法在可靠性与效率间难以兼顾的问题（如中间结构易误差传播、扩散模型延迟高），提出F2G-Pose直接估计框架。其核心方法是将稠密视觉基础特征提升至部分点云，用DGCNN令牌化编码局部几何，并通过专家混合Transformer整合物体级结构，在单次前向传播中预测位姿、尺寸与形状，借助联合尺寸预测与形状补全实现几何一致性监督。",
       "earliest_known_date": "2026-10-22",
       "summary_generated_at": "2026-10-25T14:07:14+08:00",
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T14:07:14+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4487,7 +4487,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-22T02:26:58Z",
       "registry_updated_at": "2026-10-22T02:26:59Z",
       "registry_registered_at": "2026-10-22T02:26:59Z",
@@ -4527,6 +4526,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4587,13 +4587,13 @@
       "year": 2026,
       "summary_status": "generated",
       "venue_track": "Main Conference",
-      "publication_date_note": "",
       "earliest_known_date": "2026-10-16",
       "summary_zh": "本研究动机在于大规模视频世界模型在生成与探索环境时需要持久的三维记忆来记录已生成内容，而平面基元能以极少参数刻画场景主要结构，是合适的记忆载体。核心方法是提出PPMem模型，将平面基元作为持久三维记忆，在视频扩散Transformer上增加平面预测头与深度令牌融合模块；模型以自回归方式逐段联合生成RGB视频与平面几何，并将其合并入持久平面记忆，通过渲染深度条件化后续生成。",
       "summary_generated_at": "2026-10-29T08:07:21+08:00",
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-29T08:07:21+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4650,7 +4650,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-16T02:43:29Z",
       "registry_updated_at": "2026-10-16T02:43:29Z",
       "registry_registered_at": "2026-10-16T02:43:29Z",
@@ -4701,6 +4700,7 @@
       "summary_generated_at": "2026-10-21T17:49:07+08:00",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:49:07+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4759,7 +4759,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-19T02:25:24Z",
       "registry_updated_at": "2026-10-19T02:25:25Z",
       "registry_registered_at": "2026-10-19T02:25:25Z",
@@ -4808,6 +4807,7 @@
       "summary_generated_at": "2026-10-24T14:09:36+08:00",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-24T14:09:36+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4922,7 +4922,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-16T02:48:10Z",
       "registry_updated_at": "2026-10-16T02:48:10Z",
       "registry_registered_at": "2026-10-16T02:48:11Z",
@@ -4986,6 +4985,7 @@
       "curated": true,
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -5061,7 +5061,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-16T02:45:46Z",
       "registry_updated_at": "2026-10-16T02:45:47Z",
       "registry_registered_at": "2026-10-16T02:45:47Z",
@@ -5103,6 +5102,7 @@
       "curated": true,
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -5179,7 +5179,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-15T02:46:17Z",
       "registry_updated_at": "2026-10-15T02:46:17Z",
       "registry_registered_at": "2026-10-15T02:46:17Z",
@@ -5220,6 +5219,7 @@
       "curated": true,
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -5277,7 +5277,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261479363",
-          "verified_at": "2026-11-28T13:26:32+08:00"
+          "verified_at": "2026-11-29T12:29:38+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -5404,7 +5404,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261491481",
-          "verified_at": "2026-11-28T13:26:32+08:00"
+          "verified_at": "2026-11-29T12:29:38+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -5518,7 +5518,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-14T07:21:17Z",
       "registry_updated_at": "2026-10-14T07:21:18Z",
       "registry_registered_at": "2026-10-14T07:21:18Z",
@@ -5558,6 +5557,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T08:05:55+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -6135,7 +6135,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "arXiv author metadata and abstract",
@@ -6226,6 +6225,7 @@
       "curated": true,
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -6454,7 +6454,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -6516,6 +6515,7 @@
       "summary_model": "hy3",
       "arxiv_updated_at": "2026-10-07T16:01:51Z",
       "identity_first_seen_at": "2026-10-26T08:06:13+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -6555,7 +6555,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -6617,6 +6616,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T08:06:06+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -6654,7 +6654,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -6787,6 +6786,7 @@
       "earliest_known_date": "2026-10-01",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -6884,7 +6884,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -6943,6 +6942,7 @@
       "earliest_known_date": "2026-10-01",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-10T21:57:09+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -8373,7 +8373,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -8495,6 +8494,7 @@
       "earliest_known_date": "2026-09-28",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -8533,7 +8533,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -8594,6 +8593,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T08:05:52+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -8764,7 +8764,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -8826,6 +8825,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T08:06:34+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -11023,7 +11023,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -11085,6 +11084,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T08:06:49+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -12741,7 +12741,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -12840,6 +12839,7 @@
       "earliest_known_date": "2026-09-17",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -13945,7 +13945,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -14007,6 +14006,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T14:07:19+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -15191,7 +15191,6 @@
       ],
       "review_status": "source-confirmed",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-28T02:43:47Z",
       "registry_updated_at": "2026-10-28T02:43:48Z",
       "registry_registered_at": "2026-10-28T02:43:48Z",
@@ -15235,17 +15234,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "accepted_venue": "IROS",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2610.36454",
-          "kind": "arxiv-author-comment",
-          "quote": "IROS 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "STAG-VIO: Stabilized Prompt-to-Geometry Interface for Robust Dynamic Visual–Inertial Odometry",
@@ -20159,7 +20148,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -20230,6 +20218,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T14:07:53+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -20638,7 +20627,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -20699,6 +20687,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T14:08:00+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -22233,12 +22222,12 @@
       "source_url": "https://doi.org/10.1177/02783649261458408",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261458408",
       "evidence_url": "https://api.crossref.org/works/10.1177%2F02783649261458408",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261458408",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -22835,7 +22824,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -22897,6 +22885,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T08:05:55+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -23498,7 +23487,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -23560,6 +23548,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T14:08:23+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -24939,7 +24928,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -25067,6 +25055,7 @@
       "earliest_known_date": "2026-07-10",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -25191,7 +25180,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -25250,6 +25238,7 @@
       "earliest_known_date": "2026-07-07",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:41:01+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -28047,7 +28036,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -28109,6 +28097,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T08:09:05+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -28681,7 +28670,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -28762,6 +28750,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T08:04:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -29080,7 +29069,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -29152,6 +29140,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T08:08:35+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -29281,7 +29270,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -29417,6 +29405,7 @@
       "earliest_known_date": "2026-06-16",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -29659,7 +29648,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -29724,6 +29712,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T08:08:59+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -29809,7 +29798,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -29964,6 +29952,7 @@
       "metadata_note": "官方会议目录与 arXiv 版本的题名或作者姓名写法、顺序有所差异；已按题名及作者群核对身份，主信息采用官方会议目录，并保留 arXiv 原始题名和作者列表供核查。",
       "curated": true,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -30090,7 +30079,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -30171,6 +30159,7 @@
       "metadata_note": "官方会议目录与 arXiv 版本的题名或作者姓名写法、顺序有所差异；已按题名及作者群核对身份，主信息采用官方会议目录，并保留 arXiv 原始题名和作者列表供核查。",
       "curated": true,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -30303,7 +30292,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -30371,6 +30359,7 @@
       "earliest_known_date": "2026-06-01",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:40:59+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -34480,7 +34469,6 @@
         "visual-localization"
       ],
       "abstract": "Estimating 3D attributes directly from images has advanced rapidly with the Visual Geometry Grounded Transformer (VGGT), which predicts camera parameters, depth maps, and point clouds in a single forward pass. However, its 1.2B-parameter scale severely limits deployment on resource-constrained platforms such as UAVs and mobile AR devices. To address this limitation, we introduce QVGGT, a tailored quantization framework designed to compress VGGT. Our approach starts from the observation that transformer blocks within VGGT exhibit heterogeneous sensitivity to quantization. We thus analyze per-block quantization sensitivity and propose a selective mixed-precision strategy that allocates higher precision to the most fragile transformer blocks. To address the amplification of quantization error caused by high-variance camera and register tokens, we further introduce token filtering with camera information compensation, which removes these outliers from activation calibration and restores their geometric cues using a PCA-derived global compensation token. Finally, we develop a task-aware scale search mechanism that evaluates candidate quantization scales not only through layer reconstruction but also through multi-head supervision and cross-head geometric consistency among camera poses, depth maps, and point maps.Extensive experiments on multiple geometry perception benchmarks demonstrate that QVGGT achieves near-lossless W4A16 quantization, preserving the accuracy of all 3D prediction heads while delivering 3 4.9xmemory reduction and up to 2.8x real hardware speedup over FP32.Our approach makes high-fidelity 3D perception feasible on edge devices, enabling practical deployment of feed-forward 3D reconstruction models in real-world constrained environments.",
-      "arxiv_id": "2605.31124",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_QVGGT_Post-Training_Quantized_Visual_Geometry_Grounded_Transformer_CVPR_2026_paper.html",
       "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Pan_QVGGT_Post-Training_Quantized_Visual_Geometry_Grounded_Transformer_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_QVGGT_Post-Training_Quantized_Visual_Geometry_Grounded_Transformer_CVPR_2026_paper.html",
@@ -34495,15 +34483,21 @@
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2605.31124",
           "verified_at": "2026-11-08T11:12:01+08:00"
+        },
+        {
+          "name": "CVF Open Access",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_QVGGT_Post-Training_Quantized_Visual_Geometry_Grounded_Transformer_CVPR_2026_paper.html",
+          "verified_at": "2026-11-29T12:29:47+08:00"
         }
       ],
       "review_status": "included",
-      "author_comment": "Accepted by CVPR 2026. Project page: https://ddsacu.github.io/QVGGT/",
-      "arxiv_updated_at": "2026-05-29T10:32:52Z",
-      "publication_date_basis": "source-metadata",
       "id": "cvpr-2026-qvggt-post-training-quantized-visual-geometry-grounded-transformer",
       "year": 2026,
       "summary_status": "reviewed",
+      "arxiv_id": "2605.31124",
+      "author_comment": "Accepted by CVPR 2026. Project page: https://ddsacu.github.io/QVGGT/",
+      "arxiv_updated_at": "2026-05-29T10:32:52Z",
+      "publication_date_basis": "source-metadata",
       "doi": "10.48550/arxiv.2605.31124",
       "registry_created_at": "2026-06-01T02:17:52Z",
       "registry_updated_at": "2026-06-01T02:17:52Z",
@@ -34538,7 +34532,7 @@
       ],
       "summary_zh": "大型 VGGT 在无人机等边缘设备上受到显存与计算约束。QVGGT 按模块量化敏感度分配混合精度，并通过相机信息补偿降低高方差 token 对校准的干扰；任务感知尺度搜索联合考虑相机、深度和点图预测的一致性。论文评估低比特量化后的几何精度与真实硬件加速，为资源受限三维感知提供压缩方案。",
       "curated": true,
-      "earliest_known_date": "2026-05",
+      "earliest_known_date": "2026",
       "catalogue_year": 2026,
       "publication_date_note": ""
     },
@@ -38043,7 +38037,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-27T04:50:42Z",
       "registry_updated_at": "2026-10-27T04:50:43Z",
       "registry_registered_at": "2026-10-27T04:50:43Z",
@@ -38085,17 +38078,7 @@
       "curated": true,
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
-      "accepted_venue": "CVPR",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2610.35501",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted to CVPR 2026 (Highlight)."
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 CVPR 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "Learning Coordinate-based Convolutional Kernels for Continuous SE(3) Equivariant and Efficient Point Cloud Analysis",
@@ -41484,6 +41467,7 @@
       ],
       "abstract": "Visual place recognition (VPR) faces critical challenges in handling extreme environmental variations while meeting the computational constraints of practical applications. Current methods predominantly address these challenges by either scaling up model capacity or employing computationally intensive reranking stages, creating a significant efficiency bottleneck. To overcome this limitation, we propose EfficientVPR, a lightweight one-stage framework that achieves speed-accuracy trade-offs through two key innovations: i) a scene-aware visual prompt tuning method which adapts pretrained features with less parameters while dynamically adjusting to sample-specific characteristics, and ii) an instance-dependent key local feature enhancement module that further reinforces discriminative regions. Comprehensive evaluations on Pitts250k, MSLS, Eynsham, AmsterTime and SVOX demonstrate that our method establishes a new SOTA for DINOv2-small models by outperforming all same-scale competitors, and delivers a 73x speedup with 60% lower-dimensional features while maintaining competitive (within 2.5% average R@1 gap) against the SOTA DINOv2-large-based two-stage method. Our code will be available at https://github.com/WiniTang/EfficientVPR.",
       "arxiv_id": "2611.22506",
+      "doi": "10.48550/arxiv.2611.22506",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_EfficientVPR_Toward_Efficient_Visual_Place_Recognition_via_Scene-Aware_Prompt_Tuning_CVPR_2026_paper.html",
       "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_EfficientVPR_Toward_Efficient_Visual_Place_Recognition_via_Scene-Aware_Prompt_Tuning_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_EfficientVPR_Toward_Efficient_Visual_Place_Recognition_via_Scene-Aware_Prompt_Tuning_CVPR_2026_paper.html",
@@ -41497,12 +41481,12 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.22506",
-          "verified_at": "2026-11-28T13:24:56+08:00"
+          "verified_at": "2026-11-29T12:27:53+08:00"
         },
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2611.22506",
-          "verified_at": "2026-11-28T22:43:04+08:00"
+          "verified_at": "2026-11-29T12:28:35+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -41511,14 +41495,8 @@
         }
       ],
       "review_status": "included",
-      "venue_claim": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026, pp. 33738-33748",
-      "author_comment": "18 pages, 11 figures, accepted at CVPR 2026",
-      "arxiv_updated_at": "2026-11-17T10:01:56Z",
       "publication_date_basis": "source-metadata",
-      "id": "cvpr-2026-efficientvpr-toward-efficient-visual-place-recognition-via-scene-aware-prompt-tuning-and-adaptive-feature-enhancement",
-      "year": 2026,
-      "summary_status": "reviewed",
-      "doi": "10.48550/arxiv.2611.22506",
+      "publication_date_note": "",
       "registry_created_at": "2026-11-18T05:25:03Z",
       "registry_updated_at": "2026-11-18T05:25:03Z",
       "registry_registered_at": "2026-11-18T05:25:03Z",
@@ -41546,6 +41524,12 @@
           "dateInformation": "v1"
         }
       ],
+      "author_comment": "18 pages, 11 figures, accepted at CVPR 2026",
+      "id": "cvpr-2026-efficientvpr-toward-efficient-visual-place-recognition-via-scene-aware-prompt-tuning-and-adaptive-feature-enhancement",
+      "year": 2026,
+      "summary_status": "reviewed",
+      "venue_claim": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026, pp. 33738-33748",
+      "arxiv_updated_at": "2026-11-17T10:01:56Z",
       "rss_announce_type": "new",
       "rss_announced_at": "2026-11-18T00:00:00-05:00",
       "arxiv_subjects": [
@@ -41556,7 +41540,6 @@
       "curated": true,
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
-      "publication_date_note": "",
       "accepted_venue": "CVPR",
       "accepted_year": 2026,
       "acceptance_basis": "author_claim",
@@ -45639,7 +45622,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -45711,6 +45693,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T14:07:09+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -45749,7 +45732,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -45826,6 +45808,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T08:03:47+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -46149,7 +46132,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -46174,6 +46156,7 @@
       "earliest_known_date": "2026-05-27",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:40:59+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -46455,7 +46438,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -46481,6 +46463,7 @@
       "earliest_known_date": "2026-05-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:41:02+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -46521,7 +46504,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -46583,6 +46565,7 @@
       "earliest_known_date": "2026-05-22",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:40:59+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -46725,7 +46708,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -46854,6 +46836,7 @@
       "earliest_known_date": "2026-05-22",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -47403,7 +47386,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -47538,6 +47520,7 @@
       "earliest_known_date": "2026-05-20",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -47759,7 +47742,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -47787,6 +47769,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T14:08:48+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -47822,7 +47805,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -47888,6 +47870,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T14:07:04+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -48020,7 +48003,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -48085,6 +48067,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T14:07:22+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -48261,7 +48244,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -48403,6 +48385,7 @@
       "earliest_known_date": "2026-05-16",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -48535,7 +48518,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -48697,6 +48679,7 @@
       "earliest_known_date": "2026-05-15",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -48766,7 +48749,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2605.15923",
-          "verified_at": "2026-11-28T22:42:29+08:00"
+          "verified_at": "2026-11-29T12:27:46+08:00"
         },
         {
           "name": "NeurIPS official accepted programme",
@@ -48786,7 +48769,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2605.15923",
-          "verified_at": "2026-11-28T22:42:51+08:00"
+          "verified_at": "2026-11-29T12:28:14+08:00"
         }
       ],
       "review_status": "included",
@@ -49000,7 +48983,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -49025,6 +49007,7 @@
       "pdf_url": "https://arxiv.org/pdf/2605.15597",
       "arxiv_updated_at": "2026-09-27T04:23:12Z",
       "identity_first_seen_at": "2026-11-07T11:40:59+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -49063,7 +49046,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -49195,6 +49177,7 @@
       "curated": true,
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -49331,7 +49314,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -49356,6 +49338,7 @@
       "earliest_known_date": "2026-05-14",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:41:00+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -49555,7 +49538,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -49617,6 +49599,7 @@
       "earliest_known_date": "2026-05-12",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:41:00+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -49689,7 +49672,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2605.11654",
-          "verified_at": "2026-11-28T22:43:04+08:00"
+          "verified_at": "2026-11-29T12:28:35+08:00"
         }
       ],
       "review_status": "included",
@@ -49700,7 +49683,6 @@
       "year": 2026,
       "summary_status": "reviewed",
       "venue_track": "官方海报目录（轨道待核验）",
-      "publication_date_note": "",
       "doi": "10.48550/arxiv.2605.11654",
       "registry_created_at": "2026-05-13T02:30:13Z",
       "registry_updated_at": "2026-05-19T05:03:56Z",
@@ -49758,6 +49740,7 @@
       "earliest_known_date": "2026-05-12",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -49796,7 +49779,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -49862,6 +49844,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T08:06:02+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -49902,7 +49885,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -49928,6 +49910,7 @@
       "earliest_known_date": "2026-05-12",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:41:00+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -49963,7 +49946,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -49988,6 +49970,7 @@
       "earliest_known_date": "2026-05-11",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:41:02+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -50118,7 +50101,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -50199,6 +50181,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T08:09:28+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -50235,7 +50218,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -50331,6 +50313,7 @@
       "earliest_known_date": "2026-05-10",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -50368,7 +50351,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -50394,6 +50376,7 @@
       "earliest_known_date": "2026-05-09",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:40:59+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -50435,7 +50418,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -50460,6 +50442,7 @@
       "earliest_known_date": "2026-05-09",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-07T11:41:02+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -50591,7 +50574,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -50705,6 +50687,7 @@
       "earliest_known_date": "2026-05-08",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -50834,7 +50817,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -50900,6 +50882,7 @@
       "summary_generated_at": "2026-10-26T14:07:13+08:00",
       "summary_model": "hy3",
       "identity_first_seen_at": "2026-10-25T08:04:57+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -50935,7 +50918,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -51050,6 +51032,7 @@
       "earliest_known_date": "2026-05-08",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -51085,7 +51068,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -51151,6 +51133,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T14:07:36+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -51471,7 +51454,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS 2026 official poster",
@@ -51610,6 +51592,7 @@
       "earliest_known_date": "2026-05-05",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -51747,7 +51730,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -51853,6 +51835,7 @@
       "earliest_known_date": "2026-05-04",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -51885,7 +51868,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -51957,6 +51939,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-26T14:07:34+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -52507,12 +52490,12 @@
       "doi": "10.1109/tpami.2026.3652316",
       "source_url": "https://doi.org/10.1109/tpami.2026.3652316",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2026.3652316",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2026.3652316",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -53151,12 +53134,12 @@
       "doi": "10.1109/tpami.2026.3653989",
       "source_url": "https://doi.org/10.1109/tpami.2026.3653989",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2026.3653989",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2026.3653989",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -55755,7 +55738,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -55840,6 +55822,7 @@
       "earliest_known_date": "2026-04-01",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -55971,7 +55954,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS 2026 official poster",
@@ -56068,6 +56050,7 @@
       "quality_note": "依据官方完整摘要整理中文导读；未进行全文质量评审。",
       "curated": true,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -58964,7 +58947,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -59029,6 +59011,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T08:07:11+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -63604,12 +63587,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i9.37685",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37685/41647",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i9.37685",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i9.37685",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -69473,7 +69456,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i5.37329",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37329/41291",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i5.37329",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -69483,7 +69466,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i5.37329",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         },
         {
           "name": "arXiv",
@@ -71037,7 +71020,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -71174,6 +71156,7 @@
       "earliest_known_date": "2026-03-08",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -71252,12 +71235,12 @@
       "source_url": "https://doi.org/10.1007/s11263-025-02723-w",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02723-w.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1007%2Fs11263-025-02723-w",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:31+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1007/s11263-025-02723-w",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:31+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -72677,12 +72660,12 @@
       "doi": "10.1109/lra.2026.3655196",
       "source_url": "https://doi.org/10.1109/lra.2026.3655196",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3655196",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3655196",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -74120,7 +74103,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -74198,6 +74180,7 @@
       "earliest_known_date": "2026-02-28",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-05T21:43:00+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -75714,7 +75697,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -75825,6 +75807,7 @@
       "earliest_known_date": "2026-02-10",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -75964,7 +75947,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -76063,6 +76045,7 @@
       "earliest_known_date": "2026-02-08",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -76248,7 +76231,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -76346,6 +76328,7 @@
       "earliest_known_date": "2026-02-04",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -76572,7 +76555,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "arXiv",
@@ -76601,6 +76583,7 @@
       "author_comment": "NeurIPS 2026, Spotlight",
       "arxiv_updated_at": "2026-10-29T19:22:32Z",
       "identity_first_seen_at": "2026-10-29T08:07:26+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -77738,7 +77721,6 @@
       "verified_at": "2026-11-28T22:43:58+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -77820,6 +77802,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-24T08:09:16+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -83025,12 +83008,12 @@
       "source_url": "https://doi.org/10.1109/tip.2026.3654348",
       "pdf_url": "https://arxiv.org/pdf/2510.23009",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2026.3654348",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2026.3654348",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -85820,12 +85803,12 @@
       "doi": "10.1109/tip.2026.3702347",
       "source_url": "https://doi.org/10.1109/tip.2026.3702347",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2026.3702347",
-      "verified_at": "2026-11-08T11:12:37+08:00",
+      "verified_at": "2026-11-29T12:29:33+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2026.3702347",
-          "verified_at": "2026-11-08T11:12:37+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -98086,7 +98069,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2607.05493",
-          "verified_at": "2026-11-28T22:42:31+08:00"
+          "verified_at": "2026-11-29T12:27:48+08:00"
         },
         {
           "name": "arXiv",
@@ -99178,6 +99161,47 @@
       "catalogue_year": 2026,
       "arxiv_updated_at": "2026-02-25T04:16:54Z",
       "publication_date_note": ""
+    },
+    {
+      "title": "Generalizable Structure-Aware Keypoint Correspondence for Category-Unified 3D Single Object Tracking",
+      "authors": [
+        "Xiao, Jie",
+        "Ma, Yinchao",
+        "Tang, Yuyang",
+        "Yang, Dengqing",
+        "Yang, Jianpeng",
+        "Zhou, Xu",
+        "Li, Qiao",
+        "Yang, Wenfei",
+        "Zhang, Tianzhu"
+      ],
+      "published": "2026",
+      "venue": "CVPR",
+      "publication_status": "published",
+      "categories": [
+        "point-processing"
+      ],
+      "abstract": "3D single object tracking (SOT) in point clouds is essential for real-world 3D perception, yet it remains challenging due to data sparsity and large variations in scale and structure across diverse object categories. Most existing methods rely on a category-specific paradigm that trains separate models for each class, severely limiting scalability and generalization in real deployment. Extending these methods to a single model capable of tracking diverse object categories proves inadequate, as the significant variations across categories make it difficult to establish reliable geometric correspondences without category-specific priors. To overcome these limitations, we propose a Unified Structural KeyPoint Tracker (UniKPT), a novel structure-aware and generalizable framework for category-unified 3D point cloud tracking. UniKPT comprises three key modules: (1) an adaptive keypoint extractor that produces scale-aware and semantically meaningful keypoints; (2) a progressive correspondence aligner that establishes robust cross-frame geometric associations; and (3) a confidence-aware structural localization module that suppresses unreliable matches and leverages fine-grained structural relationships for precise 3D localization. Extensive experiments on the nuScenes and KITTI benchmarks show that UniKPT achieves new state-of-the-art performance in category-unified 3D SOT. On the challenging nuScenes dataset, our unified model further surpasses category-specific state-of-the-art trackers by 4.37% in Success and 5.16% in Precision.",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Generalizable_Structure-Aware_Keypoint_Correspondence_for_Category-Unified_3D_Single_Object_Tracking_CVPR_2026_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xiao_Generalizable_Structure-Aware_Keypoint_Correspondence_for_Category-Unified_3D_Single_Object_Tracking_CVPR_2026_paper.pdf",
+      "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Generalizable_Structure-Aware_Keypoint_Correspondence_for_Category-Unified_3D_Single_Object_Tracking_CVPR_2026_paper.html",
+      "verified_at": "2026-11-29T12:29:50+08:00",
+      "source_records": [
+        {
+          "name": "CVF Open Access",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Generalizable_Structure-Aware_Keypoint_Correspondence_for_Category-Unified_3D_Single_Object_Tracking_CVPR_2026_paper.html",
+          "verified_at": "2026-11-29T12:29:50+08:00"
+        }
+      ],
+      "review_status": "source-confirmed",
+      "id": "paper-39dfcd0e27b7ed9f",
+      "year": 2026,
+      "summary_status": "pending",
+      "publication_date_basis": "source-metadata",
+      "publication_date_note": "",
+      "summary_zh": "",
+      "earliest_known_date": "2026",
+      "catalogue_year": 2026
     },
     {
       "title": "GaussianGrow: Geometry-aware Gaussian Growing from 3D Point Clouds with Text Guidance",
@@ -102030,12 +102054,12 @@
       "doi": "10.1109/tip.2026.3678090",
       "source_url": "https://doi.org/10.1109/tip.2026.3678090",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2026.3678090",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2026.3678090",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -104557,7 +104581,7 @@
       "source_url": "https://doi.org/10.1109/tip.2026.3657214",
       "pdf_url": "https://arxiv.org/pdf/2506.22749",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2026.3657214",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -104567,7 +104591,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2026.3657214",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         },
         {
           "name": "arXiv",
@@ -104939,12 +104963,12 @@
       "doi": "10.1109/tip.2026.3753647",
       "source_url": "https://doi.org/10.1109/tip.2026.3753647",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2026.3753647",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2026.3753647",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -109473,7 +109497,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2512.15608",
-          "verified_at": "2026-11-28T22:42:29+08:00"
+          "verified_at": "2026-11-29T12:27:46+08:00"
         },
         {
           "name": "arXiv",
@@ -110129,12 +110153,12 @@
       "doi": "10.1109/tpami.2025.3598630",
       "source_url": "https://doi.org/10.1109/tpami.2025.3598630",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2025.3598630",
-      "verified_at": "2026-11-19T22:54:06+08:00",
+      "verified_at": "2026-11-29T12:29:33+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2025.3598630",
-          "verified_at": "2026-11-19T22:54:06+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -110660,12 +110684,12 @@
       "doi": "10.1109/tpami.2025.3594749",
       "source_url": "https://doi.org/10.1109/tpami.2025.3594749",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2025.3594749",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2025.3594749",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -111749,7 +111773,6 @@
       "verified_at": "2026-11-28T22:43:56+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -111841,6 +111864,7 @@
       "earliest_known_date": "2025-11-24",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-05T12:05:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -117617,7 +117641,7 @@
       "source_url": "https://doi.org/10.1109/iros60139.2025.11246925",
       "pdf_url": "https://arxiv.org/pdf/2503.09351",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11246925",
-      "verified_at": "2026-11-28T13:26:27+08:00",
+      "verified_at": "2026-11-29T12:29:36+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -117627,7 +117651,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11246925",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         },
         {
           "name": "arXiv",
@@ -124024,7 +124048,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2507.04503",
-          "verified_at": "2026-11-28T22:42:31+08:00"
+          "verified_at": "2026-11-29T12:27:48+08:00"
         },
         {
           "name": "Crossref",
@@ -124039,7 +124063,7 @@
         {
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2507.04503",
-          "verified_at": "2026-11-28T22:42:57+08:00"
+          "verified_at": "2026-11-29T12:28:24+08:00"
         }
       ],
       "review_status": "included",
@@ -128353,7 +128377,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iccv51701.2025.02334",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:36+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -134405,12 +134429,12 @@
       "doi": "10.1109/lra.2025.3592075",
       "source_url": "https://doi.org/10.1109/lra.2025.3592075",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3592075",
-      "verified_at": "2026-11-05T21:42:25+08:00",
+      "verified_at": "2026-11-29T12:29:33+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3592075",
-          "verified_at": "2026-11-05T21:42:25+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -134691,7 +134715,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2025.3572584",
-          "verified_at": "2026-11-28T13:26:27+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         },
         {
           "name": "西澳大学作者机构库",
@@ -140509,7 +140533,7 @@
       "source_url": "https://doi.org/10.1109/cvpr52734.2025.01586",
       "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wu_WeatherGen_A_Unified_Diverse_Weather_Generator_for_LiDAR_Point_Clouds_CVPR_2025_paper.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Fcvpr52734.2025.01586",
-      "verified_at": "2026-11-09T11:34:13+08:00",
+      "verified_at": "2026-11-29T12:29:33+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -140519,7 +140543,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.01586",
-          "verified_at": "2026-11-09T11:34:13+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -140866,12 +140890,12 @@
       "doi": "10.1109/cvpr52734.2025.02147",
       "source_url": "https://doi.org/10.1109/cvpr52734.2025.02147",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Fcvpr52734.2025.02147",
-      "verified_at": "2026-11-28T13:26:26+08:00",
+      "verified_at": "2026-11-29T12:29:35+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.02147",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -140996,21 +141020,20 @@
       ],
       "published": "2025-06-10",
       "venue": "CVPR",
+      "venue_full": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "point-processing"
       ],
-      "abstract": "Generalized few-shot 3D point cloud segmentation (GFS-PCS) adapts models to new classes with few support samples while retaining base class segmentation. Existing GFS-PCS methods enhance prototypes via interacting with support or query features but remain limited by sparse knowledge from few-shot samples. Meanwhile, 3D vision-language models (3D VLMs), generalizing across open-world novel classes, contain rich but noisy novel class knowledge. In this work, we introduce a GFS-PCS framework that synergizes dense but noisy pseudo-labels from 3D VLMs with precise yet sparse few-shot samples to maximize the strengths of both, named GFS-VL. Specifically, we present a prototype-guided pseudo-label selection to filter low-quality regions, followed by an adaptive infilling strategy that combines knowledge from pseudo-label contexts and few-shot samples to adaptively label the filtered, unlabeled areas. Additionally, we design a novel-base mix strategy to embed few-shot samples into training scenes, preserving essential context for improved novel class learning. Moreover, recognizing the limited diversity in current GFS-PCS benchmarks, we introduce two challenging benchmarks with diverse novel classes for comprehensive generalization evaluation. Experiments validate the effectiveness of our framework across models and datasets. Our approach and benchmarks provide a solid foundation for advancing GFS-PCS in the real world. The code is at here.",
+      "doi": "10.1109/cvpr52734.2025.01584",
       "source_url": "https://doi.org/10.1109/cvpr52734.2025.01584",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/An_Generalized_Few-shot_3D_Point_Cloud_Segmentation_with_Vision-Language_Model_CVPR_2025_paper.pdf",
-      "arxiv_id": "2503.16282",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Fcvpr52734.2025.01584",
       "verified_at": "2026-10-21",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.01584",
-          "verified_at": "2026-11-16T22:14:54+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         },
         {
           "name": "CVF 官方论文页",
@@ -141037,8 +141060,9 @@
       "id": "paper-5eae716ba6cd38bf",
       "year": 2025,
       "summary_status": "reviewed",
-      "venue_full": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
-      "doi": "10.1109/cvpr52734.2025.01584",
+      "abstract": "Generalized few-shot 3D point cloud segmentation (GFS-PCS) adapts models to new classes with few support samples while retaining base class segmentation. Existing GFS-PCS methods enhance prototypes via interacting with support or query features but remain limited by sparse knowledge from few-shot samples. Meanwhile, 3D vision-language models (3D VLMs), generalizing across open-world novel classes, contain rich but noisy novel class knowledge. In this work, we introduce a GFS-PCS framework that synergizes dense but noisy pseudo-labels from 3D VLMs with precise yet sparse few-shot samples to maximize the strengths of both, named GFS-VL. Specifically, we present a prototype-guided pseudo-label selection to filter low-quality regions, followed by an adaptive infilling strategy that combines knowledge from pseudo-label contexts and few-shot samples to adaptively label the filtered, unlabeled areas. Additionally, we design a novel-base mix strategy to embed few-shot samples into training scenes, preserving essential context for improved novel class learning. Moreover, recognizing the limited diversity in current GFS-PCS benchmarks, we introduce two challenging benchmarks with diverse novel classes for comprehensive generalization evaluation. Experiments validate the effectiveness of our framework across models and datasets. Our approach and benchmarks provide a solid foundation for advancing GFS-PCS in the real world. The code is at here.",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/An_Generalized_Few-shot_3D_Point_Cloud_Segmentation_with_Vision-Language_Model_CVPR_2025_paper.pdf",
+      "arxiv_id": "2503.16282",
       "publication_date_basis": "source-metadata",
       "registry_created_at": "2025-03-21T02:12:54Z",
       "registry_updated_at": "2025-05-21T02:33:44Z",
@@ -141936,7 +141960,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.00499",
-          "verified_at": "2026-11-28T13:26:25+08:00"
+          "verified_at": "2026-11-29T12:29:31+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -148485,7 +148509,7 @@
       "source_url": "https://doi.org/10.1109/lra.2025.3557738",
       "pdf_url": "https://arxiv.org/pdf/2504.01261",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3557738",
-      "verified_at": "2026-11-28T13:26:26+08:00",
+      "verified_at": "2026-11-29T12:29:35+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -148495,7 +148519,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3557738",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "arXiv",
@@ -150620,7 +150644,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.02069",
-          "verified_at": "2026-11-28T13:26:30+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -151543,7 +151567,6 @@
       "verified_at": "2026-11-28T22:43:57+08:00",
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -151625,6 +151648,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-22T08:06:42+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -152376,12 +152400,12 @@
       "doi": "10.1109/icra55743.2025.11127824",
       "source_url": "https://doi.org/10.1109/icra55743.2025.11127824",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra55743.2025.11127824",
-      "verified_at": "2026-11-28T13:26:26+08:00",
+      "verified_at": "2026-11-29T12:29:35+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11127824",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -154254,12 +154278,12 @@
       "doi": "10.1109/icra55743.2025.11128294",
       "source_url": "https://doi.org/10.1109/icra55743.2025.11128294",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra55743.2025.11128294",
-      "verified_at": "2026-11-28T13:26:26+08:00",
+      "verified_at": "2026-11-29T12:29:35+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11128294",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -154536,12 +154560,12 @@
       "doi": "10.1109/icra55743.2025.11128482",
       "source_url": "https://doi.org/10.1109/icra55743.2025.11128482",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra55743.2025.11128482",
-      "verified_at": "2026-11-28T13:26:26+08:00",
+      "verified_at": "2026-11-29T12:29:35+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11128482",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -156131,7 +156155,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11127534",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "arXiv",
@@ -160899,12 +160923,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i3.32331",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32331/34486",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i3.32331",
-      "verified_at": "2026-11-28T13:26:26+08:00",
+      "verified_at": "2026-11-29T12:29:35+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i3.32331",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -161672,12 +161696,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i9.32969",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32969/35124",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i9.32969",
-      "verified_at": "2026-11-26T00:48:53+08:00",
+      "verified_at": "2026-11-29T12:29:33+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i9.32969",
-          "verified_at": "2026-11-26T00:48:53+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -165029,7 +165053,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i4.32409",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "AAAI official abstract",
@@ -166151,12 +166175,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i5.32537",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32537/34692",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i5.32537",
-      "verified_at": "2026-11-28T13:26:26+08:00",
+      "verified_at": "2026-11-29T12:29:35+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i5.32537",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -173596,7 +173620,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2024.3524905",
-          "verified_at": "2026-11-26T00:48:52+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         },
         {
           "name": "原始摘要核验",
@@ -175767,7 +175791,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2024.3462945",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "原始摘要核验",
@@ -175824,7 +175848,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2024.3462938",
-          "verified_at": "2026-11-28T13:26:25+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         },
         {
           "name": "原始摘要核验",
@@ -179720,10 +179744,10 @@
       "year": 2025,
       "summary_status": "pending",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
-      "summary_zh": "",
       "earliest_known_date": "2025",
-      "catalogue_year": 2025
+      "catalogue_year": 2025,
+      "publication_date_note": "",
+      "summary_zh": ""
     },
     {
       "title": "SpatialLM: Training Large Language Models for Structured Indoor Modeling",
@@ -184370,7 +184394,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2025.3611178",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "PubMed / publisher-deposited abstract",
@@ -190164,7 +190188,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3613467",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "IEEE Xplore official abstract",
@@ -190468,7 +190492,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3550771",
-          "verified_at": "2026-11-28T13:26:25+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         },
         {
           "name": "arXiv author manuscript",
@@ -191900,7 +191924,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2024.3502198",
-          "verified_at": "2026-11-28T13:26:28+08:00"
+          "verified_at": "2026-11-29T12:29:33+08:00"
         }
       ],
       "review_status": "included",
@@ -192093,7 +192117,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2025.3550006",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "PubMed / publisher-deposited abstract",
@@ -192466,7 +192490,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3548523",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "Author manuscript on arXiv",
@@ -196169,7 +196193,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3539171",
-          "verified_at": "2026-11-28T13:26:26+08:00"
+          "verified_at": "2026-11-29T12:29:35+08:00"
         },
         {
           "name": "Author manuscript on arXiv",
@@ -200228,19 +200252,19 @@
   ],
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-11-28T22:44:08+08:00",
+    "generated_at": "2026-11-29T12:30:27+08:00",
     "last_successful_update": null,
     "coverage_start": "2025-01-01",
-    "coverage_end": "2026-11-28",
+    "coverage_end": "2026-11-29",
     "collection_status": "partial",
     "coverage_complete": false,
     "coverage_note": "关键词检索、元数据缺失及来源可用性会影响召回；本库不承诺穷尽所有相关论文。主题匹配且有录用证据的论文可收录为已录用，分别标注官方确认或作者声明；未录用 arXiv 候选仍须审阅。",
-    "total_papers": 2812,
-    "candidate_count": 483,
+    "total_papers": 2813,
+    "candidate_count": 477,
     "summary_counts": {
       "reviewed": 775,
       "generated": 820,
-      "pending": 1217
+      "pending": 1218
     },
     "summary_errors": [],
     "schedule": {
@@ -200284,7 +200308,7 @@
     "venue_watchlist_note": "关注列表不等于完整覆盖；以各来源实际状态为准，未检索到的会议、元数据变体和迟到数据仍需交叉核验。",
     "filters": {
       "since": "2025-01-01",
-      "until": "2026-11-28",
+      "until": "2026-11-29",
       "lookback_days": 45
     },
     "screening": {
@@ -200300,7 +200324,7 @@
       "screening_reserved_seconds": 0
     },
     "publication_counts": {
-      "published": 2209,
+      "published": 2210,
       "accepted": 602,
       "preprint": 1
     },
@@ -200317,14 +200341,14 @@
     {
       "name": "datacite",
       "status": "ok",
-      "last_attempt": "2026-11-28T22:42:26+08:00",
-      "last_success": "2026-11-28T22:42:38+08:00",
+      "last_attempt": "2026-11-29T12:27:41+08:00",
+      "last_success": "2026-11-29T12:27:54+08:00",
       "coverage_start": "2025-01-01",
-      "coverage_end": "2026-11-28",
+      "coverage_end": "2026-11-29",
       "query_start": "2026-10-14",
-      "records_found": 352,
+      "records_found": 362,
       "query_changed": false,
-      "pages_fetched": 10,
+      "pages_fetched": 11,
       "backfill_complete": true,
       "coverage_scope": "arxiv-registered-doi-metadata-keyword-search",
       "history_supported": true,
@@ -200334,8 +200358,8 @@
     {
       "name": "arxiv-rss",
       "status": "ok",
-      "last_attempt": "2026-11-28T22:42:38+08:00",
-      "last_success": "2026-11-28T22:42:44+08:00",
+      "last_attempt": "2026-11-29T12:27:54+08:00",
+      "last_success": "2026-11-29T12:28:01+08:00",
       "coverage_start": "2026-11-28",
       "coverage_end": "2026-11-28",
       "query_start": "2025-01-01",
@@ -200349,8 +200373,8 @@
         {
           "feed": "cs.CV",
           "source_url": "https://rss.arxiv.org/rss/cs.CV",
-          "last_attempt": "2026-11-28T22:42:38+08:00",
-          "last_success": "2026-11-28T22:42:38+08:00",
+          "last_attempt": "2026-11-29T12:27:54+08:00",
+          "last_success": "2026-11-29T12:27:54+08:00",
           "feed_date": "2026-11-28",
           "last_build_date": "Sat, 28 Nov 2026 05:00:00 +0000",
           "entries": 0,
@@ -200364,8 +200388,8 @@
         {
           "feed": "cs.RO",
           "source_url": "https://rss.arxiv.org/rss/cs.RO",
-          "last_attempt": "2026-11-28T22:42:38+08:00",
-          "last_success": "2026-11-28T22:42:41+08:00",
+          "last_attempt": "2026-11-29T12:27:54+08:00",
+          "last_success": "2026-11-29T12:27:57+08:00",
           "feed_date": "2026-11-28",
           "last_build_date": "Sat, 28 Nov 2026 05:00:00 +0000",
           "entries": 0,
@@ -200379,8 +200403,8 @@
         {
           "feed": "cs.LG",
           "source_url": "https://rss.arxiv.org/rss/cs.LG",
-          "last_attempt": "2026-11-28T22:42:41+08:00",
-          "last_success": "2026-11-28T22:42:44+08:00",
+          "last_attempt": "2026-11-29T12:27:57+08:00",
+          "last_success": "2026-11-29T12:28:01+08:00",
           "feed_date": "2026-11-28",
           "last_build_date": "Sat, 28 Nov 2026 05:00:00 +0000",
           "entries": 0,
@@ -200396,39 +200420,40 @@
     },
     {
       "name": "arxiv",
-      "status": "ok",
-      "last_attempt": "2026-11-28T22:42:44+08:00",
+      "status": "incomplete",
+      "last_attempt": "2026-11-29T12:28:01+08:00",
       "last_success": "2026-11-28T22:43:29+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-11-28",
       "query_start": "2026-10-14",
-      "records_found": 450,
+      "records_found": 361,
       "query_changed": false,
-      "pages_fetched": 7,
-      "backfill_complete": true
+      "backfill_complete": true,
+      "pages_fetched": 6,
+      "message": "Source time budget reached; saved progress will resume on the next run."
     },
     {
       "name": "crossref",
       "status": "ok",
-      "last_attempt": "2026-11-28T22:43:29+08:00",
-      "last_success": "2026-11-28T22:43:32+08:00",
+      "last_attempt": "2026-11-29T12:29:31+08:00",
+      "last_success": "2026-11-29T12:29:40+08:00",
       "coverage_start": "2025-01-01",
-      "coverage_end": "2026-11-28",
-      "query_start": "2026-10-13",
-      "records_found": 21,
+      "coverage_end": "2026-11-29",
+      "query_start": "2026-10-14",
+      "records_found": 64,
       "query_changed": false,
-      "pages_fetched": 3,
+      "pages_fetched": 9,
       "backfill_complete": true
     },
     {
       "name": "cvf",
       "status": "incomplete",
-      "last_attempt": "2026-11-28T22:43:32+08:00",
+      "last_attempt": "2026-11-29T12:29:40+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
       "query_start": "2025-01-01",
-      "records_found": 4,
+      "records_found": 2,
       "query_changed": false,
       "pages_fetched": 12,
       "backfill_complete": false,
@@ -200436,14 +200461,20 @@
     },
     {
       "name": "pmlr",
-      "status": "incomplete",
-      "last_attempt": "2026-11-28T22:43:43+08:00",
+      "status": "error",
+      "last_attempt": "2026-11-29T12:29:56+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
       "query_start": "2025-01-01",
       "records_found": 0,
       "query_changed": false,
+      "errors": [
+        {
+          "url": "https://proceedings.mlr.press/v267/ma25k.html",
+          "error": "ValueError: Missing or mismatched official publication metadata: https://proceedings.mlr.press/v267/ma25k.html"
+        }
+      ],
       "pages_fetched": 12,
       "backfill_complete": false,
       "message": "Page budget reached; saved cursors will resume on the next run."
@@ -200451,12 +200482,12 @@
     {
       "name": "neurips",
       "status": "incomplete",
-      "last_attempt": "2026-11-28T22:43:55+08:00",
+      "last_attempt": "2026-11-29T12:30:10+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
       "query_start": "2025-01-01",
-      "records_found": 183,
+      "records_found": 0,
       "query_changed": false,
       "pages_fetched": 12,
       "backfill_complete": false,
@@ -200465,14 +200496,14 @@
     {
       "name": "iclr",
       "status": "ok",
-      "last_attempt": "2026-11-28T22:44:08+08:00",
-      "last_success": "2026-11-28T22:44:08+08:00",
+      "last_attempt": "2026-11-29T12:30:22+08:00",
+      "last_success": "2026-11-29T12:30:26+08:00",
       "coverage_start": "2025-01-01",
-      "coverage_end": "2026-11-28",
+      "coverage_end": "2026-11-29",
       "query_start": "2026-10-14",
       "records_found": 0,
       "query_changed": false,
-      "pages_fetched": 0,
+      "pages_fetched": 1,
       "backfill_complete": true
     }
   ]
