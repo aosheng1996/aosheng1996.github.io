@@ -95,6 +95,30 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
            <tbody>
                <tr>
                     <td width="40%">
+                        <img width="320" src="../images/SAFARI.png" border="0">
+                            </td>
+                    <td>
+                            <b>SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</b>
+                    <br>
+                    Kaibo Jin1️⃣, Yun Pei1️⃣, Minghang Zhu, Yuxin Guo, Qibin Hu, Minglin Chen, <strong>Sheng Ao📧</strong>.
+                    <br>
+                    <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>, 2027)</em>
+                    </td>
+               </tr>
+               <tr>
+                    <td width="40%">
+                        <img width="320" src="../images/ONE.png" border="0">
+                            </td>
+                    <td>
+                            <b>ONE: One Network Enabling Multi-Scene LiDAR Relocalization</b>
+                    <br>
+                    Hengyu Mu1️⃣, Zehang Zheng1️⃣, Jianshi Wu, Minghang Zhu, Tianrui Xie, Mingzhe Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
+                    <br>
+                    <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>, 2027)</em>
+                    </td>
+               </tr>
+               <tr>
+                    <td width="40%">
                         <img width="320" src="../images/BiLi.png" border="0">
                             </td>
                     <td>
