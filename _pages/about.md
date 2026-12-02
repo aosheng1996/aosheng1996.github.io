@@ -70,6 +70,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
 <div class="scroll-container">
   <div class="mini">
     <ul>
+  <li> <strong>[Dec 2026]</strong> Three papers are accepted by <strong>AAAI 2027!</strong></li>
   <li> <strong>[Nov 2026]</strong> One paper is awarded the <strong>ACMMM Outstanding Paper Award! </strong></li>
   <li> <strong>[Sep 2026]</strong> Seven papers are accepted by <strong>NeurIPS 2026!</strong></li>
   <li> <strong>[Jun 2026]</strong> One paper is accepted by <strong>ECCV 2026!</strong></li>
