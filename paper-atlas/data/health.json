@@ -1,11 +1,10 @@
 {
   "status": "partial",
-  "checked_at": "2026-12-07T13:04:51+08:00",
+  "checked_at": "2026-12-08T01:52:08+08:00",
   "last_successful_update": null,
-  "papers": 2828,
-  "pending_candidates": 464,
+  "papers": 2831,
+  "pending_candidates": 968,
   "failed_sources": [
-    "arxiv",
     "pmlr"
   ]
 }
