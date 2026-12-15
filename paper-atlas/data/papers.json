@@ -62,7 +62,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.14862",
-          "verified_at": "2026-12-14T19:26:05+08:00"
+          "verified_at": "2026-12-16T01:29:40+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -178,7 +178,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.11223",
-          "verified_at": "2026-12-14T19:26:08+08:00"
+          "verified_at": "2026-12-16T01:29:45+08:00"
         }
       ],
       "review_status": "acceptance-claimed",
@@ -258,7 +258,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.12213",
-          "verified_at": "2026-12-14T19:26:07+08:00"
+          "verified_at": "2026-12-16T01:29:45+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -393,7 +393,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.09874",
-          "verified_at": "2026-12-14T19:26:08+08:00"
+          "verified_at": "2026-12-16T01:29:44+08:00"
         }
       ],
       "review_status": "included",
@@ -518,7 +518,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.08992",
-          "verified_at": "2026-12-14T19:26:08+08:00"
+          "verified_at": "2026-12-16T01:29:44+08:00"
         }
       ],
       "review_status": "included",
@@ -707,7 +707,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.06017",
-          "verified_at": "2026-12-14T19:26:16+08:00"
+          "verified_at": "2026-12-16T01:29:44+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -919,7 +919,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.00753",
-          "verified_at": "2026-12-14T19:26:10+08:00"
+          "verified_at": "2026-12-16T01:29:43+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1071,7 +1071,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.02234",
-          "verified_at": "2026-12-14T19:26:10+08:00"
+          "verified_at": "2026-12-16T01:29:43+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -1252,17 +1252,17 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3747596",
       "pdf_url": "https://arxiv.org/pdf/2611.40722",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3747596",
-      "verified_at": "2026-12-12T20:54:20+08:00",
+      "verified_at": "2026-12-16T01:30:51+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3747596",
-          "verified_at": "2026-12-12T20:54:20+08:00"
+          "verified_at": "2026-12-16T01:30:51+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.40722",
-          "verified_at": "2026-12-14T19:26:10+08:00"
+          "verified_at": "2026-12-16T01:29:43+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2376,7 +2376,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.41905",
-          "verified_at": "2026-12-14T19:26:10+08:00"
+          "verified_at": "2026-12-16T01:29:43+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2566,7 +2566,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.39569",
-          "verified_at": "2026-12-14T19:26:10+08:00"
+          "verified_at": "2026-12-16T01:29:43+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -2755,12 +2755,12 @@
       "source_url": "https://doi.org/10.1007/s11263-026-03064-y",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-026-03064-y.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1007%2Fs11263-026-03064-y",
-      "verified_at": "2026-12-14T19:27:57+08:00",
+      "verified_at": "2026-12-16T01:30:50+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1007/s11263-026-03064-y",
-          "verified_at": "2026-12-14T19:27:57+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -2854,7 +2854,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-26T05:27:34Z",
       "registry_updated_at": "2026-11-26T05:27:35Z",
       "registry_registered_at": "2026-11-26T05:27:35Z",
@@ -2912,6 +2911,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4039,7 +4039,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:37:01Z",
       "registry_updated_at": "2026-11-10T09:37:02Z",
       "registry_registered_at": "2026-11-10T09:37:02Z",
@@ -4087,6 +4086,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T14:09:22+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -5911,7 +5911,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2606.00307",
-          "verified_at": "2026-12-08T16:56:34+08:00"
+          "verified_at": "2026-12-16T01:29:34+08:00"
         },
         {
           "name": "Crossref",
@@ -5925,13 +5925,8 @@
         }
       ],
       "review_status": "source-confirmed",
-      "venue_claim": "IEEE Robot. Autom. Lett. 11(11), 2026, 12519-12526",
-      "author_comment": "Accepted to IEEE Robotics and Automation Letters (RA-L) 2026",
-      "arxiv_updated_at": "2026-09-25T09:36:40Z",
       "publication_date_basis": "source-metadata",
-      "id": "paper-5b5442e8b2b02f02",
-      "year": 2026,
-      "summary_status": "generated",
+      "publication_date_note": "",
       "registry_created_at": "2026-06-02T03:48:27Z",
       "registry_updated_at": "2026-09-28T02:36:38Z",
       "registry_registered_at": "2026-06-02T03:48:27Z",
@@ -5989,6 +5984,12 @@
           "dateInformation": "v1"
         }
       ],
+      "author_comment": "Accepted to IEEE Robotics and Automation Letters (RA-L) 2026",
+      "id": "paper-5b5442e8b2b02f02",
+      "year": 2026,
+      "summary_status": "generated",
+      "venue_claim": "IEEE Robot. Autom. Lett. 11(11), 2026, 12519-12526",
+      "arxiv_updated_at": "2026-09-25T09:36:40Z",
       "summary_zh": "研究动机在于现有将SLAM与几何基础模型结合的工作直接利用其预测进行跟踪，易因模型能力与不确定性导致几何误差损害位姿估计。核心方法提出解耦框架，以经典基于特征的视觉SLAM实现鲁棒低延迟跟踪，几何基础模型仅用于建图；将建图锚定于SLAM位姿并跨深度尺度优化，通过关键帧子图构建、轻量子图尺度优化、投影点云融合及在线更新，避免误差传播并施加几何约束，从而兼顾一致性与精度。",
       "earliest_known_date": "2026-05-29",
       "summary_generated_at": "2026-10-25T08:08:24+08:00",
@@ -5999,7 +6000,17 @@
         "2377-3766",
         "2377-3774"
       ],
-      "publication_date_note": ""
+      "accepted_venue": "RA-L",
+      "accepted_year": 2026,
+      "acceptance_basis": "author_claim",
+      "acceptance_evidence": [
+        {
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2606.00307",
+          "kind": "datacite-arxiv-author-metadata",
+          "quote": "Accepted to IEEE Robotics and Automation Letters (RA-L) 2026"
+        }
+      ],
+      "acceptance_note": "作者在 arXiv 元数据中声明录用于 RA-L 2026；尚未独立核验官方录用记录，不视为正式出版。"
     },
     {
       "title": "SING3R-SLAM: Submap-Based Indoor Monocular Gaussian SLAM With 3D Reconstruction Priors",
@@ -10997,18 +11008,7 @@
       "curated": true,
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "ICML",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.27818",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted at ICML 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ICML 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "Rethinking 3D Shape Generation: Diffusion over Superquadrics",
@@ -17232,18 +17232,7 @@
         "2377-3774"
       ],
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "RA-L",
-      "accepted_year": null,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.26928",
-          "kind": "arxiv-author-comment",
-          "quote": "8 pages, 5 figures, accepted by IEEE Robotics and Automation Letters (RA-L)"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 RA-L（录用年份未注明）；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "UAF-LIVO: Uncertainty-Aware Feature-Based LiDAR-Inertial-Visual Odometry Robust to Cross-Modal Geometric Inconsistency",
@@ -19012,18 +19001,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_date_note": "",
-      "accepted_venue": "IROS",
-      "accepted_year": null,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.19307",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted to IEEE/RSJ IROS. 8 pages, 3 figures, 4 tables"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS（录用年份未注明）；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "Neural NMPC through signed distance field encoding for collision avoidance",
@@ -19166,18 +19144,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_date_note": "",
-      "accepted_venue": "IROS",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.29738",
-          "kind": "arxiv-author-comment",
-          "quote": "IROS 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "Multi-Resolution Voxelized Map-Based Stereo Visual-Inertial Odometry",
@@ -20066,18 +20033,7 @@
       "earliest_known_date": "2026-06-27",
       "catalogue_year": 2026,
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_date_note": "",
-      "accepted_venue": "IROS",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.28827",
-          "kind": "arxiv-author-comment",
-          "quote": "8 pages, 7 figures, accepted for publication at IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "LIT-GS: LiDAR-Inertial-Thermal 3D Gaussian Splatting for Illumination-Robust Mapping",
@@ -21068,18 +21024,7 @@
       "earliest_known_date": "2026-06-17",
       "catalogue_year": 2026,
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_date_note": "",
-      "accepted_venue": "IROS",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.19190",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted for presentation at the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "FAST-LIEO2: Fast and Tightly-Coupled LiDAR-Inertial-Event Odometry",
@@ -21230,18 +21175,7 @@
       },
       "catalogue_year": 2026,
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_date_note": "",
-      "accepted_venue": "IROS",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.26010",
-          "kind": "arxiv-author-comment",
-          "quote": "8 pages, accepted for publication at IROS2026 (IEEE/RSJ International Conference on Intelligent Robots and Systems 2026)"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "Energy-Aware Collaborative Exploration for a UAV–UGV Team",
@@ -24712,18 +24646,7 @@
         "2377-3774"
       ],
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "RA-L",
-      "accepted_year": null,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.16474",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted for publication in IEEE Robotics and Automation Letters (RA-L)"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 RA-L（录用年份未注明）；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "Learning From Mistakes: Loss-Aware Memory Enhanced Continual Learning for LiDAR Place Recognition",
@@ -25078,18 +25001,7 @@
         "2377-3774"
       ],
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "RA-L",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.24767",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted by RA-L 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 RA-L 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "CodedVO: Coded Visual Odometry",
@@ -26330,7 +26242,6 @@
       ],
       "review_status": "acceptance-claimed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-07-21T03:07:00Z",
       "registry_updated_at": "2026-07-21T03:07:01Z",
       "registry_registered_at": "2026-07-21T03:07:01Z",
@@ -26368,6 +26279,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "arxiv_updated_at": "2026-12-08T09:47:58Z",
+      "publication_date_note": "",
       "accepted_venue": "IROS",
       "accepted_year": 2026,
       "acceptance_basis": "author_claim",
@@ -36996,7 +36908,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2509.18068",
-          "verified_at": "2026-12-14T19:26:05+08:00"
+          "verified_at": "2026-12-16T01:29:40+08:00"
         },
         {
           "name": "Crossref",
@@ -38936,7 +38848,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2025-08-28T01:44:35Z",
       "registry_updated_at": "2026-03-24T04:15:05Z",
       "registry_registered_at": "2025-08-28T01:44:36Z",
@@ -38986,7 +38897,8 @@
       "summary_zh": "无人机与卫星训练图像的 GPS 误差会导致配对错位，使所谓正样本仅部分对应。PAUL 联合利用不确定性和损失模式区分样本，再评估局部高置信区域进行增强，并通过双网络相互监督继续利用带噪数据。论文系统研究不同噪声比例下的跨视角检索，验证对实际位置标注偏移的鲁棒性。",
       "curated": true,
       "earliest_known_date": "2025-08",
-      "catalogue_year": 2026
+      "catalogue_year": 2026,
+      "publication_date_note": ""
     },
     {
       "title": "PAGTM: Position and Attention-Guided Token Merging for Efficient Visual Place Recognition",
@@ -40274,18 +40186,7 @@
       "summary_generated_at": "2026-10-25T08:08:47+08:00",
       "summary_model": "hy3",
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "ICRA",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.19874",
-          "kind": "arxiv-author-comment",
-          "quote": "ICRA 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ICRA 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "MM-TRELLIS: Point-Cloud Guided Multi-Modal 3D Vehicle Generation in Autonomous Driving",
@@ -45182,7 +45083,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2511.21083",
-          "verified_at": "2026-12-14T19:26:05+08:00"
+          "verified_at": "2026-12-16T01:29:40+08:00"
         },
         {
           "name": "arXiv",
@@ -45253,8 +45154,8 @@
       "acceptance_basis": "author_claim",
       "acceptance_evidence": [
         {
-          "url": "https://arxiv.org/abs/2511.21083",
-          "kind": "arxiv-author-comment",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2511.21083",
+          "kind": "datacite-arxiv-author-metadata",
           "quote": "Accepted to the CVPR 2026 Main Track"
         }
       ],
@@ -48264,12 +48165,12 @@
       "doi": "10.1109/icra57385.2026.11696179",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696179",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696179",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-16T01:30:48+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696179",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-16T01:30:48+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -51080,7 +50981,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2605.19209",
-          "verified_at": "2026-12-14T19:25:51+08:00"
+          "verified_at": "2026-12-16T01:29:36+08:00"
         },
         {
           "name": "arXiv",
@@ -53719,7 +53620,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1007/s11263-026-02780-9",
-          "verified_at": "2026-12-14T19:27:57+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         },
         {
           "name": "arXiv",
@@ -58420,7 +58321,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2604.05354",
-          "verified_at": "2026-12-14T19:26:05+08:00"
+          "verified_at": "2026-12-16T01:29:40+08:00"
         },
         {
           "name": "arXiv",
@@ -59149,7 +59050,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-04-02T01:59:38Z",
       "registry_updated_at": "2026-04-02T01:59:39Z",
       "registry_registered_at": "2026-04-02T01:59:39Z",
@@ -59203,6 +59103,7 @@
       "earliest_known_date": "2026-04-01",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -60804,7 +60705,6 @@
       ],
       "review_status": "acceptance-claimed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-04-01T02:06:32Z",
       "registry_updated_at": "2026-12-08T11:01:43Z",
       "registry_registered_at": "2026-04-01T02:06:33Z",
@@ -60859,6 +60759,7 @@
       "arxiv_updated_at": "2026-12-05T08:44:18Z",
       "earliest_known_date": "2026-03-31",
       "catalogue_year": 2026,
+      "publication_date_note": "",
       "accepted_venue": "RA-L",
       "accepted_year": null,
       "acceptance_basis": "author_claim",
@@ -63377,7 +63278,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i9.37633",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37633/41595",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i9.37633",
-      "verified_at": "2026-11-10T13:06:36+08:00",
+      "verified_at": "2026-12-16T01:30:58+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -63387,7 +63288,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i9.37633",
-          "verified_at": "2026-11-10T13:06:36+08:00"
+          "verified_at": "2026-12-16T01:30:58+08:00"
         },
         {
           "name": "arXiv",
@@ -63608,7 +63509,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i3.37158",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37158/41120",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i3.37158",
-      "verified_at": "2026-12-05T13:06:00+08:00",
+      "verified_at": "2026-12-16T01:30:57+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -63618,7 +63519,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i3.37158",
-          "verified_at": "2026-12-05T13:06:00+08:00"
+          "verified_at": "2026-12-16T01:30:57+08:00"
         },
         {
           "name": "arXiv",
@@ -63796,7 +63697,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i5.37328",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37328/41290",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i5.37328",
-      "verified_at": "2026-12-12T20:54:24+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -63806,7 +63707,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i5.37328",
-          "verified_at": "2026-12-12T20:54:24+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         },
         {
           "name": "arXiv",
@@ -64025,12 +63926,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i12.37960",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37960/41922",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i12.37960",
-      "verified_at": "2026-11-10T13:06:33+08:00",
+      "verified_at": "2026-12-16T01:30:57+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i12.37960",
-          "verified_at": "2026-11-10T13:06:33+08:00"
+          "verified_at": "2026-12-16T01:30:57+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -64117,12 +64018,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i13.38053",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38053/42015",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i13.38053",
-      "verified_at": "2026-11-10T13:06:38+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i13.38053",
-          "verified_at": "2026-11-10T13:06:38+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         },
         {
           "name": "arXiv",
@@ -64172,7 +64073,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i16.38362",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38362/42324",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i16.38362",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -64182,7 +64083,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i16.38362",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -64355,12 +64256,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i24.39052",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/39052/43014",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i24.39052",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i24.39052",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -64542,7 +64443,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i12.37939",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37939/41901",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i12.37939",
-      "verified_at": "2026-11-10T13:06:38+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -64552,7 +64453,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i12.37939",
-          "verified_at": "2026-11-10T13:06:38+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         },
         {
           "name": "arXiv",
@@ -64914,12 +64815,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i8.37584",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37584/41546",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i8.37584",
-      "verified_at": "2026-11-10T13:06:27+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i8.37584",
-          "verified_at": "2026-11-10T13:06:27+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -65194,7 +65095,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i4.37259",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37259/41221",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i4.37259",
-      "verified_at": "2026-11-10T13:06:27+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -65204,7 +65105,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i4.37259",
-          "verified_at": "2026-11-10T13:06:27+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         },
         {
           "name": "arXiv",
@@ -65382,12 +65283,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i5.37360",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37360/41322",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i5.37360",
-      "verified_at": "2026-11-27T23:47:30+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i5.37360",
-          "verified_at": "2026-11-27T23:47:30+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -65515,7 +65416,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i7.37500",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37500/41462",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i7.37500",
-      "verified_at": "2026-12-04T19:59:31+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -65525,7 +65426,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i7.37500",
-          "verified_at": "2026-12-04T19:59:31+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         },
         {
           "name": "arXiv",
@@ -65934,7 +65835,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i4.37312",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37312/41274",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i4.37312",
-      "verified_at": "2026-11-22T21:46:14+08:00",
+      "verified_at": "2026-12-16T01:30:57+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -65944,7 +65845,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i4.37312",
-          "verified_at": "2026-11-22T21:46:14+08:00"
+          "verified_at": "2026-12-16T01:30:57+08:00"
         },
         {
           "name": "arXiv",
@@ -66241,12 +66142,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i8.37561",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37561/41523",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i8.37561",
-      "verified_at": "2026-11-10T13:06:27+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i8.37561",
-          "verified_at": "2026-11-10T13:06:27+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -66281,7 +66182,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i12.37991",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37991/41953",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i12.37991",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -66291,7 +66192,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i12.37991",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -66375,12 +66276,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i14.38207",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38207/42169",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i14.38207",
-      "verified_at": "2026-11-10T13:06:33+08:00",
+      "verified_at": "2026-12-16T01:30:57+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i14.38207",
-          "verified_at": "2026-11-10T13:06:33+08:00"
+          "verified_at": "2026-12-16T01:30:57+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -66417,7 +66318,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i14.38143",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38143/42105",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i14.38143",
-      "verified_at": "2026-11-16T22:15:01+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -66427,7 +66328,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i14.38143",
-          "verified_at": "2026-11-16T22:15:01+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -66937,12 +66838,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i16.38348",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38348/42310",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i16.38348",
-      "verified_at": "2026-11-10T13:06:38+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i16.38348",
-          "verified_at": "2026-11-10T13:06:38+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -67165,12 +67066,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i11.37892",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37892/41854",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i11.37892",
-      "verified_at": "2026-11-10T13:06:33+08:00",
+      "verified_at": "2026-12-16T01:30:57+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i11.37892",
-          "verified_at": "2026-11-10T13:06:33+08:00"
+          "verified_at": "2026-12-16T01:30:57+08:00"
         },
         {
           "name": "arXiv",
@@ -67403,7 +67304,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i7.37498",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37498/41460",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i7.37498",
-      "verified_at": "2026-11-10T13:06:36+08:00",
+      "verified_at": "2026-12-16T01:30:58+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -67413,7 +67314,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i7.37498",
-          "verified_at": "2026-11-10T13:06:36+08:00"
+          "verified_at": "2026-12-16T01:30:58+08:00"
         },
         {
           "name": "arXiv",
@@ -67589,12 +67490,17 @@
       ],
       "published": "2026-03-14",
       "venue": "AAAI",
+      "venue_full": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "venue_issns": [
+        "2159-5399",
+        "2374-3468"
+      ],
       "publication_status": "published",
       "categories": [
         "point-processing"
       ],
       "abstract": "Adversarial attacks pose a significant threat to learning-based 3D point cloud models, critically undermining their reliability in security-sensitive applications. Existing defense methods often suffer from (1) high computational overhead and (2) poor generalization ability across diverse attack types. To bridge these gaps, we propose a novel yet efficient teacher-student framework, namely Multimodal Robust Prompt Distillation (MRPD) for distilling robust 3D point cloud model. It learns lightweight prompts by aligning student point cloud model's features with robust embeddings from three distinct teachers: a vision model processing depth projections, a high-performance 3D model, and a text encoder. To ensure a reliable knowledge transfer, this distillation is guided by a confidence-gated mechanism which dynamically balances the contribution of all input modalities. Notably, since the distillation is all during the training stage, there is no additional computational cost at inference. Extensive experiments demonstrate that MRPD substantially outperforms state-of-the-art defense methods against a wide range of white-box and black-box attacks, while even achieving better performance on clean data. Our work presents a new, practical paradigm for building robust 3D vision systems by efficiently harnessing multimodal knowledge.",
-      "arxiv_id": "2511.21574",
+      "doi": "10.1609/aaai.v40i6.42429",
       "source_url": "https://doi.org/10.1609/aaai.v40i6.42429",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/42429/46390",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i6.42429",
@@ -67603,7 +67509,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i6.42429",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "AAAI 官方论文页",
@@ -67622,12 +67528,12 @@
         }
       ],
       "review_status": "included",
-      "arxiv_updated_at": "2025-11-26T16:49:38Z",
-      "publication_date_basis": "source-metadata",
       "id": "paper-9160417c958dcf49",
       "year": 2026,
       "summary_status": "reviewed",
-      "doi": "10.1609/aaai.v40i6.42429",
+      "arxiv_id": "2511.21574",
+      "arxiv_updated_at": "2025-11-26T16:49:38Z",
+      "publication_date_basis": "source-metadata",
       "registry_created_at": "2025-11-27T03:01:25Z",
       "registry_updated_at": "2025-11-27T03:01:26Z",
       "registry_registered_at": "2025-11-27T03:01:26Z",
@@ -67658,11 +67564,6 @@
           "date": "2025",
           "dateType": "Issued"
         }
-      ],
-      "venue_full": "Proceedings of the AAAI Conference on Artificial Intelligence",
-      "venue_issns": [
-        "2159-5399",
-        "2374-3468"
       ],
       "summary_zh": "点云模型容易受到对抗扰动影响，而现有防御方法常有计算开销大、跨攻击泛化不足的问题。MRPD采用教师—学生蒸馏框架，利用深度投影视觉模型、高性能三维模型与文本编码器提供多模态鲁棒知识。它以轻量提示对齐学生特征，并通过置信度门控动态平衡不同教师的贡献。知识迁移只发生在训练阶段，因此提升防御能力时无需增加推理计算。",
       "abstract_source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/42429",
@@ -67826,7 +67727,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i45.41210",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/41210/45171",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i45.41210",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -67836,7 +67737,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i45.41210",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -68011,12 +67912,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i4.37256",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37256/41218",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i4.37256",
-      "verified_at": "2026-11-10T13:06:27+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i4.37256",
-          "verified_at": "2026-11-10T13:06:27+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -68229,7 +68130,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i8.37524",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37524/41486",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i8.37524",
-      "verified_at": "2026-11-10T13:06:27+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -68239,7 +68140,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i8.37524",
-          "verified_at": "2026-11-10T13:06:27+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         },
         {
           "name": "arXiv",
@@ -68598,7 +68499,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i4.37213",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37213/41175",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i4.37213",
-      "verified_at": "2026-11-19T22:54:06+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -68608,7 +68509,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i4.37213",
-          "verified_at": "2026-11-19T22:54:06+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         },
         {
           "name": "arXiv",
@@ -69121,7 +69022,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i28.39562",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/39562/43523",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i28.39562",
-      "verified_at": "2026-12-01T20:54:42+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -69131,7 +69032,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i28.39562",
-          "verified_at": "2026-12-01T20:54:42+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         },
         {
           "name": "arXiv",
@@ -69217,12 +69118,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i13.38062",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38062/42024",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i13.38062",
-      "verified_at": "2026-12-13T18:43:03+08:00",
+      "verified_at": "2026-12-16T01:30:51+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i13.38062",
-          "verified_at": "2026-12-13T18:43:03+08:00"
+          "verified_at": "2026-12-16T01:30:51+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -69434,7 +69335,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i5.37324",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37324/41286",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i5.37324",
-      "verified_at": "2026-12-14T19:28:40+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -69444,7 +69345,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i5.37324",
-          "verified_at": "2026-12-14T19:28:40+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         },
         {
           "name": "arXiv",
@@ -69580,7 +69481,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i15.38257",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38257/42219",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i15.38257",
-      "verified_at": "2026-11-10T13:06:38+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -69590,7 +69491,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i15.38257",
-          "verified_at": "2026-11-10T13:06:38+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         },
         {
           "name": "arXiv",
@@ -69713,7 +69614,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i10.37772",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37772/41734",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i10.37772",
-      "verified_at": "2026-11-10T13:06:36+08:00",
+      "verified_at": "2026-12-16T01:30:58+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -69723,7 +69624,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i10.37772",
-          "verified_at": "2026-11-10T13:06:36+08:00"
+          "verified_at": "2026-12-16T01:30:58+08:00"
         },
         {
           "name": "arXiv",
@@ -70096,7 +69997,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i16.38353",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38353/42315",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i16.38353",
-      "verified_at": "2026-11-10T13:06:36+08:00",
+      "verified_at": "2026-12-16T01:30:58+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -70106,7 +70007,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i16.38353",
-          "verified_at": "2026-11-10T13:06:36+08:00"
+          "verified_at": "2026-12-16T01:30:58+08:00"
         },
         {
           "name": "arXiv",
@@ -70904,7 +70805,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i4.37239",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37239/41201",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i4.37239",
-      "verified_at": "2026-12-10T19:59:15+08:00",
+      "verified_at": "2026-12-16T01:30:58+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -70914,7 +70815,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i4.37239",
-          "verified_at": "2026-12-10T19:59:15+08:00"
+          "verified_at": "2026-12-16T01:30:58+08:00"
         },
         {
           "name": "arXiv",
@@ -71044,12 +70945,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i5.37343",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37343/41305",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i5.37343",
-      "verified_at": "2026-11-10T13:06:33+08:00",
+      "verified_at": "2026-12-16T01:30:57+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i5.37343",
-          "verified_at": "2026-11-10T13:06:33+08:00"
+          "verified_at": "2026-12-16T01:30:57+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -71353,7 +71254,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i22.38914",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38914/42876",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i22.38914",
-      "verified_at": "2026-12-14T19:28:40+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -71363,7 +71264,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i22.38914",
-          "verified_at": "2026-12-14T19:28:40+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         },
         {
           "name": "arXiv",
@@ -71540,7 +71441,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i7.37484",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37484/41446",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i7.37484",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -71550,7 +71451,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i7.37484",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -71941,7 +71842,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i11.37818",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37818/41780",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i11.37818",
-      "verified_at": "2026-11-13T11:59:06+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -71951,7 +71852,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i11.37818",
-          "verified_at": "2026-11-13T11:59:06+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -72027,7 +71928,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i5.37352",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37352/41314",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i5.37352",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -72037,7 +71938,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i5.37352",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -72114,7 +72015,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i16.38377",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38377/42339",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i16.38377",
-      "verified_at": "2026-11-10T13:06:34+08:00",
+      "verified_at": "2026-12-16T01:30:57+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -72124,7 +72025,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i16.38377",
-          "verified_at": "2026-11-10T13:06:34+08:00"
+          "verified_at": "2026-12-16T01:30:57+08:00"
         },
         {
           "name": "arXiv",
@@ -72383,7 +72284,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i7.37422",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37422/41384",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i7.37422",
-      "verified_at": "2026-11-10T13:06:27+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -72393,7 +72294,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i7.37422",
-          "verified_at": "2026-11-10T13:06:27+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         },
         {
           "name": "arXiv",
@@ -72703,12 +72604,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i6.42432",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/42432/46393",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i6.42432",
-      "verified_at": "2026-12-14T19:28:40+08:00",
+      "verified_at": "2026-12-16T01:30:51+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i6.42432",
-          "verified_at": "2026-12-14T19:28:40+08:00"
+          "verified_at": "2026-12-16T01:30:51+08:00"
         },
         {
           "name": "arXiv",
@@ -72850,12 +72751,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i16.38323",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38323/42285",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i16.38323",
-      "verified_at": "2026-11-10T13:06:38+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i16.38323",
-          "verified_at": "2026-11-10T13:06:38+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -72896,12 +72797,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i8.37563",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37563/41525",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i8.37563",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i8.37563",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -73182,7 +73083,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i3.37187",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37187/41149",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i3.37187",
-      "verified_at": "2026-11-10T13:06:30+08:00",
+      "verified_at": "2026-12-16T01:30:55+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -73192,7 +73093,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i3.37187",
-          "verified_at": "2026-11-10T13:06:30+08:00"
+          "verified_at": "2026-12-16T01:30:55+08:00"
         },
         {
           "name": "arXiv",
@@ -73571,7 +73472,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i7.37434",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37434/41396",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i7.37434",
-      "verified_at": "2026-11-10T13:06:27+08:00",
+      "verified_at": "2026-12-16T01:30:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -73581,7 +73482,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i7.37434",
-          "verified_at": "2026-11-10T13:06:27+08:00"
+          "verified_at": "2026-12-16T01:30:54+08:00"
         },
         {
           "name": "arXiv",
@@ -73722,12 +73623,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i5.37325",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37325/41287",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i5.37325",
-      "verified_at": "2026-11-10T21:56:18+08:00",
+      "verified_at": "2026-12-16T01:30:59+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i5.37325",
-          "verified_at": "2026-11-10T21:56:18+08:00"
+          "verified_at": "2026-12-16T01:30:59+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -77174,7 +77075,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3662643",
-          "verified_at": "2026-12-12T20:54:30+08:00"
+          "verified_at": "2026-12-16T01:30:51+08:00"
         },
         {
           "name": "arXiv",
@@ -80752,12 +80653,12 @@
       "doi": "10.1109/lra.2025.3645658",
       "source_url": "https://doi.org/10.1109/lra.2025.3645658",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3645658",
-      "verified_at": "2026-12-11T20:44:20+08:00",
+      "verified_at": "2026-12-16T01:30:48+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3645658",
-          "verified_at": "2026-12-11T20:44:20+08:00"
+          "verified_at": "2026-12-16T01:30:48+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -84489,7 +84390,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.16897",
-          "verified_at": "2026-12-14T19:26:00+08:00"
+          "verified_at": "2026-12-16T01:29:39+08:00"
         },
         {
           "name": "arXiv RSS",
@@ -84560,8 +84461,8 @@
       "acceptance_basis": "author_claim",
       "acceptance_evidence": [
         {
-          "url": "https://arxiv.org/abs/2612.16897",
-          "kind": "arxiv-author-comment",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.16897",
+          "kind": "datacite-arxiv-author-metadata",
           "quote": "Accepted to IEEE Robotics and Automation Letters (RA-L), 2026. 9 pages"
         }
       ],
@@ -85234,18 +85135,7 @@
       "summary_generated_at": "2026-10-28T14:08:16+08:00",
       "summary_model": "hy3",
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "ECCV",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2607.00189",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted to ECCV 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ECCV 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "VLM$^3$: Vision Language Models Are Native 3D Learners",
@@ -93925,12 +93815,12 @@
       "doi": "10.1109/lra.2026.3762847",
       "source_url": "https://doi.org/10.1109/lra.2026.3762847",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3762847",
-      "verified_at": "2026-12-12T20:54:20+08:00",
+      "verified_at": "2026-12-16T01:30:51+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3762847",
-          "verified_at": "2026-12-12T20:54:20+08:00"
+          "verified_at": "2026-12-16T01:30:51+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -94361,18 +94251,7 @@
       "summary_model": "hy3",
       "abstract_source_url": "https://icml.cc/static/virtual/data/icml-2026-abstracts.json",
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "ICML",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2607.02515",
-          "kind": "arxiv-author-comment",
-          "quote": "ICML 2026."
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ICML 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "PointCNN++: Performant Convolution on Native Points",
@@ -95774,18 +95653,7 @@
       "summary_generated_at": "2026-10-29T08:07:35+08:00",
       "summary_model": "hy3",
       "catalogue_year": 2026,
-      "publication_date_note": "",
-      "accepted_venue": "ECCV",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2607.00176",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted for publication at the 19th European Conference on Computer Vision (ECCV) 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ECCV 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "PGCR: Pose-Geometry Coupled Reasoning for Image-to-Point Cloud Registration",
@@ -98421,7 +98289,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2606.06312",
-          "verified_at": "2026-12-14T19:26:00+08:00"
+          "verified_at": "2026-12-16T01:29:39+08:00"
         },
         {
           "name": "arXiv",
@@ -98481,8 +98349,8 @@
       "acceptance_basis": "author_claim",
       "acceptance_evidence": [
         {
-          "url": "https://arxiv.org/abs/2606.06312",
-          "kind": "arxiv-author-comment",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2606.06312",
+          "kind": "datacite-arxiv-author-metadata",
           "quote": "9 pages, 6 figures, accepted to IEEE RA-L"
         }
       ],
@@ -98867,12 +98735,12 @@
       "doi": "10.1109/lra.2026.3761628",
       "source_url": "https://doi.org/10.1109/lra.2026.3761628",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3761628",
-      "verified_at": "2026-12-12T20:54:24+08:00",
+      "verified_at": "2026-12-16T01:30:50+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3761628",
-          "verified_at": "2026-12-12T20:54:24+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -99114,17 +98982,6 @@
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
       "publication_date_note": "",
-      "accepted_venue": "ECCV",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2607.00090",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted to ECCV 2026, 28 pages including supplementary material"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ECCV 2026；尚未独立核验官方录用记录，不视为正式出版。",
       "summary_zh": ""
     },
     {
@@ -99371,17 +99228,6 @@
         "2160-9292"
       ],
       "publication_date_note": "",
-      "accepted_venue": "TPAMI",
-      "accepted_year": null,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2608.04106",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted for publication in IEEE Transactions on Pattern Analysis and Machine Intelligence."
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 TPAMI（录用年份未注明）；尚未独立核验官方录用记录，不视为正式出版。",
       "summary_zh": ""
     },
     {
@@ -101158,6 +101004,47 @@
       "summary_zh": ""
     },
     {
+      "title": "Improving Map Consistency in Graph-Based LiDAR SLAM Through Information-Aware Odometry and Retroactive Loop Closure",
+      "authors": [
+        "Saurabh Gupta",
+        "Niklas Trekel",
+        "Louis Bonerath",
+        "Cyrill Stachniss"
+      ],
+      "published": "2026",
+      "venue": "RA-L",
+      "venue_full": "IEEE Robotics and Automation Letters",
+      "venue_issns": [
+        "2377-3766",
+        "2377-3774"
+      ],
+      "publication_status": "published",
+      "categories": [
+        "place-recognition",
+        "point-localization"
+      ],
+      "doi": "10.1109/lra.2026.3762828",
+      "source_url": "https://doi.org/10.1109/lra.2026.3762828",
+      "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3762828",
+      "verified_at": "2026-12-16T01:30:50+08:00",
+      "source_records": [
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/lra.2026.3762828",
+          "verified_at": "2026-12-16T01:30:50+08:00"
+        }
+      ],
+      "review_status": "source-confirmed",
+      "id": "paper-6cbf918f32d0d91a",
+      "year": 2026,
+      "summary_status": "pending",
+      "publication_date_basis": "source-metadata",
+      "publication_date_note": "",
+      "summary_zh": "",
+      "earliest_known_date": "2026",
+      "catalogue_year": 2026
+    },
+    {
       "title": "Implicit Neural Compression of Point Clouds",
       "authors": [
         "Hongning Ruan",
@@ -101981,17 +101868,6 @@
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
       "publication_date_note": "",
-      "accepted_venue": "ECCV",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2607.05493",
-          "kind": "arxiv-author-comment",
-          "quote": "ECCV 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ECCV 2026；尚未独立核验官方录用记录，不视为正式出版。",
       "summary_zh": ""
     },
     {
@@ -102722,17 +102598,6 @@
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
       "publication_date_note": "",
-      "accepted_venue": "ECCV",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2607.02486",
-          "kind": "arxiv-author-comment",
-          "quote": "ECCV 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ECCV 2026；尚未独立核验官方录用记录，不视为正式出版。",
       "summary_zh": ""
     },
     {
@@ -102810,12 +102675,12 @@
       "doi": "10.1109/lra.2026.3761273",
       "source_url": "https://doi.org/10.1109/lra.2026.3761273",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3761273",
-      "verified_at": "2026-12-12T20:54:20+08:00",
+      "verified_at": "2026-12-16T01:30:51+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3761273",
-          "verified_at": "2026-12-12T20:54:20+08:00"
+          "verified_at": "2026-12-16T01:30:51+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -103381,7 +103246,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2602.08550",
-          "verified_at": "2026-12-14T19:26:05+08:00"
+          "verified_at": "2026-12-16T01:29:40+08:00"
         },
         {
           "name": "ICLR official proceedings",
@@ -110715,17 +110580,6 @@
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
       "publication_date_note": "",
-      "accepted_venue": "ECCV",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2607.01272",
-          "kind": "arxiv-author-comment",
-          "quote": "We are pleased to announce that this paper has been accepted by the 19th European Conference on Computer Vision (ECCV 2026)."
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ECCV 2026；尚未独立核验官方录用记录，不视为正式出版。",
       "summary_zh": ""
     },
     {
@@ -111255,17 +111109,6 @@
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
       "publication_date_note": "",
-      "accepted_venue": "ECCV",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://arxiv.org/abs/2606.31077",
-          "kind": "arxiv-author-comment",
-          "quote": "Accepted by ECCV 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 ECCV 2026；尚未独立核验官方录用记录，不视为正式出版。",
       "summary_zh": ""
     },
     {
@@ -115155,7 +114998,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3623022",
-          "verified_at": "2026-12-08T16:58:46+08:00"
+          "verified_at": "2026-12-16T01:30:47+08:00"
         },
         {
           "name": "arXiv 作者预印本（标题与全体作者核对）",
@@ -116327,12 +116170,12 @@
       "doi": "10.1109/lra.2025.3619745",
       "source_url": "https://doi.org/10.1109/lra.2025.3619745",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3619745",
-      "verified_at": "2026-12-08T16:58:34+08:00",
+      "verified_at": "2026-12-16T01:30:50+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3619745",
-          "verified_at": "2026-12-08T16:58:34+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -116882,7 +116725,7 @@
       "source_url": "https://doi.org/10.1109/lra.2025.3617733",
       "pdf_url": "https://ieeexplore.ieee.org/ielam/7083369/11169302/11192612-aam.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3617733",
-      "verified_at": "2026-12-08T16:58:34+08:00",
+      "verified_at": "2026-12-16T01:30:50+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -116892,7 +116735,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3617733",
-          "verified_at": "2026-12-08T16:58:34+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         },
         {
           "name": "arXiv",
@@ -123433,7 +123276,7 @@
       "source_url": "https://doi.org/10.1109/iccv51701.2025.00307",
       "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Kreber_Guiding_Diffusion-Based_Articulated_Object_Generation_by_Partial_Point_Cloud_Alignment_ICCV_2025_paper.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficcv51701.2025.00307",
-      "verified_at": "2026-12-08T01:51:05+08:00",
+      "verified_at": "2026-12-16T01:30:47+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -123443,7 +123286,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iccv51701.2025.00307",
-          "verified_at": "2026-12-08T01:51:05+08:00"
+          "verified_at": "2026-12-16T01:30:47+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -124807,12 +124650,12 @@
       "doi": "10.1109/iccv51701.2025.02391",
       "source_url": "https://doi.org/10.1109/iccv51701.2025.02391",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficcv51701.2025.02391",
-      "verified_at": "2026-12-08T01:51:08+08:00",
+      "verified_at": "2026-12-16T01:30:47+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iccv51701.2025.02391",
-          "verified_at": "2026-12-08T01:51:08+08:00"
+          "verified_at": "2026-12-16T01:30:47+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -139451,7 +139294,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2025.3572584",
-          "verified_at": "2026-12-14T19:27:57+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         },
         {
           "name": "西澳大学作者机构库",
@@ -143409,12 +143252,12 @@
       "doi": "10.1109/lra.2025.3575644",
       "source_url": "https://doi.org/10.1109/lra.2025.3575644",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3575644",
-      "verified_at": "2026-12-13T18:42:58+08:00",
+      "verified_at": "2026-12-16T01:30:47+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3575644",
-          "verified_at": "2026-12-13T18:42:58+08:00"
+          "verified_at": "2026-12-16T01:30:47+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -145663,7 +145506,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.01642",
-          "verified_at": "2026-12-06T12:45:49+08:00"
+          "verified_at": "2026-12-16T01:30:47+08:00"
         },
         {
           "name": "CVF 官方论文页",
@@ -146871,7 +146714,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.00499",
-          "verified_at": "2026-12-14T19:28:19+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -150116,7 +149959,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.02537",
-          "verified_at": "2026-12-13T18:42:58+08:00"
+          "verified_at": "2026-12-16T01:30:47+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -152793,7 +152636,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.00130",
-          "verified_at": "2026-12-13T18:42:58+08:00"
+          "verified_at": "2026-12-16T01:30:47+08:00"
         },
         {
           "name": "arXiv",
@@ -164338,7 +164181,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3555937",
-          "verified_at": "2026-12-14T19:28:08+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         },
         {
           "name": "arXiv author manuscript",
@@ -164619,12 +164462,12 @@
       "doi": "10.1109/lra.2025.3548866",
       "source_url": "https://doi.org/10.1109/lra.2025.3548866",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3548866",
-      "verified_at": "2026-12-07T13:03:25+08:00",
+      "verified_at": "2026-12-16T01:30:45+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3548866",
-          "verified_at": "2026-12-07T13:03:25+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -167148,12 +166991,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i18.34144",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34144/36299",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i18.34144",
-      "verified_at": "2026-12-03T03:03:25+08:00",
+      "verified_at": "2026-12-16T01:30:45+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i18.34144",
-          "verified_at": "2026-12-03T03:03:25+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -167940,12 +167783,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i10.33161",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/33161/35316",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i10.33161",
-      "verified_at": "2026-12-13T18:42:58+08:00",
+      "verified_at": "2026-12-16T01:30:45+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i10.33161",
-          "verified_at": "2026-12-13T18:42:58+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -170428,7 +170271,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i5.32560",
-          "verified_at": "2026-12-01T20:55:02+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         },
         {
           "name": "AAAI official abstract",
@@ -170954,12 +170797,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i6.32648",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32648/34803",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i6.32648",
-      "verified_at": "2026-12-03T03:03:25+08:00",
+      "verified_at": "2026-12-16T01:30:45+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i6.32648",
-          "verified_at": "2026-12-03T03:03:25+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -171086,12 +170929,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i5.32537",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32537/34692",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i5.32537",
-      "verified_at": "2026-12-03T03:03:29+08:00",
+      "verified_at": "2026-12-16T01:30:45+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i5.32537",
-          "verified_at": "2026-12-03T03:03:29+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -171334,6 +171177,11 @@
       ],
       "published": "2025-04-11",
       "venue": "AAAI",
+      "venue_full": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "venue_issns": [
+        "2159-5399",
+        "2374-3468"
+      ],
       "publication_status": "published",
       "categories": [
         "point-processing",
@@ -171341,7 +171189,6 @@
         "visual-localization"
       ],
       "abstract": "The method for image-to-point cloud registration typically determines the rigid transformation using a coarse-to-fine pipeline. However, directly and uniformly matching image patches with point cloud patches may lead to focusing on incorrect noise patches during matching while ignoring key ones. Moreover, due to the significant differences between image and point cloud modalities, it may be challenging to bridge the domain gap without specific improvements in design. To address the above issues, we innovatively propose the Uncertainty-aware Hierarchical Matching Module (UHMM) and the Adversarial Modal Alignment Module (AMAM). Within the UHMM, we model the uncertainty of critical information in image patches and facilitate multi-level fusion interactions between image and point cloud features. In the AMAM, we design an adversarial approach to reduce the domain gap between image and point cloud. Extensive experiments and ablation studies on RGB-D Scene V2 and 7-Scenes benchmarks demonstrate the superiority of our method, making it a state-of-the-art approach for image-to-point cloud registration tasks.",
-      "arxiv_id": "2504.01641",
       "doi": "10.1609/aaai.v39i3.32251",
       "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/32251",
       "pdf_url": "https://arxiv.org/pdf/2504.01641",
@@ -171356,7 +171203,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i3.32251",
-          "verified_at": "2026-12-04T06:44:48+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         },
         {
           "name": "arXiv",
@@ -171365,18 +171212,14 @@
         }
       ],
       "review_status": "included",
+      "id": "aaai-2025-62fc016f0855",
+      "year": 2025,
+      "summary_status": "reviewed",
+      "arxiv_id": "2504.01641",
       "venue_claim": "Proc AAAI Conf Artif Intell 39(3), 2491-2499, 2025",
       "author_comment": "AAAI2025accept",
       "arxiv_updated_at": "2025-04-02T11:43:55Z",
       "publication_date_basis": "source-metadata",
-      "id": "aaai-2025-62fc016f0855",
-      "year": 2025,
-      "summary_status": "reviewed",
-      "venue_full": "Proceedings of the AAAI Conference on Artificial Intelligence",
-      "venue_issns": [
-        "2159-5399",
-        "2374-3468"
-      ],
       "registry_created_at": "2025-04-03T02:04:59Z",
       "registry_updated_at": "2025-04-15T04:09:26Z",
       "registry_registered_at": "2025-04-03T02:05:00Z",
@@ -171926,12 +171769,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i10.33152",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/33152/35307",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i10.33152",
-      "verified_at": "2026-12-04T06:44:47+08:00",
+      "verified_at": "2026-12-16T01:30:45+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i10.33152",
-          "verified_at": "2026-12-04T06:44:47+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -176944,7 +176787,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3539093",
-          "verified_at": "2026-12-01T20:54:59+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         },
         {
           "name": "arXiv",
@@ -190443,7 +190286,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3619051",
-          "verified_at": "2026-12-14T19:28:08+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         },
         {
           "name": "Author manuscript on arXiv",
@@ -194939,7 +194782,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3613467",
-          "verified_at": "2026-12-10T19:59:11+08:00"
+          "verified_at": "2026-12-16T01:30:45+08:00"
         },
         {
           "name": "IEEE Xplore official abstract",
@@ -196613,7 +196456,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2024.3502198",
-          "verified_at": "2026-12-14T19:28:08+08:00"
+          "verified_at": "2026-12-16T01:30:50+08:00"
         }
       ],
       "review_status": "included",
@@ -199529,12 +199372,12 @@
       "source_url": "https://doi.org/10.1109/tro.2025.3588442",
       "pdf_url": "https://arxiv.org/pdf/2506.21077",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftro.2025.3588442",
-      "verified_at": "2026-12-10T19:59:11+08:00",
+      "verified_at": "2026-12-16T01:30:49+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3588442",
-          "verified_at": "2026-12-10T19:59:11+08:00"
+          "verified_at": "2026-12-16T01:30:49+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -205046,19 +204889,19 @@
   ],
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-14T19:29:30+08:00",
+    "generated_at": "2026-12-16T01:31:52+08:00",
     "last_successful_update": null,
     "coverage_start": "2025-01-01",
-    "coverage_end": "2026-12-14",
+    "coverage_end": "2026-12-16",
     "collection_status": "partial",
     "coverage_complete": false,
     "coverage_note": "关键词检索、元数据缺失及来源可用性会影响召回；本库不承诺穷尽所有相关论文。主题匹配且有录用证据的论文可收录为已录用，分别标注官方确认或作者声明；未录用 arXiv 候选仍须审阅。",
-    "total_papers": 2850,
-    "candidate_count": 578,
+    "total_papers": 2851,
+    "candidate_count": 387,
     "summary_counts": {
       "reviewed": 775,
       "generated": 820,
-      "pending": 1255
+      "pending": 1256
     },
     "summary_errors": [],
     "schedule": {
@@ -205102,7 +204945,7 @@
     "venue_watchlist_note": "关注列表不等于完整覆盖；以各来源实际状态为准，未检索到的会议、元数据变体和迟到数据仍需交叉核验。",
     "filters": {
       "since": "2025-01-01",
-      "until": "2026-12-14",
+      "until": "2026-12-16",
       "lookback_days": 45
     },
     "screening": {
@@ -205118,7 +204961,7 @@
       "screening_reserved_seconds": 0
     },
     "publication_counts": {
-      "published": 2242,
+      "published": 2243,
       "accepted": 607,
       "preprint": 1
     },
@@ -205127,7 +204970,7 @@
       2026
     ],
     "catalogue_year_rule": "已录用论文有明确录用年份时按录用年份收录；其余按论文现有年份收录。仅保留2025、2026年，不改写原始公开日期。",
-    "scope_excluded_count": 14,
+    "scope_excluded_count": 12,
     "preprint_count": 72,
     "collection_runtime": "github-actions-public-runner"
   },
@@ -205135,14 +204978,14 @@
     {
       "name": "datacite",
       "status": "ok",
-      "last_attempt": "2026-12-14T19:25:47+08:00",
-      "last_success": "2026-12-14T19:26:16+08:00",
+      "last_attempt": "2026-12-16T01:29:31+08:00",
+      "last_success": "2026-12-16T01:29:45+08:00",
       "coverage_start": "2025-01-01",
-      "coverage_end": "2026-12-14",
-      "query_start": "2025-01-01",
-      "records_found": 292,
+      "coverage_end": "2026-12-16",
+      "query_start": "2026-10-30",
+      "records_found": 342,
       "query_changed": false,
-      "pages_fetched": 9,
+      "pages_fetched": 11,
       "backfill_complete": true,
       "coverage_scope": "arxiv-registered-doi-metadata-keyword-search",
       "history_supported": true,
@@ -205152,12 +204995,12 @@
     {
       "name": "arxiv-rss",
       "status": "ok",
-      "last_attempt": "2026-12-14T19:26:16+08:00",
-      "last_success": "2026-12-14T19:26:22+08:00",
-      "coverage_start": "2026-12-14",
-      "coverage_end": "2026-12-14",
+      "last_attempt": "2026-12-16T01:29:45+08:00",
+      "last_success": "2026-12-16T01:29:51+08:00",
+      "coverage_start": "2026-12-15",
+      "coverage_end": "2026-12-15",
       "query_start": "2025-01-01",
-      "records_found": 18,
+      "records_found": 55,
       "query_changed": false,
       "pages_fetched": 3,
       "backfill_complete": false,
@@ -205167,74 +205010,73 @@
         {
           "feed": "cs.CV",
           "source_url": "https://rss.arxiv.org/rss/cs.CV",
-          "last_attempt": "2026-12-14T19:26:16+08:00",
-          "last_success": "2026-12-14T19:26:16+08:00",
-          "feed_date": "2026-12-14",
-          "last_build_date": "Mon, 14 Dec 2026 05:03:09 +0000",
-          "entries": 261,
-          "new": 131,
-          "cross": 36,
-          "ignored_updates": 94,
+          "last_attempt": "2026-12-16T01:29:45+08:00",
+          "last_success": "2026-12-16T01:29:45+08:00",
+          "feed_date": "2026-12-15",
+          "last_build_date": "Tue, 15 Dec 2026 09:11:03 +0000",
+          "entries": 610,
+          "new": 357,
+          "cross": 62,
+          "ignored_updates": 191,
           "invalid_entries": 0,
           "status": "ok",
-          "records_found": 13
+          "records_found": 31
         },
         {
           "feed": "cs.RO",
           "source_url": "https://rss.arxiv.org/rss/cs.RO",
-          "last_attempt": "2026-12-14T19:26:16+08:00",
-          "last_success": "2026-12-14T19:26:19+08:00",
-          "feed_date": "2026-12-14",
-          "last_build_date": "Mon, 14 Dec 2026 05:03:11 +0000",
-          "entries": 147,
-          "new": 76,
-          "cross": 14,
-          "ignored_updates": 57,
+          "last_attempt": "2026-12-16T01:29:45+08:00",
+          "last_success": "2026-12-16T01:29:48+08:00",
+          "feed_date": "2026-12-15",
+          "last_build_date": "Tue, 15 Dec 2026 09:11:02 +0000",
+          "entries": 273,
+          "new": 161,
+          "cross": 29,
+          "ignored_updates": 83,
           "invalid_entries": 0,
           "status": "ok",
-          "records_found": 5
+          "records_found": 19
         },
         {
           "feed": "cs.LG",
           "source_url": "https://rss.arxiv.org/rss/cs.LG",
-          "last_attempt": "2026-12-14T19:26:19+08:00",
-          "last_success": "2026-12-14T19:26:22+08:00",
-          "feed_date": "2026-12-14",
-          "last_build_date": "Mon, 14 Dec 2026 05:03:11 +0000",
-          "entries": 360,
-          "new": 110,
-          "cross": 133,
-          "ignored_updates": 117,
+          "last_attempt": "2026-12-16T01:29:48+08:00",
+          "last_success": "2026-12-16T01:29:51+08:00",
+          "feed_date": "2026-12-15",
+          "last_build_date": "Tue, 15 Dec 2026 09:11:02 +0000",
+          "entries": 836,
+          "new": 289,
+          "cross": 231,
+          "ignored_updates": 316,
           "invalid_entries": 0,
           "status": "ok",
-          "records_found": 0
+          "records_found": 5
         }
       ],
       "message": "Official RSS latest announcements only; historical coverage remains the arXiv API's responsibility."
     },
     {
       "name": "arxiv",
-      "status": "incomplete",
-      "last_attempt": "2026-12-14T19:26:22+08:00",
+      "status": "error",
+      "last_attempt": "2026-12-16T01:29:51+08:00",
       "last_success": "2026-11-29T22:43:38+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-11-29",
       "query_start": "2025-01-01",
-      "records_found": 490,
+      "records_found": 0,
       "query_changed": false,
-      "backfill_complete": false,
-      "pages_fetched": 8,
-      "message": "Source time budget reached; saved progress will resume on the next run."
+      "error": "TimeoutError: HTTP request total time budget reached",
+      "backfill_complete": false
     },
     {
       "name": "crossref",
       "status": "incomplete",
-      "last_attempt": "2026-12-14T19:27:53+08:00",
+      "last_attempt": "2026-12-16T01:30:43+08:00",
       "last_success": "2026-11-30T13:00:39+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-11-30",
       "query_start": "2025-01-01",
-      "records_found": 94,
+      "records_found": 80,
       "query_changed": false,
       "pages_fetched": 12,
       "backfill_complete": false,
@@ -205243,7 +205085,7 @@
     {
       "name": "cvf",
       "status": "incomplete",
-      "last_attempt": "2026-12-14T19:28:40+08:00",
+      "last_attempt": "2026-12-16T01:30:59+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
@@ -205257,7 +205099,7 @@
     {
       "name": "pmlr",
       "status": "error",
-      "last_attempt": "2026-12-14T19:28:56+08:00",
+      "last_attempt": "2026-12-16T01:31:14+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
@@ -205277,7 +205119,7 @@
     {
       "name": "neurips",
       "status": "incomplete",
-      "last_attempt": "2026-12-14T19:28:59+08:00",
+      "last_attempt": "2026-12-16T01:31:18+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
@@ -205291,7 +205133,7 @@
     {
       "name": "iclr",
       "status": "incomplete",
-      "last_attempt": "2026-12-14T19:29:12+08:00",
+      "last_attempt": "2026-12-16T01:31:32+08:00",
       "last_success": "2026-11-30T13:01:37+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-11-30",
