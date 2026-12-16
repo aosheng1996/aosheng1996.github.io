@@ -11,6 +11,7 @@ import argparse
 import base64
 import copy
 import datetime as dt
+import hashlib
 import importlib.util
 import json
 import logging
@@ -24,6 +25,9 @@ import urllib.parse
 import zlib
 
 YEARS = (2025, 2026)
+INTERVAL_DAYS = 2
+BEIJING = dt.timezone(dt.timedelta(hours=8))
+RUN_AT = dt.time(8, 0, tzinfo=BEIJING)
 SOURCES = ("datacite", "arxiv-rss", "arxiv", "crossref", "cvf", "pmlr", "neurips", "iclr")
 MAX_CACHE_BYTES = 32 * 1024 * 1024
 OFFICIAL_HOSTS = {
@@ -58,6 +62,47 @@ def load_module(name, path):
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
+
+
+def next_collection(generated):
+    # Two Beijing calendar days, including across month and year boundaries.
+    local_day = generated.astimezone(BEIJING).date()
+    return dt.datetime.combine(local_day + dt.timedelta(days=INTERVAL_DAYS), RUN_AT)
+
+
+def public_schedule(generated):
+    return {"configured": True, "timezone": "Asia/Shanghai", "interval_days": INTERVAL_DAYS,
+            "at": RUN_AT.strftime("%H:%M"), "next_planned_at": next_collection(generated).isoformat(),
+            "note": "GitHub Actions may start later than the planned time."}
+
+
+def plan_run(repository, event, now, *, manual=False):
+    """Off days skip all source requests, cache changes and publication."""
+    if event == "workflow_dispatch" or manual:
+        return "collect"
+    target = repository / "paper-atlas/data"
+    validator = load_module("atlas_plan_validator", repository / ".github/scripts/sync_public_catalogue.py")
+    raw = (target / "papers.json").read_bytes()
+    snapshot = validator.decode_json(raw)
+    generated = validator.validate_snapshot(snapshot)
+    due = next_collection(generated)
+    print(f"Last collection: {generated.astimezone(BEIJING).isoformat()}; next planned: {due.isoformat()}")
+    if now >= due:
+        return "collect"
+    # A settings push may change the timetable before the next collection.
+    # Retain the real source run, timestamps, health report and all papers.
+    schedule = public_schedule(generated)
+    if event != "push" or snapshot["meta"].get("schedule") == schedule:
+        return "skip"
+    mirror = validator.decode_json((target / "mirror.json").read_bytes())
+    if (mirror.get("snapshot_sha256") != hashlib.sha256(raw).hexdigest()
+            or mirror.get("source_generated_at") != snapshot["meta"]["generated_at"]):
+        raise CollectionRefused("Cannot update the schedule on an inconsistent snapshot")
+    snapshot["meta"]["schedule"] = schedule
+    updated = validator.json_bytes(snapshot)
+    mirror["snapshot_sha256"] = hashlib.sha256(updated).hexdigest()
+    validator.stage_and_replace(target, {"papers.json": updated, "mirror.json": validator.json_bytes(mirror)})
+    return "schedule"
 
 
 def json_bytes(value):
@@ -203,7 +248,7 @@ def collector_environment(parent):
             "LANG", "LC_ALL", "SSL_CERT_FILE", "SSL_CERT_DIR", "PYTHONIOENCODING"}
     env = {name: value for name, value in parent.items() if name in keep}
     env.update(SUMMARY_LIMIT="0", ARXIV_SCREENING_LIMIT="0", ABSTRACT_ENRICH_LIMIT="0",
-               SCHEDULE_ENABLED="1", SCHEDULE_TIMES="08:00,14:00", PYTHONUNBUFFERED="1")
+               SCHEDULE_ENABLED="1", SCHEDULE_TIMES=RUN_AT.strftime("%H:%M"), PYTHONUNBUFFERED="1")
     return env
 
 
@@ -287,7 +332,7 @@ def collect(args, runner=subprocess.run):
         if result.returncode not in (0, 2):
             raise CollectionRefused("Collector failed; existing public snapshot is unchanged")
         incoming = validator.decode_json((work / "dist/data/papers.json").read_bytes())
-        validator.validate_snapshot(incoming)
+        generated = validator.validate_snapshot(incoming)
         validator.validate_catalogue_years(incoming, YEARS)
         stats = validator.decode_json((work / "request-stats.json").read_bytes())
         attempted = [s for s in incoming["sources"] if s.get("checked_this_run", True)]
@@ -299,7 +344,7 @@ def collect(args, runner=subprocess.run):
             raise CollectionRefused("No successful public-source collection; refusing a false freshness update")
         assert_preserved(previous, incoming, pipeline, exclusions)
         incoming["meta"]["collection_runtime"] = "github-actions-public-runner"
-        incoming["meta"]["schedule"]["note"] = "GitHub Actions schedules may be delayed; times are targets, not guarantees."
+        incoming["meta"]["schedule"] = public_schedule(generated)
         # Never propagate unpublished candidate objects or private review files.
         try:
             pending_state = cache_envelope(validator.decode_json((work / "data/collector-state.json").read_bytes()))
@@ -326,6 +371,7 @@ def collect(args, runner=subprocess.run):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repository", default=".")
+    parser.add_argument("--plan", action="store_true", help="Choose collect, schedule-only publication or skip in Actions")
     parser.add_argument("--collector-dir", default=str(Path(__file__).parent))
     parser.add_argument("--cache-file", default=".atlas-public-progress/collector-state.json")
     parser.add_argument("--run-url")
@@ -337,6 +383,13 @@ def main():
         parser.error("Collection budget must be between 600 and 900 seconds")
     if args.worker:
         return worker(args)
+    if args.plan:
+        mode = plan_run(Path(args.repository).resolve(), os.environ["GITHUB_EVENT_NAME"], dt.datetime.now(BEIJING),
+                        manual=int(os.environ.get("GITHUB_RUN_ATTEMPT", "1")) > 1)
+        print("Spatial Atlas action:", mode)
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+            print("mode=" + mode, file=output)
+        return 0
     parsed = urllib.parse.urlsplit(args.run_url or "")
     if parsed.scheme != "https" or parsed.hostname != "github.com" or not re.fullmatch(r"/[^/]+/[^/]+/actions/runs/\d+", parsed.path):
         parser.error("--run-url must identify this public GitHub Actions run")
