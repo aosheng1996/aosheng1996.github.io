@@ -204905,14 +204905,12 @@
     },
     "summary_errors": [],
     "schedule": {
-      "timezone": "Asia/Shanghai",
-      "daily_at": "08:00",
       "configured": true,
-      "daily_times": [
-        "08:00",
-        "14:00"
-      ],
-      "note": "GitHub Actions schedules may be delayed; times are targets, not guarantees."
+      "timezone": "Asia/Shanghai",
+      "interval_days": 2,
+      "at": "08:00",
+      "next_planned_at": "2026-12-18T08:00:00+08:00",
+      "note": "GitHub Actions may start later than the planned time."
     },
     "source_scope": [
       "DataCite arXiv DOI registry",
