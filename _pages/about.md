@@ -104,6 +104,8 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     Kaibo Jin, Yun Pei, Minghang Zhu, Yuxin Guo, Qibin Hu, Minglin Chen, <strong>Sheng Ao📧</strong>.
                     <br>
                     <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>, 2027)</em>
+                    <br>
+                   [<a href="https://arxiv.org/abs/2612.18237">Paper</a>][<a href="https://github.com/Kaibooo/SAFARI">Project Page</a>]
                     </td>
                </tr>
                <tr>
@@ -140,6 +142,8 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     Hengyu Mu, Jianshi Wu, Yuxin Guo, XianLian Lin, Qingyong Hu, <strong>Sheng Ao📧</strong>, Chenglu Wen, Cheng Wang.
                     <br>
                     <em>Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>, 2026)</em>
+                    <br>
+                   [<a href="https://arxiv.org/abs/2602.13267">Paper</a>][<a href="https://github.com/HYMu99/SOAR-UAVLoc">Project Page</a>]
                     </td>
                </tr>
                <tr>
@@ -152,6 +156,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     Minghang Zhu, Kaibo Jin, Zhijing Wang, Ziwei Shi, Wen Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
                     <br>
                     <em>Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>, 2026)</em>
+                    [<a href="https://openreview.net/forum?id=SjJBWDFaTv#discussion">Paper</a>][<a href="https://reckozmh.github.io/LINK/">Project Page</a>]
                     </td>
                </tr>
                <tr>
@@ -176,6 +181,8 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     Jianshi Wu, Minghang Zhu, Dunqiang Liu, Wen Li, <strong>Sheng Ao📧</strong>, Siqi Shen, Chenglu Wen, Cheng Wang. 
                     <br>
                     <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR Highlight</strong>, 2026)</em>
+                    <br>
+                   [<a href="https://openaccess.thecvf.com/content/CVPR2026/html/Wu_LEADER_Learning_Reliable_Local-to-Global_Correspondences_for_LiDAR_Relocalization_CVPR_2026_paper.html">Paper</a>][<a href="https://github.com/JiansW/LEADER">Project Page</a>]
                     </td>
                </tr>
                <tr>
@@ -188,7 +195,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     Guiyu Zhao1️⃣, <strong>Sheng Ao1️⃣</strong>, Ye Zhang, Kai Xu, Yulan Guo. 
                     <br>
                     <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>, 2025)</em>
-                    </td>
+                    [<a href="https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_Progressive_Correspondence_Regenerator_for_Robust_3D_Registration_CVPR_2025_paper.html">Paper</a>][<a href="https://github.com/GuiyuZhao/Regor">Project Page</a>]
                </tr>
                <tr>
                     <td width="40%">
