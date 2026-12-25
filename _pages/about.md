@@ -185,7 +185,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <td>
                             <b>Progressive Correspondence Regenerator for Robust 3D Registration</b>
                     <br>
-                    Guiyu Zhao1️⃣, <strong>Sheng Ao1️⃣</strong>, Ye Zhang, Kai Xu, Yulan Guo📧. 
+                    Guiyu Zhao1️⃣, <strong>Sheng Ao1️⃣</strong>, Ye Zhang, Kai Xu, Yulan Guo. 
                     <br>
                     <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>, 2025)</em>
                     </td>
