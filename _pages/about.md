@@ -101,7 +101,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <td>
                             <b>SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</b>
                     <br>
-                    Kaibo Jin1️⃣, Yun Pei1️⃣, Minghang Zhu, Yuxin Guo, Qibin Hu, Minglin Chen, <strong>Sheng Ao📧</strong>.
+                    Kaibo Jin, Yun Pei, Minghang Zhu, Yuxin Guo, Qibin Hu, Minglin Chen, <strong>Sheng Ao📧</strong>.
                     <br>
                     <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>, 2027)</em>
                     </td>
@@ -113,7 +113,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <td>
                             <b>ONE: One Network Enabling Multi-Scene LiDAR Relocalization</b>
                     <br>
-                    Hengyu Mu1️⃣, Zehang Zheng1️⃣, Jianshi Wu, Minghang Zhu, Tianrui Xie, Mingzhe Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
+                    Hengyu Mu, Zehang Zheng, Jianshi Wu, Minghang Zhu, Tianrui Xie, Mingzhe Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
                     <br>
                     <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>, 2027)</em>
                     </td>
@@ -125,7 +125,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <td>
                             <b>BiLi: Bridging the Last Mile in LiDAR Localization</b>
                     <br>
-                    Minghang Zhu1️⃣, Junchuan Lan1️⃣, Zhijing Wang, Haoze Chang, Wen Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
+                    Minghang Zhu, Junchuan Lan, Zhijing Wang, Haoze Chang, Wen Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
                     <br>
                     <em>Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>, 2026)</em>
                     </td>
@@ -137,7 +137,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <td>
                             <b>SOAR: Regression-based LiDAR Relocalization for UAVs</b>
                     <br>
-                    Hengyu Mu1️⃣, Jianshi Wu1️⃣, Yuxin Guo1️⃣, XianLian Lin, Qingyong Hu, <strong>Sheng Ao📧</strong>, Chenglu Wen, Cheng Wang.
+                    Hengyu Mu, Jianshi Wu, Yuxin Guo, XianLian Lin, Qingyong Hu, <strong>Sheng Ao📧</strong>, Chenglu Wen, Cheng Wang.
                     <br>
                     <em>Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>, 2026)</em>
                     </td>
@@ -149,7 +149,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <td>
                             <b>LINK: Learning to Localize from Known to Unknown Scenes</b>
                     <br>
-                    Minghang Zhu1️⃣, Kaibo Jin1️⃣, Zhijing Wang, Ziwei Shi, Wen Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
+                    Minghang Zhu, Kaibo Jin, Zhijing Wang, Ziwei Shi, Wen Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
                     <br>
                     <em>Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>, 2026)</em>
                     </td>
@@ -161,7 +161,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <td>
                             <b>Temporal-Aware Fusion for Robust Outdoor LiDAR Localization</b>
                     <br>
-                    Minghang Zhu1️⃣, Zhijing Wang1️⃣, Yuxin Guo, Chen Liu, Yongshu Huang, Wen Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
+                    Minghang Zhu, Zhijing Wang, Yuxin Guo, Chen Liu, Yongshu Huang, Wen Li, <strong>Sheng Ao📧</strong>, Cheng Wang.
                     <br>
                     <em>ACM International Conference on Multimedia (<strong>ACMMM Outstanding Paper</strong>, 2026)</em>
                     </td>
