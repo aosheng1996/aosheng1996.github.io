@@ -42,11 +42,6 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
 </div>
 -->
 ----------------------------------------------
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>News滚动展示</title>
 <style>
   .scroll-container {
     max-height: 500px; /* 设置最大高度 */
@@ -62,8 +57,6 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
     margin-bottom: 5px; /* 添加列表项之间的间距 */
   }
 </style>
-</head>
-<body>
 <h3>
   <a name="news"></a> 🎉<strong>News</strong>
 </h3>
@@ -84,15 +77,13 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
   </div>
 </div>
 
-</body>
-</html>
 
 ----------------------------------------------
 <h3>
   <a name="Publications"></a> 📗 Selected Publications (1️⃣ Equal contribution, 📧 Corresponding author)
 </h3>
-<p style="font-family: Helvetica, Arial, sans-serif;">
-  <table cellspacing="0" cellpadding="0" class="noBorder">
+
+<table cellspacing="0" cellpadding="0" class="noBorder" style="font-family: Helvetica, Arial, sans-serif;">
            <tbody>
                <tr>
                     <td width="40%">
@@ -196,6 +187,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     <br>
                     <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>, 2025)</em>
                     [<a href="https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_Progressive_Correspondence_Regenerator_for_Robust_3D_Registration_CVPR_2025_paper.html">Paper</a>][<a href="https://github.com/GuiyuZhao/Regor">Project Page</a>]
+                    </td>
                </tr>
                <tr>
                     <td width="40%">
@@ -264,8 +256,7 @@ I am also recruiting several high-year undergraduate interns. The recruitment is
                     </td>
                </tr>
            </tbody>
-           </table>
-</p>
+</table>
 
 **Please visit [my google scholar](https://scholar.google.com.hk/citations?user=cvS1yuMAAAAJ&hl=zh-CN&oi=sra) for the full publication list.**
 
