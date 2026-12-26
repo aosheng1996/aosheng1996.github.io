@@ -1020,7 +1020,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-12-02T06:42:30Z",
       "registry_updated_at": "2026-12-02T06:42:30Z",
       "registry_registered_at": "2026-12-02T06:42:30Z",
@@ -1065,6 +1064,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T14:08:56+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -1177,7 +1177,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-12-02T07:19:48Z",
       "registry_updated_at": "2026-12-02T07:19:49Z",
       "registry_registered_at": "2026-12-02T07:19:49Z",
@@ -1220,6 +1219,7 @@
       "earliest_known_date": "2026-12-01",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-23T15:03:25+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -1266,7 +1266,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.37146",
-          "verified_at": "2026-12-24T13:36:18+08:00"
+          "verified_at": "2026-12-26T13:20:27+08:00"
         }
       ],
       "review_status": "acceptance-confirmed",
@@ -1452,7 +1452,6 @@
       ],
       "review_status": "source-confirmed",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2026-12-01T10:31:55Z",
       "registry_updated_at": "2026-12-01T10:31:56Z",
       "registry_registered_at": "2026-12-01T10:31:56Z",
@@ -1497,6 +1496,7 @@
       ],
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
+      "publication_date_note": "",
       "summary_zh": ""
     },
     {
@@ -2103,12 +2103,12 @@
       "doi": "10.1109/lra.2026.3746920",
       "source_url": "https://doi.org/10.1109/lra.2026.3746920",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3746920",
-      "verified_at": "2026-12-05T22:53:30+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3746920",
-          "verified_at": "2026-12-05T22:53:30+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -2682,7 +2682,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-12-01T11:02:30Z",
       "registry_updated_at": "2026-12-01T11:02:31Z",
       "registry_registered_at": "2026-12-01T11:02:31Z",
@@ -2736,6 +2735,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -2872,7 +2872,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-12-01T10:02:28Z",
       "registry_updated_at": "2026-12-01T10:02:28Z",
       "registry_registered_at": "2026-12-01T10:02:28Z",
@@ -2914,6 +2913,7 @@
       "earliest_known_date": "2026-11-29",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-23T15:03:27+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -2969,7 +2969,6 @@
       ],
       "review_status": "acceptance-claimed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-30T08:41:45Z",
       "registry_updated_at": "2026-11-30T08:41:45Z",
       "registry_registered_at": "2026-11-30T08:41:45Z",
@@ -3009,6 +3008,7 @@
       "arxiv_updated_at": "2026-11-27T10:58:49Z",
       "earliest_known_date": "2026-11-27",
       "catalogue_year": 2026,
+      "publication_date_note": "",
       "accepted_venue": "ECCV",
       "accepted_year": 2026,
       "acceptance_basis": "author_claim",
@@ -3145,7 +3145,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-26T05:27:34Z",
       "registry_updated_at": "2026-11-26T05:27:35Z",
       "registry_registered_at": "2026-11-26T05:27:35Z",
@@ -3203,6 +3202,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -3294,7 +3294,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-24T08:53:59Z",
       "registry_updated_at": "2026-11-24T08:54:00Z",
       "registry_registered_at": "2026-11-24T08:54:00Z",
@@ -3343,6 +3342,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -3398,7 +3398,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-24T09:02:08Z",
       "registry_updated_at": "2026-11-24T09:02:09Z",
       "registry_registered_at": "2026-11-24T09:02:09Z",
@@ -3435,6 +3434,7 @@
       "earliest_known_date": "2026-11-22",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-23T15:03:26+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -3780,7 +3780,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-13T08:49:59Z",
       "registry_updated_at": "2026-11-13T08:50:00Z",
       "registry_registered_at": "2026-11-13T08:50:00Z",
@@ -3834,6 +3833,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4029,7 +4029,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-11T05:29:49Z",
       "registry_updated_at": "2026-11-11T05:29:50Z",
       "registry_registered_at": "2026-11-11T05:29:50Z",
@@ -4076,6 +4075,7 @@
         "cs.RO"
       ],
       "identity_first_seen_at": "2026-10-28T14:08:27+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4210,7 +4210,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-13T07:44:55Z",
       "registry_updated_at": "2026-11-13T07:44:56Z",
       "registry_registered_at": "2026-11-13T07:44:56Z",
@@ -4253,6 +4252,7 @@
       "earliest_known_date": "2026-11-10",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-12T12:49:09+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4330,7 +4330,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:37:01Z",
       "registry_updated_at": "2026-11-10T09:37:02Z",
       "registry_registered_at": "2026-11-10T09:37:02Z",
@@ -4378,6 +4377,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-28T14:09:22+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4430,7 +4430,6 @@
       ],
       "review_status": "acceptance-claimed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:30:17Z",
       "registry_updated_at": "2026-11-10T09:30:18Z",
       "registry_registered_at": "2026-11-10T09:30:18Z",
@@ -4470,6 +4469,7 @@
       "earliest_known_date": "2026-11-09",
       "catalogue_year": 2026,
       "arxiv_updated_at": "2026-11-09T08:44:36Z",
+      "publication_date_note": "",
       "accepted_venue": "IROS",
       "accepted_year": 2026,
       "acceptance_basis": "author_claim",
@@ -4552,7 +4552,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:28:39Z",
       "registry_updated_at": "2026-11-10T09:28:40Z",
       "registry_registered_at": "2026-11-10T09:28:40Z",
@@ -4606,6 +4605,7 @@
       },
       "curated": true,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4746,7 +4746,6 @@
       ],
       "review_status": "acceptance-confirmed",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-10T09:11:22Z",
       "registry_updated_at": "2026-11-10T09:11:22Z",
       "registry_registered_at": "2026-11-10T09:11:22Z",
@@ -4789,6 +4788,7 @@
       "earliest_known_date": "2026-11-08",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-11-10T21:57:09+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4867,7 +4867,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-09T05:00:57Z",
       "registry_updated_at": "2026-11-09T05:00:58Z",
       "registry_registered_at": "2026-11-09T05:00:58Z",
@@ -4920,6 +4919,7 @@
       "earliest_known_date": "2026-09-25",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -4957,12 +4957,12 @@
       "source_url": "https://doi.org/10.1177/02783649261495584",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261495584",
       "evidence_url": "https://api.crossref.org/works/10.1177%2F02783649261495584",
-      "verified_at": "2026-11-30T13:00:39+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261495584",
-          "verified_at": "2026-11-30T13:00:39+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -6072,7 +6072,7 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3732906",
       "pdf_url": "https://arxiv.org/pdf/2609.03561",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3732906",
-      "verified_at": "2026-11-30T13:00:37+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -6082,7 +6082,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3732906",
-          "verified_at": "2026-11-30T13:00:37+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         },
         {
           "name": "arXiv",
@@ -8137,7 +8137,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "arxiv-api-published",
-      "publication_date_note": "",
       "registry_created_at": "2026-10-16T02:45:46Z",
       "registry_updated_at": "2026-10-16T02:45:47Z",
       "registry_registered_at": "2026-10-16T02:45:47Z",
@@ -8179,6 +8178,7 @@
       "curated": true,
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
+      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -18001,7 +18001,6 @@
       ],
       "review_status": "source-confirmed",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2026-03-19T02:25:44Z",
       "registry_updated_at": "2026-09-15T04:45:59Z",
       "registry_registered_at": "2026-03-19T02:25:45Z",
@@ -18050,17 +18049,7 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "accepted_venue": "IROS",
-      "accepted_year": null,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://api.datacite.org/dois/10.48550/arxiv.2603.17165",
-          "kind": "datacite-arxiv-author-metadata",
-          "quote": "Accepted for publication at the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)."
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS（录用年份未注明）；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "SCREP: Scene Coordinate Regression and Evidential Learning-based Perception-Aware Trajectory Generation",
@@ -18970,7 +18959,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2607.07374",
-          "verified_at": "2026-12-09T16:26:04+08:00"
+          "verified_at": "2026-12-26T13:20:02+08:00"
         },
         {
           "name": "arXiv",
@@ -18985,6 +18974,7 @@
       ],
       "review_status": "source-confirmed",
       "publication_date_basis": "source-metadata",
+      "publication_date_note": "",
       "registry_created_at": "2026-07-09T01:51:34Z",
       "registry_updated_at": "2026-07-09T01:51:34Z",
       "registry_registered_at": "2026-07-09T01:51:34Z",
@@ -19023,7 +19013,17 @@
       "catalogue_year": 2026,
       "arxiv_updated_at": "2026-07-08T13:06:13Z",
       "venue_full": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_date_note": ""
+      "accepted_venue": "IROS",
+      "accepted_year": 2026,
+      "acceptance_basis": "author_claim",
+      "acceptance_evidence": [
+        {
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2607.07374",
+          "kind": "datacite-arxiv-author-metadata",
+          "quote": "Accepted to IROS 2026"
+        }
+      ],
+      "acceptance_note": "作者在 arXiv 元数据中声明录用于 IROS 2026；尚未独立核验官方录用记录，不视为正式出版。"
     },
     {
       "title": "PL-LIT: A LiDAR-Inertial-Thermal SLAM Using Point-Line Features and Thermographic Mapping",
@@ -19712,7 +19712,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649251405898",
-          "verified_at": "2026-12-11T20:44:18+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -27617,7 +27617,7 @@
       "source_url": "https://doi.org/10.15607/rss.2026.xxii.049",
       "pdf_url": "https://arxiv.org/pdf/2604.14421",
       "evidence_url": "https://api.crossref.org/works/10.15607%2Frss.2026.xxii.049",
-      "verified_at": "2026-12-01T20:54:44+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -27627,7 +27627,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.15607/rss.2026.xxii.049",
-          "verified_at": "2026-12-01T20:54:44+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         },
         {
           "name": "arXiv",
@@ -27637,7 +27637,6 @@
       ],
       "review_status": "source-confirmed",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2026-04-17T01:49:45Z",
       "registry_updated_at": "2026-07-03T02:17:00Z",
       "registry_registered_at": "2026-04-17T01:49:46Z",
@@ -27684,7 +27683,8 @@
       "summary_zh": "针对移动机器人在信息匮乏环境中因点云配准约束不足导致激光-惯性里程计精度下降甚至发散的问题，本文提出BIEVR-LIO方法以提升鲁棒性。其核心方法是构建将曲面存为体素级定向高度图的高分辨率地图表示，可直接用于配准且支持高效更新；同时设计地图引导的点采样策略，使配准聚焦于几何信息丰富区域，从而在信息稀疏环境中增强鲁棒性并降低计算开销。",
       "summary_generated_at": "2026-10-26T08:07:25+08:00",
       "summary_model": "hy3",
-      "catalogue_year": 2026
+      "catalogue_year": 2026,
+      "publication_date_note": ""
     },
     {
       "title": "TOLiD: Bridging the Architecture Gap in Vision Foundation Model to LiDAR Pretraining via Token Lifting for Distillation",
@@ -29965,12 +29965,12 @@
       "doi": "10.1109/tpami.2026.3674197",
       "source_url": "https://doi.org/10.1109/tpami.2026.3674197",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2026.3674197",
-      "verified_at": "2026-11-11T11:41:42+08:00",
+      "verified_at": "2026-12-26T13:23:15+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2026.3674197",
-          "verified_at": "2026-11-11T11:41:42+08:00"
+          "verified_at": "2026-12-26T13:23:15+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -31324,12 +31324,12 @@
       "source_url": "https://doi.org/10.1007/s11263-026-02915-y",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-026-02915-y.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1007%2Fs11263-026-02915-y",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:44+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1007/s11263-026-02915-y",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:44+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -31806,6 +31806,11 @@
       ],
       "published": "2026-06-25",
       "venue": "IJRR",
+      "venue_full": "The International Journal of Robotics Research",
+      "venue_issns": [
+        "0278-3649",
+        "1741-3176"
+      ],
       "publication_status": "published",
       "categories": [
         "place-recognition",
@@ -31814,7 +31819,6 @@
         "registration"
       ],
       "abstract": "Consistent maps are key for most autonomous mobile robots, and they often use SLAM approaches to build such maps. Loop closures via place recognition help to maintain accurate pose estimates by mitigating global drift, and are thus key for realizing an effective SLAM system. This paper presents a robust loop closure detection pipeline for outdoor SLAM with LiDAR-equipped robots. Our method handles various LiDAR sensors with different scanning patterns, fields of view, and resolutions. It generates local maps from LiDAR scans and aligns them using a ground alignment module to handle both planar and non-planar motion of the LiDAR, ensuring applicability across platforms. The method uses density-preserving bird’s-eye-view projections of these local maps and extracts ORB feature descriptors for place recognition. It stores the feature descriptors in a binary search tree for efficient retrieval, and self-similarity pruning addresses perceptual aliasing in repetitive environments. Extensive experiments on public and self-recorded datasets demonstrate accurate loop closure detection, long-term localization, and cross-platform multi-map alignment, agnostic to the LiDAR scanning patterns, fields of view, and motion profiles. We provide the code for our pipeline as open-source software at https://github.com/PRBonn/MapClosures .",
-      "arxiv_id": "2501.07399",
       "doi": "10.1177/02783649261449269",
       "source_url": "https://journals.sagepub.com/doi/10.1177/02783649261449269",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261449269",
@@ -31844,10 +31848,14 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261449269",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:44+08:00"
         }
       ],
       "review_status": "included",
+      "id": "paper-ca6906cde08bbdcd",
+      "year": 2026,
+      "summary_status": "reviewed",
+      "arxiv_id": "2501.07399",
       "publication_date_basis": "published-online",
       "publication_date_note": "使用SAGE/Crossref记录的在线正式发表日期；尚无卷期日期。",
       "registry_created_at": "2025-01-14T03:57:23Z",
@@ -31888,15 +31896,7 @@
         }
       ],
       "author_comment": "Accepted for publication at the International Journal of Robotics Research on 14 April, 2026",
-      "id": "paper-ca6906cde08bbdcd",
-      "year": 2026,
-      "summary_status": "reviewed",
       "arxiv_updated_at": "2026-04-22T14:27:28Z",
-      "venue_full": "The International Journal of Robotics Research",
-      "venue_issns": [
-        "0278-3649",
-        "1741-3176"
-      ],
       "earliest_known_date": "2025-01-13",
       "published_online": "2026-06-25",
       "summary_zh": "激光回环检测需要应对跨传感器密度差异、重复结构及长期环境变化，直接比较原始扫描容易产生歧义。论文先对局部地图进行地面方向对齐，再生成保留点云密度分布的俯视图，用二值图像特征和检索结构寻找候选闭环，并通过自相似性处理减少感知混淆。该方法把几何地图转换为高效可检索表示，在跨平台、跨传感器和长期数据中评估回环识别能力。",
@@ -32972,7 +32972,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261451003",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:44+08:00"
         }
       ],
       "review_status": "included",
@@ -33096,26 +33096,24 @@
         "Bernadette J Stolz",
         "Karsten Borgwardt"
       ],
-      "year": 2026,
       "published": "2026-06-10",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "Main Conference",
       "categories": [
         "point-processing"
       ],
       "abstract": "Persistence diagrams are common representations in topological data analysis, but they do not naturally live in a vector space, and the statistical tools developed for comparing them have largely evolved separately from those used for downstream prediction. We introduce STRAND (Survival Topological Representation ANalysis of Diagrams), which treats collections of PDs as survival data: each topological feature with persistence $p = d - b$ is a fully observed time-to-event, and groups of diagrams are compared through the persistence survival function $S(t) = \\mathbb{P}(p > t)$, the marginal distribution of feature lifetimes. From this single representation we derive (i) a non-parametric two-sample test on collections of diagrams, (ii) interpretable effect sizes, and (iii) a fixed-dimensional feature vector for downstream machine learning, whose integrated deviation is bounded by the 1-Wasserstein distance. We validate calibration and power on synthetic manifolds with controlled topology, show that the vectorisation is competitive across 14 graph and 3D point cloud benchmarks, and apply the method to developmental differences in functional brain connectivity. The implementation of STRAND is available at https://github.com/BorgwardtLab/strand-tda.",
-      "summary_status": "generated",
+      "arxiv_id": "2606.11911",
+      "doi": "10.48550/arxiv.2606.11911",
       "source_url": "https://neurips.cc/virtual/2026/poster/153632",
+      "pdf_url": "https://arxiv.org/pdf/2606.11911",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153632",
       "verified_at": "2026-12-22T14:11:23+08:00",
-      "review_status": "acceptance-confirmed",
-      "publication_date_basis": "arxiv-api-published",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2606.11911",
-          "verified_at": "2026-12-08T16:56:36+08:00"
+          "verified_at": "2026-12-26T13:20:26+08:00"
         },
         {
           "name": "NeurIPS official accepted programme",
@@ -33133,11 +33131,9 @@
           "verified_at": "2026-12-12T20:53:46+08:00"
         }
       ],
-      "id": "paper-406703dcc085e8d6",
-      "arxiv_id": "2606.11911",
-      "pdf_url": "https://arxiv.org/pdf/2606.11911",
-      "arxiv_updated_at": "2026-06-10T10:41:44Z",
-      "doi": "10.48550/arxiv.2606.11911",
+      "review_status": "acceptance-confirmed",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-06-11T02:08:44Z",
       "registry_updated_at": "2026-06-11T02:08:45Z",
       "registry_registered_at": "2026-06-11T02:08:45Z",
@@ -33169,13 +33165,17 @@
           "dateType": "Issued"
         }
       ],
+      "id": "paper-406703dcc085e8d6",
+      "year": 2026,
+      "summary_status": "generated",
+      "venue_track": "Main Conference",
+      "arxiv_updated_at": "2026-06-10T10:41:44Z",
       "summary_zh": "本研究动机在于持久图作为拓扑数据分析常用表示，既缺乏机器学习所需的向量空间结构，也缺少统计比较的原则性框架。为此，论文提出STRAND方法，将持久图视为生存数据，把每个拓扑特征的持续值看作完全观测的生存时间，以持续生存函数为核心对象进行比较。基于该统一表示，核心方法包括：推导具有校准第一类错误与小样本高功效的非参数两样本检验；给出可解释效应量；构造用于下游机器学习的1-Wasserstein稳定特征向量，从而实现从同一表示出发的假设检验与向量化。",
       "earliest_known_date": "2026-06-10",
       "summary_generated_at": "2026-10-25T08:08:59+08:00",
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-25T08:08:59+08:00",
-      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -33212,12 +33212,12 @@
       "source_url": "https://doi.org/10.1177/02783649261455065",
       "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649261455065",
       "evidence_url": "https://api.crossref.org/works/10.1177%2F02783649261455065",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:44+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649261455065",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:44+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -34246,16 +34246,15 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "place-recognition",
         "point-localization",
         "point-processing"
       ],
-      "abstract": "Text-to-point-cloud (T2P) localization aims to infer precise spatial positions within 3D point cloud maps from natural language descriptions, reflecting how humans perceive and communicate spatial layouts through language. However, existing methods largely rely on shallow text-point cloud correspondence without effective spatial reasoning, limiting their accuracy in complex environments. To address this limitation, we propose VLM-Loc, a framework that leverages the spatial reasoning capability of large vision-language models (VLMs) for T2P localization. Specifically, we transform point clouds into bird's-eye-view (BEV) images and scene graphs that jointly encode geometric and semantic context, providing structured inputs for the VLM to learn cross-modal representations bridging linguistic and spatial semantics. On top of these representations, we introduce a partial node assignment mechanism that explicitly associates textual cues with scene graph nodes, enabling interpretable spatial reasoning for accurate localization. To facilitate systematic evaluation across diverse scenes, we present CityLoc, a benchmark built from multi-source point clouds for fine-grained T2P localization. Experiments on CityLoc demonstrate VLM-Loc achieves superior accuracy and robustness compared to state-of-the-art methods. Our code, model, and dataset are available at \\href https://github.com/MCG-NKU/nku-3d-vision  repository .",
-      "arxiv_id": "2603.09826",
+      "doi": "10.48550/arxiv.2603.09826",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kang_VLM-Loc_Localization_in_Point_Cloud_Maps_via_Vision-Language_Models_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kang_VLM-Loc_Localization_in_Point_Cloud_Maps_via_Vision-Language_Models_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kang_VLM-Loc_Localization_in_Point_Cloud_Maps_via_Vision-Language_Models_CVPR_2026_paper.html",
       "verified_at": "2026-10-21",
       "source_records": [
@@ -34273,16 +34272,23 @@
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2603.09826",
           "verified_at": "2026-12-09T16:27:36+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.03855",
+          "verified_at": "2026-12-26T13:23:38+08:00"
         }
       ],
       "review_status": "included",
-      "author_comment": "CVPR 2026",
-      "arxiv_updated_at": "2026-03-10T15:48:25Z",
-      "publication_date_basis": "source-metadata",
       "id": "cvpr-2026-vlm-loc-localization-in-point-cloud-maps-via-vision-language-models",
       "year": 2026,
       "summary_status": "reviewed",
-      "doi": "10.48550/arxiv.2603.09826",
+      "abstract": "Text-to-point-cloud (T2P) localization aims to infer precise spatial positions within 3D point cloud maps from natural language descriptions, reflecting how humans perceive and communicate spatial layouts through language. However, existing methods largely rely on shallow text-point cloud correspondence without effective spatial reasoning, limiting their accuracy in complex environments. To address this limitation, we propose VLM-Loc, a framework that leverages the spatial reasoning capability of large vision-language models (VLMs) for T2P localization. Specifically, we transform point clouds into bird's-eye-view (BEV) images and scene graphs that jointly encode geometric and semantic context, providing structured inputs for the VLM to learn cross-modal representations bridging linguistic and spatial semantics. On top of these representations, we introduce a partial node assignment mechanism that explicitly associates textual cues with scene graph nodes, enabling interpretable spatial reasoning for accurate localization. To facilitate systematic evaluation across diverse scenes, we present CityLoc, a benchmark built from multi-source point clouds for fine-grained T2P localization. Experiments on CityLoc demonstrate VLM-Loc achieves superior accuracy and robustness compared to state-of-the-art methods. Our code, model, and dataset are available at \\href https://github.com/MCG-NKU/nku-3d-vision  repository .",
+      "arxiv_id": "2603.09826",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kang_VLM-Loc_Localization_in_Point_Cloud_Maps_via_Vision-Language_Models_CVPR_2026_paper.pdf",
+      "author_comment": "CVPR 2026",
+      "arxiv_updated_at": "2026-03-10T15:48:25Z",
+      "publication_date_basis": "source-metadata",
       "registry_created_at": "2026-03-11T02:22:50Z",
       "registry_updated_at": "2026-03-11T02:22:51Z",
       "registry_registered_at": "2026-03-11T02:22:51Z",
@@ -34415,6 +34421,108 @@
       "summary_generated_at": "2026-10-26T08:08:00+08:00",
       "summary_model": "hy3",
       "catalogue_year": 2026,
+      "publication_date_note": ""
+    },
+    {
+      "title": "VIMCAN: Visual-Inertial 3D Human Pose Estimation with Hybrid Mamba-Cross-Attention Network",
+      "authors": [
+        "Zepeng Yang",
+        "Junxuan Bai",
+        "Hao Li",
+        "Ju Dai",
+        "Junjun Pan",
+        "Yongfeng Yin",
+        "Bin Li"
+      ],
+      "published": "2026-06",
+      "venue": "CVPR",
+      "publication_status": "published",
+      "categories": [
+        "visual-localization"
+      ],
+      "abstract": "The rapid advances in deep learning have significantly enhanced the accuracy of multimodal 3D human pose estimation (HPE). However, the state-of-the-art (SOTA) HPE pipelines still rely on Transformers, whose quadratic complexity makes real-time processing for long sequences impractical. Mamba addresses this issue through selective state-space modeling, enabling efficient sequence processing without sacrificing representational power. Nevertheless, it struggles to capture complex spatial dependencies in multimodal settings. To bridge this gap, we propose VIMCAN, a hybrid architecture that combines the efficient sequence modeling of Mamba with the spatial reasoning of Cross-Attention, and performs robust visual-inertial fusion and human pose estimation between RGB keypoints and wearable IMU data. By leveraging Mamba's dynamic parameterization for temporal modeling and Attention for spatial dependency extraction, VIMCAN achieves superior accuracy, with mean per-joint position errors (MPJPE) of 17.2 mm on TotalCapture and 45.3 mm on 3DPW. VIMCAN outperforms prior Transformer-based and other SOTA approaches while supporting real-time inference at over 60 frames per second on consumer-grade hardware. The source code will be available on GitHub.",
+      "arxiv_id": "2605.07552",
+      "source_url": "https://doi.org/10.1109/cvpr54509.2026.02655",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_VIMCAN_Visual-Inertial_3D_Human_Pose_Estimation_with_Hybrid_Mamba-Cross-Attention_Network_CVPR_2026_paper.pdf",
+      "evidence_url": "https://api.crossref.org/works/10.1109%2Fcvpr54509.2026.02655",
+      "verified_at": "2026-12-26T13:23:26+08:00",
+      "source_records": [
+        {
+          "name": "DataCite arXiv DOI registry",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2605.07552",
+          "verified_at": "2026-12-08T01:49:36+08:00"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2605.07552",
+          "verified_at": "2026-12-11T20:43:05+08:00"
+        },
+        {
+          "name": "CVF Open Access",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_VIMCAN_Visual-Inertial_3D_Human_Pose_Estimation_with_Hybrid_Mamba-Cross-Attention_Network_CVPR_2026_paper.html",
+          "verified_at": "2026-11-23T16:17:49+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.02655",
+          "verified_at": "2026-12-26T13:23:26+08:00"
+        }
+      ],
+      "review_status": "source-confirmed",
+      "author_comment": "Accepted in CVPR 2026",
+      "arxiv_updated_at": "2026-05-12T08:12:04Z",
+      "publication_date_basis": "source-metadata",
+      "id": "paper-efcc96673d7adfbe",
+      "year": 2026,
+      "summary_status": "generated",
+      "doi": "10.1109/cvpr54509.2026.02655",
+      "registry_created_at": "2026-05-11T02:22:39Z",
+      "registry_updated_at": "2026-05-13T03:05:44Z",
+      "registry_registered_at": "2026-05-11T02:22:40Z",
+      "datacite_publication_year": 2026,
+      "datacite_submitted_at": [
+        "2026-05-08T10:28:05Z"
+      ],
+      "datacite_available": [
+        "2026-05"
+      ],
+      "registry_dates": [
+        {
+          "date": "2026-05-08T10:28:05Z",
+          "dateType": "Submitted",
+          "dateInformation": "v1"
+        },
+        {
+          "date": "2026-05-11T00:51:31Z",
+          "dateType": "Updated",
+          "dateInformation": "v1"
+        },
+        {
+          "date": "2026-05-12T08:12:04Z",
+          "dateType": "Submitted",
+          "dateInformation": "v2"
+        },
+        {
+          "date": "2026-05-13T00:46:00Z",
+          "dateType": "Updated",
+          "dateInformation": "v2"
+        },
+        {
+          "date": "2026-05",
+          "dateType": "Available",
+          "dateInformation": "v1"
+        },
+        {
+          "date": "2026",
+          "dateType": "Issued"
+        }
+      ],
+      "summary_zh": "本研究动机在于现有多模态三维人体姿态估计方法多依赖Transformer，其二次复杂度难以满足长序列实时处理需求，而Mamba虽能高效建模序列却弱于捕捉多模态空间依赖。为此，论文提出VIMCAN，一种结合Mamba与交叉注意力机制的混合网络，利用Mamba动态参数化进行时间建模，借助交叉注意力提取空间依赖，并在RGB关键点与可穿戴IMU数据间实现视觉-惯性融合与姿态估计。",
+      "earliest_known_date": "2026",
+      "summary_generated_at": "2026-10-25T08:09:33+08:00",
+      "summary_model": "hy3",
+      "catalogue_year": 2026,
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_date_note": ""
     },
     {
@@ -35598,12 +35706,12 @@
       "doi": "10.1109/icra57385.2026.11695729",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11695729",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11695729",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11695729",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -35846,14 +35954,14 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "point-localization",
         "point-processing"
       ],
-      "abstract": "Reliable navigation and decision-making of autonomous vehicles require both accurate localization and object detection. Traditionally, these two tasks are handled separately, leading to redundant computation and limited cross-task knowledge transfer. This paper proposes TACO, the first Task-Aware COntrastive learning framework, which performs joint LiDAR localization and 3D object detection within a single, unified network. TACO leverages contrastive learning to explicitly decouple and align static geographic features for localization and object-centric features for detection. This bidirectional mutual supervision not only enhances localization robustness in dynamic environments by filtering dynamic noise but also boosts detection accuracy via effective spatial context. Additionally, we propose OxfoLD, the first dataset that provides multi-traversal LiDAR localization ground truth with rich 3D object annotations, thereby supporting task validation across various times and weather conditions. Experimental results demonstrate that TACO achieves state-of-the-art localization accuracy while maintaining competitive detection performance. The code and dataset will be released.",
+      "doi": "10.1109/cvpr54509.2026.00933",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.html",
       "verified_at": "2026-10-21",
       "source_records": [
@@ -35861,12 +35969,19 @@
           "name": "CVF Open Access",
           "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.html",
           "verified_at": "2026-11-19T22:54:10+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.00933",
+          "verified_at": "2026-12-26T13:23:32+08:00"
         }
       ],
       "review_status": "included",
       "id": "cvpr-2026-taco-task-aware-contrastive-learning-for-joint-lidar-localization-and-3d-object-detection",
       "year": 2026,
       "summary_status": "reviewed",
+      "abstract": "Reliable navigation and decision-making of autonomous vehicles require both accurate localization and object detection. Traditionally, these two tasks are handled separately, leading to redundant computation and limited cross-task knowledge transfer. This paper proposes TACO, the first Task-Aware COntrastive learning framework, which performs joint LiDAR localization and 3D object detection within a single, unified network. TACO leverages contrastive learning to explicitly decouple and align static geographic features for localization and object-centric features for detection. This bidirectional mutual supervision not only enhances localization robustness in dynamic environments by filtering dynamic noise but also boosts detection accuracy via effective spatial context. Additionally, we propose OxfoLD, the first dataset that provides multi-traversal LiDAR localization ground truth with rich 3D object annotations, thereby supporting task validation across various times and weather conditions. Experimental results demonstrate that TACO achieves state-of-the-art localization accuracy while maintaining competitive detection performance. The code and dataset will be released.",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.pdf",
       "summary_zh": "激光定位与三维检测通常分开运行，造成重复计算，也未充分共享场景知识。TACO 通过任务感知对比学习区分并对齐用于定位的静态地理特征和用于检测的物体特征，以双向监督减少动态干扰并增强空间上下文。论文同时构建包含多次轨迹定位真值和丰富物体标签的 OxfoLD，支持跨时段与天气联合评估。",
       "curated": true,
       "publication_date_basis": "source-metadata",
@@ -35979,12 +36094,12 @@
       "doi": "10.1109/icra57385.2026.11696711",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696711",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696711",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696711",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -36013,12 +36128,12 @@
       "doi": "10.1109/icra57385.2026.11696389",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696389",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696389",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:26+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696389",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:26+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -36414,12 +36529,12 @@
       "doi": "10.1109/lra.2026.3682613",
       "source_url": "https://doi.org/10.1109/lra.2026.3682613",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3682613",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:38+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3682613",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:38+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -36490,7 +36605,7 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11697499",
       "pdf_url": "https://arxiv.org/pdf/2509.14999",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11697499",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:38+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -36500,7 +36615,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11697499",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:38+08:00"
         },
         {
           "name": "arXiv",
@@ -36575,12 +36690,12 @@
       "doi": "10.1109/icra57385.2026.11696284",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696284",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696284",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:21+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696284",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -37008,12 +37123,12 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11697301",
       "pdf_url": "https://arxiv.org/pdf/2603.16118",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11697301",
-      "verified_at": "2026-12-14T19:28:22+08:00",
+      "verified_at": "2026-12-26T13:23:26+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11697301",
-          "verified_at": "2026-12-14T19:28:22+08:00"
+          "verified_at": "2026-12-26T13:23:26+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -37429,10 +37544,10 @@
       "year": 2026,
       "summary_status": "pending",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
-      "summary_zh": "",
       "earliest_known_date": "2026-06",
-      "catalogue_year": 2026
+      "catalogue_year": 2026,
+      "publication_date_note": "",
+      "summary_zh": ""
     },
     {
       "title": "Routing on Demand: DSNet for Efficient Progressive Point Cloud Denoising",
@@ -38194,12 +38309,12 @@
       "doi": "10.1109/icra57385.2026.11696501",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696501",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696501",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696501",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -38594,7 +38709,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr54509.2026.01599",
-          "verified_at": "2026-12-24T13:38:42+08:00"
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "included",
@@ -38967,7 +39082,7 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696383",
       "pdf_url": "https://arxiv.org/pdf/2503.15144",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696383",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -38977,7 +39092,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696383",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         },
         {
           "name": "arXiv",
@@ -39029,6 +39144,126 @@
       "summary_model": "hy3",
       "catalogue_year": 2026,
       "publication_date_note": ""
+    },
+    {
+      "title": "PointNSP: Autoregressive 3D Point Cloud Generation with Next-Scale Level-of-Detail Prediction",
+      "authors": [
+        "Ziqiao Meng",
+        "Qichao Wang",
+        "Zhiyang Dou",
+        "Zixing Song",
+        "Zhipeng Zhou",
+        "Irwin King",
+        "Peilin Zhao"
+      ],
+      "published": "2026-06",
+      "venue": "CVPR",
+      "publication_status": "published",
+      "categories": [
+        "point-processing"
+      ],
+      "abstract": "Autoregressive point cloud generation has long lagged behind diffusion-based approaches in quality. The performance gap stems from the fact that autoregressive models impose an artificial ordering on inherently unordered point sets, forcing shape generation to proceed as a sequence of local predictions. This sequential bias reinforces short-range continuity but limits the model's ability to capture long-range dependencies, thereby weakening its capacity to enforce global structural properties such as symmetry, geometric consistency, and large-scale spatial regularities. Inspired by the level-of-detail (LoD) principle in shape modeling, we propose PointNSP, a coarse-to-fine generative framework that preserves global shape structure at low resolutions and progressively refines fine-grained geometry at higher scales through a next-scale prediction paradigm. This multi-scale factorization aligns the autoregressive objective with the permutation-invariant nature of point sets, enabling rich intra-scale interactions while avoiding brittle fixed orderings. Strictly following the baseline experimental setups, empirical results on ShapeNet benchmark demonstrate that PointNSP achieves state-of-the-art (SoTA) generation quality for the first time within the autoregressive paradigm. Moreover, it surpasses strong diffusion-based baselines in parameter, training, and inference efficiency. Finally, under dense generation with 8,192 points, PointNSP's advantages become even more pronounced, highlighting its strong scalability potential.",
+      "arxiv_id": "2503.08594",
+      "source_url": "https://doi.org/10.1109/cvpr54509.2026.02933",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.pdf",
+      "evidence_url": "https://api.crossref.org/works/10.1109%2Fcvpr54509.2026.02933",
+      "verified_at": "2026-12-26T13:23:38+08:00",
+      "source_records": [
+        {
+          "name": "CVF Open Access",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.html",
+          "verified_at": "2026-11-26T23:59:29+08:00"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2503.08594",
+          "verified_at": "2026-12-01T01:44:02+08:00"
+        },
+        {
+          "name": "DataCite arXiv DOI registry",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2503.08594",
+          "verified_at": "2026-12-01T20:52:45+08:00"
+        },
+        {
+          "name": "DataCite arXiv DOI registry",
+          "url": "https://api.datacite.org/dois/10.48550/arxiv.2510.05613",
+          "verified_at": "2026-12-05T13:04:13+08:00"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2510.05613",
+          "verified_at": "2026-12-06T22:52:04+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.02933",
+          "verified_at": "2026-12-26T13:23:38+08:00"
+        }
+      ],
+      "review_status": "source-confirmed",
+      "author_comment": "24 pages; Previously this version appeared as arXiv:2510.05613 which was submitted as a new work by accident",
+      "arxiv_updated_at": "2025-11-30T10:56:30Z",
+      "publication_date_basis": "source-metadata",
+      "id": "paper-ae81aa9d7e59d04b",
+      "year": 2026,
+      "summary_status": "pending",
+      "doi": "10.1109/cvpr54509.2026.02933",
+      "registry_created_at": "2025-03-12T02:39:32Z",
+      "registry_updated_at": "2025-12-02T04:39:31Z",
+      "registry_registered_at": "2025-03-12T02:39:33Z",
+      "datacite_publication_year": 2025,
+      "datacite_submitted_at": [
+        "2025-03-11T16:30:45Z"
+      ],
+      "datacite_available": [
+        "2025-03"
+      ],
+      "registry_dates": [
+        {
+          "date": "2025-03-11T16:30:45Z",
+          "dateType": "Submitted",
+          "dateInformation": "v1"
+        },
+        {
+          "date": "2025-03-12T01:20:28Z",
+          "dateType": "Updated",
+          "dateInformation": "v1"
+        },
+        {
+          "date": "2025-11-25T16:50:43Z",
+          "dateType": "Submitted",
+          "dateInformation": "v2"
+        },
+        {
+          "date": "2025-11-27T01:02:10Z",
+          "dateType": "Updated",
+          "dateInformation": "v2"
+        },
+        {
+          "date": "2025-11-30T10:56:30Z",
+          "dateType": "Submitted",
+          "dateInformation": "v3"
+        },
+        {
+          "date": "2025-12-02T01:45:08Z",
+          "dateType": "Updated",
+          "dateInformation": "v3"
+        },
+        {
+          "date": "2025-03",
+          "dateType": "Available",
+          "dateInformation": "v1"
+        },
+        {
+          "date": "2025",
+          "dateType": "Issued"
+        }
+      ],
+      "earliest_known_date": "2025-03-11",
+      "catalogue_year": 2026,
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "publication_date_note": "",
+      "summary_zh": ""
     },
     {
       "title": "PointGS: Semantic-Consistent Unsupervised 3D Point Cloud Segmentation with 3D Gaussian Splatting",
@@ -39428,7 +39663,7 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696399",
       "pdf_url": "https://arxiv.org/pdf/2510.02248",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696399",
-      "verified_at": "2026-11-26T13:52:28+08:00",
+      "verified_at": "2026-12-26T13:23:21+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -39438,7 +39673,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696399",
-          "verified_at": "2026-11-26T13:52:28+08:00"
+          "verified_at": "2026-12-26T13:23:21+08:00"
         },
         {
           "name": "arXiv",
@@ -39865,12 +40100,12 @@
       "doi": "10.1109/icra57385.2026.11696255",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696255",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696255",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696255",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -40034,14 +40269,13 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "visual-localization"
       ],
-      "abstract": "We introduce OpenVO, a novel framework for Open-world Visual Odometry (VO) with temporal awareness under limited input conditions. OpenVO effectively estimates real-world-scale ego-motion from monocular dashcam footage with varying observation rates and uncalibrated cameras, enabling robust trajectory dataset construction from rare driving events recorded in dashcam.Existing VO methods are trained on fixed observation frequency (e.g., 10Hz or 12Hz), completely overlooking temporal dynamics information. Many prior methods also require calibrated cameras with known intrinsic parameters. Consequently, their performance degrades when (1) deployed under unseen observation frequencies or (2) applied to uncalibrated cameras. These significantly limit their generalizability to many downstream tasks, such as extracting trajectories from dashcam footage.To address these challenges, OpenVO (1) explicitly encodes temporal dynamics information within a two-frame pose regression framework and (2) leverages 3D geometric priors derived from foundation models. We validate our method on three major autonomous-driving benchmarks - KITTI, nuScenes, and Argoverse 2 - achieving more than 20% performance improvement over state-of-the-art approaches. Under varying observation rate settings, our method is significantly more robust, achieving 46%-92% lower errors across all metrics.These results demonstrate the versatility of OpenVO for real-world 3D reconstruction and diverse downstream applications.",
-      "arxiv_id": "2602.19035",
+      "doi": "10.48550/arxiv.2602.19035",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_OpenVO_Open-World_Visual_Odometry_with_Temporal_Dynamics_Awareness_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Nguyen_OpenVO_Open-World_Visual_Odometry_with_Temporal_Dynamics_Awareness_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_OpenVO_Open-World_Visual_Odometry_with_Temporal_Dynamics_Awareness_CVPR_2026_paper.html",
       "verified_at": "2026-10-21T16:25:13+08:00",
       "source_records": [
@@ -40059,16 +40293,23 @@
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2602.19035",
           "verified_at": "2026-12-09T16:27:13+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.01327",
+          "verified_at": "2026-12-26T13:23:26+08:00"
         }
       ],
       "review_status": "included",
-      "author_comment": "Main paper CVPR 2026",
-      "arxiv_updated_at": "2026-04-25T01:52:58Z",
-      "publication_date_basis": "CVF official proceedings BibTeX year and month",
       "id": "cvpr-2026-openvo-open-world-visual-odometry-with-temporal-dynamics-awareness",
       "year": 2026,
       "summary_status": "reviewed",
-      "doi": "10.48550/arxiv.2602.19035",
+      "abstract": "We introduce OpenVO, a novel framework for Open-world Visual Odometry (VO) with temporal awareness under limited input conditions. OpenVO effectively estimates real-world-scale ego-motion from monocular dashcam footage with varying observation rates and uncalibrated cameras, enabling robust trajectory dataset construction from rare driving events recorded in dashcam.Existing VO methods are trained on fixed observation frequency (e.g., 10Hz or 12Hz), completely overlooking temporal dynamics information. Many prior methods also require calibrated cameras with known intrinsic parameters. Consequently, their performance degrades when (1) deployed under unseen observation frequencies or (2) applied to uncalibrated cameras. These significantly limit their generalizability to many downstream tasks, such as extracting trajectories from dashcam footage.To address these challenges, OpenVO (1) explicitly encodes temporal dynamics information within a two-frame pose regression framework and (2) leverages 3D geometric priors derived from foundation models. We validate our method on three major autonomous-driving benchmarks - KITTI, nuScenes, and Argoverse 2 - achieving more than 20% performance improvement over state-of-the-art approaches. Under varying observation rate settings, our method is significantly more robust, achieving 46%-92% lower errors across all metrics.These results demonstrate the versatility of OpenVO for real-world 3D reconstruction and diverse downstream applications.",
+      "arxiv_id": "2602.19035",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Nguyen_OpenVO_Open-World_Visual_Odometry_with_Temporal_Dynamics_Awareness_CVPR_2026_paper.pdf",
+      "author_comment": "Main paper CVPR 2026",
+      "arxiv_updated_at": "2026-04-25T01:52:58Z",
+      "publication_date_basis": "CVF official proceedings BibTeX year and month",
       "registry_created_at": "2026-02-25T14:43:49Z",
       "registry_updated_at": "2026-04-28T04:12:06Z",
       "registry_registered_at": "2026-02-25T14:43:49Z",
@@ -40937,7 +41178,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr54509.2026.03646",
-          "verified_at": "2026-12-24T13:38:02+08:00"
+          "verified_at": "2026-12-26T13:23:44+08:00"
         }
       ],
       "review_status": "included",
@@ -41199,7 +41440,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr54509.2026.02465",
-          "verified_at": "2026-12-20T12:29:19+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         }
       ],
       "review_status": "included",
@@ -41416,12 +41657,12 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11697506",
       "pdf_url": "https://arxiv.org/pdf/2606.24301",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11697506",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:26+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11697506",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:26+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -41494,14 +41735,14 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "point-processing",
         "registration"
       ],
-      "abstract": "Outlier rejection for correspondence-based point cloud registration confronts two fundamental challenges in real-world scenarios. First, low-overlap regions yield sparse and fragmented inlier distributions that are difficult to discover using conventional one-step global search strategies. Second, large-scale scenes present dense correspondence inputs that impose stringent requirements on the accuracy-efficiency trade-off of search algorithms. To this end, we propose a hierarchical multi-hop graph search framework that progressively refines correspondences to address these challenges. Our method constructs a compatibility graph with transformation-invariant embeddings to predict correspondence confidence, establishing the foundation for cluster-balanced seed sampling that ensures comprehensive coverage across fragmented regions. These strategically selected seeds subsequently drive hierarchical multi-hop expansion, progressively discovering inliers through multi-resolution graph layers while circumventing the high complexity of exhaustive global search. Finally, distribution-aware ranking jointly evaluates geometric consistency and spatial coverage to select well-distributed transformations from multiple hypotheses. Experiments on 3DMatch, 3DLoMatch, and KITTI demonstrate that our method achieves highly competitive performance compared to existing methods in both low-overlap and large-scale scenarios.",
+      "doi": "10.1109/cvpr54509.2026.02259",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.html",
       "verified_at": "2026-10-21",
       "source_records": [
@@ -41509,12 +41750,19 @@
           "name": "CVF Open Access",
           "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.html",
           "verified_at": "2026-11-03T21:15:07+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.02259",
+          "verified_at": "2026-12-26T13:23:38+08:00"
         }
       ],
       "review_status": "included",
       "id": "cvpr-2026-mhopreg-efficient-hierarchical-multi-hop-graph-search-for-point-cloud-registration",
       "year": 2026,
       "summary_status": "reviewed",
+      "abstract": "Outlier rejection for correspondence-based point cloud registration confronts two fundamental challenges in real-world scenarios. First, low-overlap regions yield sparse and fragmented inlier distributions that are difficult to discover using conventional one-step global search strategies. Second, large-scale scenes present dense correspondence inputs that impose stringent requirements on the accuracy-efficiency trade-off of search algorithms. To this end, we propose a hierarchical multi-hop graph search framework that progressively refines correspondences to address these challenges. Our method constructs a compatibility graph with transformation-invariant embeddings to predict correspondence confidence, establishing the foundation for cluster-balanced seed sampling that ensures comprehensive coverage across fragmented regions. These strategically selected seeds subsequently drive hierarchical multi-hop expansion, progressively discovering inliers through multi-resolution graph layers while circumventing the high complexity of exhaustive global search. Finally, distribution-aware ranking jointly evaluates geometric consistency and spatial coverage to select well-distributed transformations from multiple hypotheses. Experiments on 3DMatch, 3DLoMatch, and KITTI demonstrate that our method achieves highly competitive performance compared to existing methods in both low-overlap and large-scale scenarios.",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.pdf",
       "summary_zh": "低重叠点云的内点分布零散，大规模对应又使全局穷举代价很高。MHopReg 构建带变换不变嵌入的兼容图，以簇均衡方式采样种子，再在多分辨率图层中逐级多跳扩展发现内点。最终联合几何一致性和空间覆盖排序变换假设，兼顾低重叠与大场景配准中的准确率及搜索效率。",
       "curated": true,
       "publication_date_basis": "source-metadata",
@@ -41678,12 +41926,12 @@
       "doi": "10.1109/icra57385.2026.11696867",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696867",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696867",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:21+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696867",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -41713,12 +41961,12 @@
       "doi": "10.1109/icra57385.2026.11696835",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696835",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696835",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:26+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696835",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:26+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -41900,7 +42148,7 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696935",
       "pdf_url": "https://arxiv.org/pdf/2512.19629",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696935",
-      "verified_at": "2026-11-26T13:52:28+08:00",
+      "verified_at": "2026-12-26T13:23:38+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -41910,7 +42158,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696935",
-          "verified_at": "2026-11-26T13:52:28+08:00"
+          "verified_at": "2026-12-26T13:23:38+08:00"
         },
         {
           "name": "arXiv",
@@ -42092,12 +42340,12 @@
       "doi": "10.1109/icra57385.2026.11696574",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696574",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696574",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:26+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696574",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:26+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -43192,7 +43440,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr54509.2026.03648",
-          "verified_at": "2026-12-24T13:38:30+08:00"
+          "verified_at": "2026-12-26T13:23:15+08:00"
         }
       ],
       "review_status": "included",
@@ -43702,7 +43950,7 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696977",
       "pdf_url": "https://arxiv.org/pdf/2509.19452",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696977",
-      "verified_at": "2026-11-11T11:41:33+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -43712,7 +43960,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696977",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         },
         {
           "name": "arXiv",
@@ -44092,13 +44340,13 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "point-processing"
       ],
-      "abstract": "To ensure the robustness of 3D point cloud Deep Neural Network(3D DNN), 3D adversarial attack targeting the inference stage and backdoor attack targeting the training stage are well studied. The success of both attacks usually requires a specified permissions that attacker must have. However, the obtainable permissions are uncertain due to the deployment environment changes in practical scenarios. This renders existing separately designed adversarial attack or backdoor attack ineffective. To solve this issue, this paper proposes a unified attack that can adapt to both 3D point cloud backdoor attack and adversarial attack, named UAtt3D. Furthermore, by observing existing attacks, their way to promise attack stealthiness is to limit the undesirable perturbation. This strategy requires moving the point position as little as possible, which restricts the attack intensity and is not suitable for our unified attack. Meanwhile, this strategy will inevitably cause a quality decrease on 3D point cloud due to the remaining malicious perturbation. Therefore, our UAtt3D explores a new avenue to guarantee attack stealthiness which improves the quality of attacked 3D point cloud rather than decreasing it. In detail, to simultaneously consider feature movement of adversarial attack and backdoor feature learning of backdoor attack, a flexible isotropic resampling is designed. It realigns the position of most points based on surface approximation and rays sampling. By fine tuning the resampled point cloud, adversarial point cloud and backdoored point cloud are obtained. Several experiments suggest that the proposed UAtt3D achieves outstanding stealthiness comparing with existing adversarial attacks and backdoor attacks from the subjective and objective perspective. Meanwhile, its attack efficiency is competitive.",
+      "doi": "10.1109/cvpr54509.2026.03938",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Good_Can_Sometimes_be_Bad_A_Unified_Attack_against_3D_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fan_Good_Can_Sometimes_be_Bad_A_Unified_Attack_against_3D_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Good_Can_Sometimes_be_Bad_A_Unified_Attack_against_3D_CVPR_2026_paper.html",
       "verified_at": "2026-10-21T16:25:13+08:00",
       "source_records": [
@@ -44106,12 +44354,19 @@
           "name": "CVF Open Access",
           "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Good_Can_Sometimes_be_Bad_A_Unified_Attack_against_3D_CVPR_2026_paper.html",
           "verified_at": "2026-11-28T22:43:37+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.03938",
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "included",
       "id": "cvpr-2026-good-can-sometimes-be-bad-a-unified-attack-against-3d-point-cloud-classifier-by-a-flexible-isotropic-resampling",
       "year": 2026,
       "summary_status": "reviewed",
+      "abstract": "To ensure the robustness of 3D point cloud Deep Neural Network(3D DNN), 3D adversarial attack targeting the inference stage and backdoor attack targeting the training stage are well studied. The success of both attacks usually requires a specified permissions that attacker must have. However, the obtainable permissions are uncertain due to the deployment environment changes in practical scenarios. This renders existing separately designed adversarial attack or backdoor attack ineffective. To solve this issue, this paper proposes a unified attack that can adapt to both 3D point cloud backdoor attack and adversarial attack, named UAtt3D. Furthermore, by observing existing attacks, their way to promise attack stealthiness is to limit the undesirable perturbation. This strategy requires moving the point position as little as possible, which restricts the attack intensity and is not suitable for our unified attack. Meanwhile, this strategy will inevitably cause a quality decrease on 3D point cloud due to the remaining malicious perturbation. Therefore, our UAtt3D explores a new avenue to guarantee attack stealthiness which improves the quality of attacked 3D point cloud rather than decreasing it. In detail, to simultaneously consider feature movement of adversarial attack and backdoor feature learning of backdoor attack, a flexible isotropic resampling is designed. It realigns the position of most points based on surface approximation and rays sampling. By fine tuning the resampled point cloud, adversarial point cloud and backdoored point cloud are obtained. Several experiments suggest that the proposed UAtt3D achieves outstanding stealthiness comparing with existing adversarial attacks and backdoor attacks from the subjective and objective perspective. Meanwhile, its attack efficiency is competitive.",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fan_Good_Can_Sometimes_be_Bad_A_Unified_Attack_against_3D_CVPR_2026_paper.pdf",
       "summary_zh": "点云分类模型的安全评估通常分别研究推理期对抗扰动和训练期后门，难以统一分析不同攻击权限。本文提出兼容两种情形的UAtt3D框架，通过灵活的各向同性重采样改变点分布，并考察外观质量改善是否仍会隐藏分类风险。研究比较重采样后点云的主客观质量与攻击效果，提示点云几何处理和模型鲁棒性评估不能只依赖可见失真。",
       "summary_evidence_type": "official_abstract",
       "summary_source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Good_Can_Sometimes_be_Bad_A_Unified_Attack_against_3D_CVPR_2026_paper.html",
@@ -44850,13 +45105,13 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "point-processing"
       ],
-      "abstract": "Co-segmentation aims to identify and segment common objects across a set of point clouds or images. Existing methods focus on single-modal co-segmentation. However, the limited semantics of a single modality restrict the discovery of common objects, leading to costly and labor-intensive segmentation masks. In contrast, cross-modal co-segmentation leverages both modalities, offering two key advantages: (i) additional semantic cues compensate for the absence of segmentation masks; and (ii) complementary modalities provide richer common semantics beyond the limitations of single-modality approaches. Motivated by these challenges, we introduce a novel task: unsupervised point cloud-image cross-modal co-segmentation. We tackle this problem using a coarse-to-fine approach. First, the 3D and 2D branches extract coarse common semantics from each modality, respectively. Then, a cross-modal common semantic graph purifies these features into fine-grained common semantics. Finally, 3D and 2D common semantic features are mutually enhanced, without requiring geometric alignment. Experiments on two standard point cloud benchmarks and two corresponding image co-segmentation datasets demonstrate our superior performance compared to existing unsupervised state-of-the-art methods.",
+      "doi": "10.1109/cvpr54509.2026.01008",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_GeoFree-CoSeg_Unsupervised_Point_Cloud-Image_Cross-Modal_Co-Segmentation_Without_Geometric_Alignment_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Duan_GeoFree-CoSeg_Unsupervised_Point_Cloud-Image_Cross-Modal_Co-Segmentation_Without_Geometric_Alignment_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_GeoFree-CoSeg_Unsupervised_Point_Cloud-Image_Cross-Modal_Co-Segmentation_Without_Geometric_Alignment_CVPR_2026_paper.html",
       "verified_at": "2026-10-21T16:25:13+08:00",
       "source_records": [
@@ -44864,12 +45119,19 @@
           "name": "CVF Open Access",
           "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_GeoFree-CoSeg_Unsupervised_Point_Cloud-Image_Cross-Modal_Co-Segmentation_Without_Geometric_Alignment_CVPR_2026_paper.html",
           "verified_at": "2026-11-04T21:28:37+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.01008",
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "included",
       "id": "cvpr-2026-geofree-coseg-unsupervised-point-cloud-image-cross-modal-co-segmentation-without-geometric-alignment",
       "year": 2026,
       "summary_status": "reviewed",
+      "abstract": "Co-segmentation aims to identify and segment common objects across a set of point clouds or images. Existing methods focus on single-modal co-segmentation. However, the limited semantics of a single modality restrict the discovery of common objects, leading to costly and labor-intensive segmentation masks. In contrast, cross-modal co-segmentation leverages both modalities, offering two key advantages: (i) additional semantic cues compensate for the absence of segmentation masks; and (ii) complementary modalities provide richer common semantics beyond the limitations of single-modality approaches. Motivated by these challenges, we introduce a novel task: unsupervised point cloud-image cross-modal co-segmentation. We tackle this problem using a coarse-to-fine approach. First, the 3D and 2D branches extract coarse common semantics from each modality, respectively. Then, a cross-modal common semantic graph purifies these features into fine-grained common semantics. Finally, 3D and 2D common semantic features are mutually enhanced, without requiring geometric alignment. Experiments on two standard point cloud benchmarks and two corresponding image co-segmentation datasets demonstrate our superior performance compared to existing unsupervised state-of-the-art methods.",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Duan_GeoFree-CoSeg_Unsupervised_Point_Cloud-Image_Cross-Modal_Co-Segmentation_Without_Geometric_Alignment_CVPR_2026_paper.pdf",
       "summary_zh": "单一模态的共同分割缺乏足够语义，且逐点或逐像素标注成本较高。本文研究无监督的点云与图像跨模态共同分割，不要求两种输入预先完成几何对齐。方法先由二维与三维分支提取粗粒度共同语义，再通过跨模态语义图提纯细粒度特征，最后让两类特征相互增强，以识别共享物体并生成分割结果。",
       "summary_evidence_type": "official_abstract",
       "summary_source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_GeoFree-CoSeg_Unsupervised_Point_Cloud-Image_Cross-Modal_Co-Segmentation_Without_Geometric_Alignment_CVPR_2026_paper.html",
@@ -45444,12 +45706,12 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3685465",
       "pdf_url": "https://arxiv.org/pdf/2604.15612",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3685465",
-      "verified_at": "2026-12-14T19:28:22+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3685465",
-          "verified_at": "2026-12-14T19:28:22+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         },
         {
           "name": "arXiv",
@@ -45495,12 +45757,12 @@
       "doi": "10.1109/icra57385.2026.11696589",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696589",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696589",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696589",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -46164,12 +46426,12 @@
       "doi": "10.1109/icra57385.2026.11697451",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11697451",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11697451",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:21+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11697451",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -46326,7 +46588,6 @@
       ],
       "review_status": "included",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
       "registry_created_at": "2026-11-18T05:25:03Z",
       "registry_updated_at": "2026-11-18T05:25:03Z",
       "registry_registered_at": "2026-11-18T05:25:03Z",
@@ -46371,17 +46632,7 @@
       "curated": true,
       "earliest_known_date": "2026",
       "catalogue_year": 2026,
-      "accepted_venue": "CVPR",
-      "accepted_year": 2026,
-      "acceptance_basis": "author_claim",
-      "acceptance_evidence": [
-        {
-          "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.22506",
-          "kind": "datacite-arxiv-author-metadata",
-          "quote": "18 pages, 11 figures, accepted at CVPR 2026"
-        }
-      ],
-      "acceptance_note": "作者在 arXiv 元数据中声明录用于 CVPR 2026；尚未独立核验官方录用记录，不视为正式出版。"
+      "publication_date_note": ""
     },
     {
       "title": "Efficient UAV Exploration with Hybrid Global–Local Strategy and Adaptive Yaw Planning",
@@ -47004,7 +47255,7 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11695931",
       "pdf_url": "https://arxiv.org/pdf/2501.14377",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11695931",
-      "verified_at": "2026-12-18T12:48:06+08:00",
+      "verified_at": "2026-12-26T13:23:15+08:00",
       "source_records": [
         {
           "name": "arXiv",
@@ -47014,7 +47265,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11695931",
-          "verified_at": "2026-12-18T12:48:06+08:00"
+          "verified_at": "2026-12-26T13:23:15+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -47182,15 +47433,14 @@
       ],
       "published": "2026-06",
       "venue": "ICRA",
+      "venue_full": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
       "publication_status": "published",
       "categories": [
         "place-recognition",
         "visual-localization"
       ],
-      "abstract": "Generative models have advanced significantly in realistic image synthesis, with diffusion models excelling in quality and stability. Recent multi-view diffusion models improve 3D-aware street view generation, but they struggle to produce place-aware and background-consistent urban scenes from text, BEV maps, and object bounding boxes. This limits their effectiveness in generating realistic samples for place recognition tasks. To address these challenges, we propose DiffPlace, a novel framework that introduces a place-ID controller to enable place-controllable multi-view image generation. The place-ID controller employs linear projection, perceiver transformer, and contrastive learning to map place-ID embeddings into a fixed CLIP space, allowing the model to synthesize images with consistent background buildings while flexibly modifying foreground objects and weather conditions. Extensive experiments, including quantitative comparisons and augmented training evaluations, demonstrate that DiffPlace outperforms existing methods in both generation quality and training support for visual place recognition. Our results highlight the potential of generative models in enhancing scene-level and place-aware synthesis, providing a valuable approach for improving place recognition in autonomous driving",
-      "arxiv_id": "2602.11875",
+      "doi": "10.1109/icra57385.2026.11696836",
       "source_url": "https://ieeexplore.ieee.org/document/11696836/",
-      "pdf_url": "https://arxiv.org/pdf/2602.11875",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696836",
       "verified_at": "2026-10-21",
       "source_records": [
@@ -47222,7 +47472,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696836",
-          "verified_at": "2026-11-11T11:41:33+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         },
         {
           "name": "arXiv",
@@ -47231,13 +47481,15 @@
         }
       ],
       "review_status": "included",
-      "author_comment": "accepted by ICRA 2026",
-      "arxiv_updated_at": "2026-02-12T12:26:09Z",
-      "publication_date_basis": "publisher-crossref-published",
       "id": "paper-087e8868ff161b3b",
       "year": 2026,
       "summary_status": "reviewed",
-      "doi": "10.1109/icra57385.2026.11696836",
+      "abstract": "Generative models have advanced significantly in realistic image synthesis, with diffusion models excelling in quality and stability. Recent multi-view diffusion models improve 3D-aware street view generation, but they struggle to produce place-aware and background-consistent urban scenes from text, BEV maps, and object bounding boxes. This limits their effectiveness in generating realistic samples for place recognition tasks. To address these challenges, we propose DiffPlace, a novel framework that introduces a place-ID controller to enable place-controllable multi-view image generation. The place-ID controller employs linear projection, perceiver transformer, and contrastive learning to map place-ID embeddings into a fixed CLIP space, allowing the model to synthesize images with consistent background buildings while flexibly modifying foreground objects and weather conditions. Extensive experiments, including quantitative comparisons and augmented training evaluations, demonstrate that DiffPlace outperforms existing methods in both generation quality and training support for visual place recognition. Our results highlight the potential of generative models in enhancing scene-level and place-aware synthesis, providing a valuable approach for improving place recognition in autonomous driving",
+      "arxiv_id": "2602.11875",
+      "pdf_url": "https://arxiv.org/pdf/2602.11875",
+      "author_comment": "accepted by ICRA 2026",
+      "arxiv_updated_at": "2026-02-12T12:26:09Z",
+      "publication_date_basis": "publisher-crossref-published",
       "publication_date_note": "正式出版日期采用 IEEE 向 Crossref 登记的日期（仅精确到月）；arXiv 首次公开日期为2026-02-12。作者录用声明不再作为当前出版状态。",
       "registry_created_at": "2026-02-13T03:04:19Z",
       "registry_updated_at": "2026-02-13T03:04:20Z",
@@ -47270,7 +47522,6 @@
           "dateType": "Issued"
         }
       ],
-      "venue_full": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
       "earliest_known_date": "2026-02-12",
       "arxiv_first_submitted": "2026-02-12",
       "summary_zh": "街景扩散模型虽能生成逼真图像，却难以保持同一地点的背景建筑一致，限制了其作为位置识别训练数据的价值。论文引入地点标识控制器，通过线性投影、感知变换器与对比学习，将地点嵌入映射到固定的图文特征空间，从而生成具有地点一致性又能改变前景物体和天气的多视图街景。作者结合图像质量比较与数据增强训练实验，检验可控生成对视觉位置识别的支持作用。",
@@ -47417,15 +47668,14 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "point-processing",
         "registration"
       ],
-      "abstract": "Recent advances in point cloud In-Context Learning (ICL) have demonstrated strong multitask capabilities. Existing approaches typically adopt a Masked Point Modeling (MPM)-based paradigm for point cloud ICL. However, MPM-based methods directly predict the target point cloud from masked tokens without leveraging geometric priors, requiring the model to infer spatial structure and geometric details solely from token-level correlations via transformers. Additionally, these methods suffer from a training-inference objective mismatch, as the model learns to predict the target point cloud using target-side information that is unavailable at inference time. To address these challenges, we propose DeformPIC, a deformation-based framework for point cloud ICL. Unlike existing approaches that rely on masked reconstruction, DeformPIC learns to deform the query point cloud under task-specific guidance from prompts, enabling explicit geometric reasoning and consistent objectives. Extensive experiments demonstrate that DeformPIC consistently outperforms previous state-of-the-art methods, achieving reductions of 1.6, 1.8, and 4.7 points in average Chamfer Distance on reconstruction, denoising, and registration tasks, respectively. Furthermore, we introduce a new out-of-domain benchmark to evaluate generalization across unseen data distributions, where DeformPIC achieves state-of-the-art performance.",
-      "arxiv_id": "2604.02845",
+      "doi": "10.48550/arxiv.2604.02845",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Deformation-based_In-Context_Learning_for_Point_Cloud_Understanding_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lin_Deformation-based_In-Context_Learning_for_Point_Cloud_Understanding_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Deformation-based_In-Context_Learning_for_Point_Cloud_Understanding_CVPR_2026_paper.html",
       "verified_at": "2026-10-21T16:25:13+08:00",
       "source_records": [
@@ -47443,16 +47693,23 @@
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2604.02845",
           "verified_at": "2026-12-10T19:58:40+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.03637",
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "included",
-      "author_comment": "Accepted by CVPR 2026. Code: https://github.com/linchengxing/DeformPIC",
-      "arxiv_updated_at": "2026-04-03T08:01:51Z",
-      "publication_date_basis": "CVF official proceedings BibTeX year and month",
       "id": "cvpr-2026-deformation-based-in-context-learning-for-point-cloud-understanding",
       "year": 2026,
       "summary_status": "reviewed",
-      "doi": "10.48550/arxiv.2604.02845",
+      "abstract": "Recent advances in point cloud In-Context Learning (ICL) have demonstrated strong multitask capabilities. Existing approaches typically adopt a Masked Point Modeling (MPM)-based paradigm for point cloud ICL. However, MPM-based methods directly predict the target point cloud from masked tokens without leveraging geometric priors, requiring the model to infer spatial structure and geometric details solely from token-level correlations via transformers. Additionally, these methods suffer from a training-inference objective mismatch, as the model learns to predict the target point cloud using target-side information that is unavailable at inference time. To address these challenges, we propose DeformPIC, a deformation-based framework for point cloud ICL. Unlike existing approaches that rely on masked reconstruction, DeformPIC learns to deform the query point cloud under task-specific guidance from prompts, enabling explicit geometric reasoning and consistent objectives. Extensive experiments demonstrate that DeformPIC consistently outperforms previous state-of-the-art methods, achieving reductions of 1.6, 1.8, and 4.7 points in average Chamfer Distance on reconstruction, denoising, and registration tasks, respectively. Furthermore, we introduce a new out-of-domain benchmark to evaluate generalization across unseen data distributions, where DeformPIC achieves state-of-the-art performance.",
+      "arxiv_id": "2604.02845",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lin_Deformation-based_In-Context_Learning_for_Point_Cloud_Understanding_CVPR_2026_paper.pdf",
+      "author_comment": "Accepted by CVPR 2026. Code: https://github.com/linchengxing/DeformPIC",
+      "arxiv_updated_at": "2026-04-03T08:01:51Z",
+      "publication_date_basis": "CVF official proceedings BibTeX year and month",
       "registry_created_at": "2026-04-06T01:35:53Z",
       "registry_updated_at": "2026-04-06T01:35:54Z",
       "registry_registered_at": "2026-04-06T01:35:54Z",
@@ -47693,7 +47950,7 @@
       "source_url": "https://doi.org/10.1109/cvpr54509.2026.01369",
       "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zuo_DVGT_Driving_Visual_Geometry_Transformer_CVPR_2026_paper.pdf",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Fcvpr54509.2026.01369",
-      "verified_at": "2026-12-24T13:38:02+08:00",
+      "verified_at": "2026-12-26T13:23:21+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -47713,7 +47970,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr54509.2026.01369",
-          "verified_at": "2026-12-24T13:38:02+08:00"
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -48295,14 +48552,13 @@
       ],
       "published": "2026-06",
       "venue": "CVPR",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "publication_status": "published",
       "categories": [
         "point-processing"
       ],
-      "abstract": "Collaborative perception empowers autonomous agents to share complementary information and overcome perception limitations. While early fusion offers more perceptual complementarity and is inherently robust to model heterogeneity, its high communication cost has limited its practical deployment, prompting most existing works to favor intermediate or late fusion. To address this, we propose a communication-efficient early collaborative perception framework that incorporates LiDAR completion to restore scene completeness under sparse transmission, dubbed as CoLC. Specifically, the CoLC integrates three complementary designs. First, each neighbor agent applies Foreground-Aware Point Sampling (FAPS) to selectively transmit informative points that retain essential structural and contextual cues under bandwidth constraints. The ego agent then employs Completion-Enhanced Early Fusion (CEEF) to reconstruct dense pillars from the received sparse inputs and adaptively fuse them with its own observations, thereby restoring spatial completeness. Finally, the Dense-Guided Dual Alignment (DGDA) strategy enforces semantic and geometric consistency between the enhanced and dense pillars during training, ensuring consistent and robust feature learning. Experiments on both simulated and real-world datasets demonstrate that CoLC achieves superior perception-communication trade-offs and remains robust under heterogeneous model settings.",
-      "arxiv_id": "2603.00682",
+      "doi": "10.48550/arxiv.2603.00682",
       "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_CoLC_Communication-Efficient_Collaborative_Perception_with_LiDAR_Completion_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_CoLC_Communication-Efficient_Collaborative_Perception_with_LiDAR_Completion_CVPR_2026_paper.pdf",
       "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_CoLC_Communication-Efficient_Collaborative_Perception_with_LiDAR_Completion_CVPR_2026_paper.html",
       "verified_at": "2026-10-21T16:25:13+08:00",
       "source_records": [
@@ -48320,16 +48576,23 @@
           "name": "arXiv",
           "url": "https://arxiv.org/abs/2603.00682",
           "verified_at": "2026-12-09T16:27:15+08:00"
+        },
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/cvpr54509.2026.00282",
+          "verified_at": "2026-12-26T13:23:26+08:00"
         }
       ],
       "review_status": "included",
-      "author_comment": "Accepted by CVPR'26",
-      "arxiv_updated_at": "2026-02-28T14:45:14Z",
-      "publication_date_basis": "CVF official proceedings BibTeX year and month",
       "id": "cvpr-2026-colc-communication-efficient-collaborative-perception-with-lidar-completion",
       "year": 2026,
       "summary_status": "reviewed",
-      "doi": "10.48550/arxiv.2603.00682",
+      "abstract": "Collaborative perception empowers autonomous agents to share complementary information and overcome perception limitations. While early fusion offers more perceptual complementarity and is inherently robust to model heterogeneity, its high communication cost has limited its practical deployment, prompting most existing works to favor intermediate or late fusion. To address this, we propose a communication-efficient early collaborative perception framework that incorporates LiDAR completion to restore scene completeness under sparse transmission, dubbed as CoLC. Specifically, the CoLC integrates three complementary designs. First, each neighbor agent applies Foreground-Aware Point Sampling (FAPS) to selectively transmit informative points that retain essential structural and contextual cues under bandwidth constraints. The ego agent then employs Completion-Enhanced Early Fusion (CEEF) to reconstruct dense pillars from the received sparse inputs and adaptively fuse them with its own observations, thereby restoring spatial completeness. Finally, the Dense-Guided Dual Alignment (DGDA) strategy enforces semantic and geometric consistency between the enhanced and dense pillars during training, ensuring consistent and robust feature learning. Experiments on both simulated and real-world datasets demonstrate that CoLC achieves superior perception-communication trade-offs and remains robust under heterogeneous model settings.",
+      "arxiv_id": "2603.00682",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_CoLC_Communication-Efficient_Collaborative_Perception_with_LiDAR_Completion_CVPR_2026_paper.pdf",
+      "author_comment": "Accepted by CVPR'26",
+      "arxiv_updated_at": "2026-02-28T14:45:14Z",
+      "publication_date_basis": "CVF official proceedings BibTeX year and month",
       "registry_created_at": "2026-03-03T04:52:26Z",
       "registry_updated_at": "2026-03-03T04:52:27Z",
       "registry_registered_at": "2026-03-03T04:52:27Z",
@@ -49937,7 +50200,7 @@
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696655",
       "pdf_url": "https://arxiv.org/pdf/2603.05097",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696655",
-      "verified_at": "2026-12-14T19:28:22+08:00",
+      "verified_at": "2026-12-26T13:23:32+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -49947,7 +50210,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696655",
-          "verified_at": "2026-12-14T19:28:22+08:00"
+          "verified_at": "2026-12-26T13:23:32+08:00"
         },
         {
           "name": "arXiv",
@@ -50044,12 +50307,12 @@
       "doi": "10.1109/lra.2026.3685919",
       "source_url": "https://doi.org/10.1109/lra.2026.3685919",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3685919",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:21+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3685919",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:21+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -50216,12 +50479,12 @@
       "doi": "10.1109/icra57385.2026.11696179",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696179",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696179",
-      "verified_at": "2026-12-16T01:30:48+08:00",
+      "verified_at": "2026-12-26T13:23:26+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696179",
-          "verified_at": "2026-12-16T01:30:48+08:00"
+          "verified_at": "2026-12-26T13:23:26+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -50530,12 +50793,12 @@
       "doi": "10.1109/icra57385.2026.11696452",
       "source_url": "https://doi.org/10.1109/icra57385.2026.11696452",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra57385.2026.11696452",
-      "verified_at": "2026-11-11T11:41:29+08:00",
+      "verified_at": "2026-12-26T13:23:26+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra57385.2026.11696452",
-          "verified_at": "2026-11-11T11:41:29+08:00"
+          "verified_at": "2026-12-26T13:23:26+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -57341,7 +57604,7 @@
       "source_url": "https://doi.org/10.1109/lra.2026.3674688",
       "pdf_url": "https://arxiv.org/pdf/2510.13464",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3674688",
-      "verified_at": "2026-12-18T12:47:54+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -57351,7 +57614,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3674688",
-          "verified_at": "2026-12-18T12:47:54+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         },
         {
           "name": "arXiv",
@@ -59198,6 +59461,7 @@
       ],
       "abstract": "We present Depth Anything 3 (DA3), a model that predicts spatially consistent geometry from an arbitrary number of visual inputs, with or without known camera poses. In pursuit of minimal modeling, DA3 yields two key insights: a single plain transformer (e.g., vanilla DINOv2 encoder) is sufficient as a backbone without architectural specialization, and a singular depth-ray prediction target obviates the need for complex multi-task learning. Through our teacher-student training paradigm, the model achieves a level of detail and generalization on par with Depth Anything 2 (DA2). We establish a new visual geometry benchmark covering camera pose estimation, any-view geometry and visual rendering. On this benchmark, DA3 sets a new state-of-the-art across all tasks, surpassing prior SOTA VGGT by an average of 35.7\\% in camera pose accuracy and 23.6\\% in geometric accuracy. Moreover, it outperforms DA2 in monocular depth estimation. All models are trained exclusively on public academic datasets.",
       "arxiv_id": "2511.10647",
+      "doi": "10.48550/arxiv.2511.10647",
       "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e4cd50120b6d7e8daff1749d6bbaa889-Abstract-Conference.html",
       "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e4cd50120b6d7e8daff1749d6bbaa889-Paper-Conference.pdf",
       "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e4cd50120b6d7e8daff1749d6bbaa889-Abstract-Conference.html",
@@ -59211,7 +59475,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2511.10647",
-          "verified_at": "2026-12-05T22:52:07+08:00"
+          "verified_at": "2026-12-26T13:20:02+08:00"
         },
         {
           "name": "arXiv",
@@ -59220,13 +59484,8 @@
         }
       ],
       "review_status": "source-confirmed",
-      "author_comment": "https://depth-anything-3.github.io/",
-      "arxiv_updated_at": "2025-11-13T18:59:53Z",
       "publication_date_basis": "Official conference edition; publisher HTML deposit date retained separately",
-      "id": "paper-fdd7a3056bcdc377",
-      "year": 2026,
-      "summary_status": "pending",
-      "doi": "10.48550/arxiv.2511.10647",
+      "publication_date_note": "",
       "registry_created_at": "2025-11-14T03:00:40Z",
       "registry_updated_at": "2025-11-14T03:00:41Z",
       "registry_registered_at": "2025-11-14T03:00:41Z",
@@ -59258,11 +59517,15 @@
           "dateType": "Issued"
         }
       ],
+      "author_comment": "https://depth-anything-3.github.io/",
+      "id": "paper-fdd7a3056bcdc377",
+      "year": 2026,
+      "summary_status": "pending",
+      "arxiv_updated_at": "2025-11-13T18:59:53Z",
       "venue_full": "International Conference on Learning Representations",
       "publisher_record_date": "2026-04-20",
       "earliest_known_date": "2025-11",
       "catalogue_year": 2026,
-      "publication_date_note": "",
       "summary_zh": ""
     },
     {
@@ -61904,7 +62167,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3662590",
-          "verified_at": "2026-12-16T18:31:43+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -62558,12 +62821,12 @@
       "doi": "10.1109/lra.2026.3664670",
       "source_url": "https://doi.org/10.1109/lra.2026.3664670",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3664670",
-      "verified_at": "2026-12-16T18:31:43+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3664670",
-          "verified_at": "2026-12-16T18:31:43+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -66219,7 +66482,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i15.38259",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38259/42221",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i15.38259",
-      "verified_at": "2026-12-13T18:43:01+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -66229,7 +66492,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i15.38259",
-          "verified_at": "2026-12-13T18:43:01+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -66500,7 +66763,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i12.37939",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37939/41901",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i12.37939",
-      "verified_at": "2026-12-16T01:30:59+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -66510,7 +66773,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i12.37939",
-          "verified_at": "2026-12-16T01:30:59+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         },
         {
           "name": "arXiv",
@@ -69029,12 +69292,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i9.37685",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37685/41647",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i9.37685",
-      "verified_at": "2026-12-16T18:31:38+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i9.37685",
-          "verified_at": "2026-12-16T18:31:38+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -73412,7 +73675,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i8.37596",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37596/41558",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i8.37596",
-      "verified_at": "2026-12-20T12:29:08+08:00",
+      "verified_at": "2026-12-26T13:22:54+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -73422,7 +73685,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i8.37596",
-          "verified_at": "2026-12-20T12:29:08+08:00"
+          "verified_at": "2026-12-26T13:22:54+08:00"
         },
         {
           "name": "arXiv",
@@ -74341,7 +74604,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v40i7.37422",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37422/41384",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v40i7.37422",
-      "verified_at": "2026-12-16T01:30:54+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -74351,7 +74614,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v40i7.37422",
-          "verified_at": "2026-12-16T01:30:54+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -81659,22 +81922,20 @@
         "Chenglu Wen",
         "Cheng Wang"
       ],
-      "year": 2026,
       "published": "2026-02-04",
       "venue": "NeurIPS",
       "publication_status": "accepted",
-      "venue_track": "官方海报目录（轨道待核验）",
       "categories": [
         "point-localization",
         "uav-navigation"
       ],
       "abstract": "Regression-based LiDAR relocalization has recently emerged as a promising solution for high-precision positioning in GNSS-denied environments. However, these methods are primarily tailored to autonomous driving, exhibiting significantly degraded accuracy in unmanned aerial vehicle (UAV) scenarios due to arbitrary pose variations and irregular flight paths. In this paper, we propose SOAR, a regression-based LiDAR relocalization framework for UAVs. Specifically, we introduce a locality-preserving sliding window attention module with locally invariant positional encoding to capture discriminative geometric structures robust to viewpoint changes. A coordinate-independent feature initialization module is further designed to eliminate sensitivity to global transformations. Furthermore, most existing UAV datasets are limited to evaluate LiDAR relocalization in real-world, due to the lack of synchronized LiDAR scans, accurate 6-DoF poses, or multiple traversals. Thus, we construct a large-scale UAV LiDAR localization dataset with 4 scenes and 13 irregular paths exhibiting rotation and altitude variations, providing a more realistic benchmark for UAVs. Extensive experiments demonstrate that our method achieves state-of-the-art performance, improving the localization success rate by 40\\% and reducing mean error over 10m on UAVLoc. Our code and dataset will be released on https://github.com/HYMu99/SOAR-UAVLoc/tree/main.",
-      "summary_status": "reviewed",
+      "arxiv_id": "2602.13267",
+      "doi": "10.48550/arxiv.2602.13267",
       "source_url": "https://arxiv.org/abs/2602.13267",
+      "pdf_url": "https://arxiv.org/pdf/2602.13267",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151153",
       "verified_at": "2026-12-22T14:11:22+08:00",
-      "review_status": "included",
-      "publication_date_basis": "arxiv-api-published",
       "source_records": [
         {
           "name": "NeurIPS official accepted programme",
@@ -81689,7 +81950,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2602.13267",
-          "verified_at": "2026-12-06T22:50:54+08:00"
+          "verified_at": "2026-12-26T13:20:26+08:00"
         },
         {
           "name": "NeurIPS official accepted programme",
@@ -81707,12 +81968,9 @@
           "verified_at": "2026-12-08T16:58:12+08:00"
         }
       ],
-      "id": "paper-4b2ee2a6c3dcfc3d",
-      "arxiv_id": "2602.13267",
-      "pdf_url": "https://arxiv.org/pdf/2602.13267",
-      "author_comment": "24 pages, 14 figures",
-      "arxiv_updated_at": "2026-05-12T09:00:16Z",
-      "doi": "10.48550/arxiv.2602.13267",
+      "review_status": "included",
+      "publication_date_basis": "arxiv-api-published",
+      "publication_date_note": "",
       "registry_created_at": "2026-02-17T03:47:13Z",
       "registry_updated_at": "2026-05-13T03:01:23Z",
       "registry_registered_at": "2026-02-17T03:47:14Z",
@@ -81764,6 +82022,12 @@
           "dateType": "Issued"
         }
       ],
+      "author_comment": "24 pages, 14 figures",
+      "id": "paper-4b2ee2a6c3dcfc3d",
+      "year": 2026,
+      "summary_status": "reviewed",
+      "venue_track": "官方海报目录（轨道待核验）",
+      "arxiv_updated_at": "2026-05-12T09:00:16Z",
       "summary_zh": "针对车载激光雷达重定位模型难以适应无人机任意姿态及不规则航迹的问题，SOAR提出面向空中平台的回归式重定位框架。方法结合保持局部结构的滑动窗口注意力与局部不变位置编码，提取对视角变化更稳定的几何信息，并用独立于坐标的特征初始化减弱全局变换影响。论文同时构建包含同步点云、六自由度位姿和多次航行的无人机数据集，用于评估旋转及高度变化下的定位能力。",
       "quality_note": "依据官方完整摘要整理中文导读；未进行全文质量评审。",
       "code_url": "https://github.com/HYMu99/SOAR-UAVLoc",
@@ -81772,7 +82036,6 @@
       "earliest_known_date": "2026-02-04",
       "catalogue_year": 2026,
       "identity_first_seen_at": "2026-10-21T17:31:08+08:00",
-      "publication_date_note": "",
       "accepted_venue": "NeurIPS",
       "accepted_year": 2026,
       "acceptance_basis": "official",
@@ -82062,12 +82325,12 @@
       "source_url": "https://doi.org/10.1109/lra.2025.3645651",
       "pdf_url": "https://arxiv.org/pdf/2507.20516",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3645651",
-      "verified_at": "2026-12-11T20:44:20+08:00",
+      "verified_at": "2026-12-26T13:23:15+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3645651",
-          "verified_at": "2026-12-11T20:44:20+08:00"
+          "verified_at": "2026-12-26T13:23:15+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -84349,12 +84612,12 @@
       "doi": "10.1109/lra.2025.3636030",
       "source_url": "https://doi.org/10.1109/lra.2025.3636030",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3636030",
-      "verified_at": "2026-12-11T20:44:12+08:00",
+      "verified_at": "2026-12-26T13:23:09+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3636030",
-          "verified_at": "2026-12-11T20:44:12+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -84785,7 +85048,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649251344967",
-          "verified_at": "2026-12-05T22:53:38+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         }
       ],
       "review_status": "included",
@@ -87176,12 +87439,12 @@
       "doi": "10.1109/lra.2026.3767399",
       "source_url": "https://doi.org/10.1109/lra.2026.3767399",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3767399",
-      "verified_at": "2026-12-24T13:37:54+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3767399",
-          "verified_at": "2026-12-24T13:37:54+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -87189,106 +87452,10 @@
       "year": 2026,
       "summary_status": "pending",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
-      "summary_zh": "",
       "earliest_known_date": "2026",
-      "catalogue_year": 2026
-    },
-    {
-      "title": "VIMCAN: Visual-Inertial 3D Human Pose Estimation with Hybrid Mamba-Cross-Attention Network",
-      "authors": [
-        "Yang, Zepeng",
-        "Bai, Junxuan",
-        "Li, Hao",
-        "Dai, Ju",
-        "Pan, Junjun",
-        "Yin, Yongfeng",
-        "Li, Bin"
-      ],
-      "published": "2026",
-      "venue": "CVPR",
-      "publication_status": "published",
-      "categories": [
-        "visual-localization"
-      ],
-      "abstract": "The rapid advances in deep learning have significantly enhanced the accuracy of multimodal 3D human pose estimation (HPE). However, the state-of-the-art (SOTA) HPE pipelines still rely on Transformers, whose quadratic complexity makes real-time processing for long sequences impractical. Mamba addresses this issue through selective state-space modeling, enabling efficient sequence processing without sacrificing representational power. Nevertheless, it struggles to capture complex spatial dependencies in multimodal settings. To bridge this gap, we propose VIMCAN, a hybrid architecture that combines the efficient sequence modeling of Mamba with the spatial reasoning of Cross-Attention, and performs robust visual-inertial fusion and human pose estimation between RGB keypoints and wearable IMU data. By leveraging Mamba's dynamic parameterization for temporal modeling and Attention for spatial dependency extraction, VIMCAN achieves superior accuracy, with mean per-joint position errors (MPJPE) of 17.2 mm on TotalCapture and 45.3 mm on 3DPW. VIMCAN outperforms prior Transformer-based and other SOTA approaches while supporting real-time inference at over 60 frames per second on consumer-grade hardware. The source code will be available on GitHub.",
-      "arxiv_id": "2605.07552",
-      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_VIMCAN_Visual-Inertial_3D_Human_Pose_Estimation_with_Hybrid_Mamba-Cross-Attention_Network_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_VIMCAN_Visual-Inertial_3D_Human_Pose_Estimation_with_Hybrid_Mamba-Cross-Attention_Network_CVPR_2026_paper.pdf",
-      "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_VIMCAN_Visual-Inertial_3D_Human_Pose_Estimation_with_Hybrid_Mamba-Cross-Attention_Network_CVPR_2026_paper.html",
-      "verified_at": "2026-11-23T16:17:49+08:00",
-      "source_records": [
-        {
-          "name": "DataCite arXiv DOI registry",
-          "url": "https://api.datacite.org/dois/10.48550/arxiv.2605.07552",
-          "verified_at": "2026-12-08T01:49:36+08:00"
-        },
-        {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2605.07552",
-          "verified_at": "2026-12-11T20:43:05+08:00"
-        },
-        {
-          "name": "CVF Open Access",
-          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_VIMCAN_Visual-Inertial_3D_Human_Pose_Estimation_with_Hybrid_Mamba-Cross-Attention_Network_CVPR_2026_paper.html",
-          "verified_at": "2026-11-23T16:17:49+08:00"
-        }
-      ],
-      "review_status": "source-confirmed",
-      "author_comment": "Accepted in CVPR 2026",
-      "arxiv_updated_at": "2026-05-12T08:12:04Z",
-      "publication_date_basis": "source-metadata",
-      "id": "paper-efcc96673d7adfbe",
-      "year": 2026,
-      "summary_status": "generated",
-      "doi": "10.48550/arxiv.2605.07552",
-      "registry_created_at": "2026-05-11T02:22:39Z",
-      "registry_updated_at": "2026-05-13T03:05:44Z",
-      "registry_registered_at": "2026-05-11T02:22:40Z",
-      "datacite_publication_year": 2026,
-      "datacite_submitted_at": [
-        "2026-05-08T10:28:05Z"
-      ],
-      "datacite_available": [
-        "2026-05"
-      ],
-      "registry_dates": [
-        {
-          "date": "2026-05-08T10:28:05Z",
-          "dateType": "Submitted",
-          "dateInformation": "v1"
-        },
-        {
-          "date": "2026-05-11T00:51:31Z",
-          "dateType": "Updated",
-          "dateInformation": "v1"
-        },
-        {
-          "date": "2026-05-12T08:12:04Z",
-          "dateType": "Submitted",
-          "dateInformation": "v2"
-        },
-        {
-          "date": "2026-05-13T00:46:00Z",
-          "dateType": "Updated",
-          "dateInformation": "v2"
-        },
-        {
-          "date": "2026-05",
-          "dateType": "Available",
-          "dateInformation": "v1"
-        },
-        {
-          "date": "2026",
-          "dateType": "Issued"
-        }
-      ],
-      "summary_zh": "本研究动机在于现有多模态三维人体姿态估计方法多依赖Transformer，其二次复杂度难以满足长序列实时处理需求，而Mamba虽能高效建模序列却弱于捕捉多模态空间依赖。为此，论文提出VIMCAN，一种结合Mamba与交叉注意力机制的混合网络，利用Mamba动态参数化进行时间建模，借助交叉注意力提取空间依赖，并在RGB关键点与可穿戴IMU数据间实现视觉-惯性融合与姿态估计。",
-      "earliest_known_date": "2026",
-      "summary_generated_at": "2026-10-25T08:09:33+08:00",
-      "summary_model": "hy3",
       "catalogue_year": 2026,
-      "publication_date_note": ""
+      "publication_date_note": "",
+      "summary_zh": ""
     },
     {
       "title": "VIGS-SLAM: Visual Inertial Gaussian Splatting SLAM",
@@ -93045,6 +93212,47 @@
       "summary_zh": ""
     },
     {
+      "title": "Robust Trajectory Generation and Control for Flapping-Wing Micro Aerial Vehicles With Dynamic Constraints",
+      "authors": [
+        "Yuting Liu",
+        "Zhijie Liu",
+        "Zhongqi Lu",
+        "Wei He",
+        "Chenguang Yang"
+      ],
+      "published": "2026",
+      "venue": "TRO",
+      "venue_full": "IEEE Transactions on Robotics",
+      "venue_issns": [
+        "1552-3098",
+        "1941-0468"
+      ],
+      "publication_status": "published",
+      "categories": [
+        "uav-navigation"
+      ],
+      "doi": "10.1109/tro.2026.3766753",
+      "source_url": "https://doi.org/10.1109/tro.2026.3766753",
+      "evidence_url": "https://api.crossref.org/works/10.1109%2Ftro.2026.3766753",
+      "verified_at": "2026-12-26T13:22:41+08:00",
+      "source_records": [
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/tro.2026.3766753",
+          "verified_at": "2026-12-26T13:22:41+08:00"
+        }
+      ],
+      "review_status": "source-confirmed",
+      "id": "paper-73c253be73ea6933",
+      "year": 2026,
+      "summary_status": "pending",
+      "publication_date_basis": "source-metadata",
+      "publication_date_note": "",
+      "summary_zh": "",
+      "earliest_known_date": "2026",
+      "catalogue_year": 2026
+    },
+    {
       "title": "RoAD: Robust Adaptive Domain-Aware Visual Place Recognition With Dynamic Architecture",
       "authors": [
         "Dongkyu Kim",
@@ -94524,12 +94732,12 @@
       "doi": "10.1109/lra.2026.3767400",
       "source_url": "https://doi.org/10.1109/lra.2026.3767400",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3767400",
-      "verified_at": "2026-12-24T13:37:54+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3767400",
-          "verified_at": "2026-12-24T13:37:54+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -94537,10 +94745,10 @@
       "year": 2026,
       "summary_status": "pending",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
-      "summary_zh": "",
       "earliest_known_date": "2026",
-      "catalogue_year": 2026
+      "catalogue_year": 2026,
+      "publication_date_note": "",
+      "summary_zh": ""
     },
     {
       "title": "RLD: Robust Line Descriptor for LiDAR Place Recognition",
@@ -95586,120 +95794,6 @@
       "publication_date_basis": "Official conference edition; exact publication date not present in bulk metadata",
       "id": "paper-30a6d998250b34b6",
       "earliest_known_date": "2026",
-      "catalogue_year": 2026,
-      "publication_date_note": "",
-      "summary_zh": ""
-    },
-    {
-      "title": "PointNSP: Autoregressive 3D Point Cloud Generation with Next-Scale Level-of-Detail Prediction",
-      "authors": [
-        "Meng, Ziqiao",
-        "Wang, Qichao",
-        "Dou, Zhiyang",
-        "Song, Zixing",
-        "Zhou, Zhipeng",
-        "King, Irwin",
-        "Zhao, Peilin"
-      ],
-      "published": "2026",
-      "venue": "CVPR",
-      "publication_status": "published",
-      "categories": [
-        "point-processing"
-      ],
-      "abstract": "Autoregressive point cloud generation has long lagged behind diffusion-based approaches in quality. The performance gap stems from the fact that autoregressive models impose an artificial ordering on inherently unordered point sets, forcing shape generation to proceed as a sequence of local predictions. This sequential bias reinforces short-range continuity but limits the model's ability to capture long-range dependencies, thereby weakening its capacity to enforce global structural properties such as symmetry, geometric consistency, and large-scale spatial regularities. Inspired by the level-of-detail (LoD) principle in shape modeling, we propose PointNSP, a coarse-to-fine generative framework that preserves global shape structure at low resolutions and progressively refines fine-grained geometry at higher scales through a next-scale prediction paradigm. This multi-scale factorization aligns the autoregressive objective with the permutation-invariant nature of point sets, enabling rich intra-scale interactions while avoiding brittle fixed orderings. Strictly following the baseline experimental setups, empirical results on ShapeNet benchmark demonstrate that PointNSP achieves state-of-the-art (SoTA) generation quality for the first time within the autoregressive paradigm. Moreover, it surpasses strong diffusion-based baselines in parameter, training, and inference efficiency. Finally, under dense generation with 8,192 points, PointNSP's advantages become even more pronounced, highlighting its strong scalability potential.",
-      "arxiv_id": "2503.08594",
-      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.html",
-      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.pdf",
-      "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.html",
-      "verified_at": "2026-11-26T23:59:29+08:00",
-      "source_records": [
-        {
-          "name": "CVF Open Access",
-          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.html",
-          "verified_at": "2026-11-26T23:59:29+08:00"
-        },
-        {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2503.08594",
-          "verified_at": "2026-12-01T01:44:02+08:00"
-        },
-        {
-          "name": "DataCite arXiv DOI registry",
-          "url": "https://api.datacite.org/dois/10.48550/arxiv.2503.08594",
-          "verified_at": "2026-12-01T20:52:45+08:00"
-        },
-        {
-          "name": "DataCite arXiv DOI registry",
-          "url": "https://api.datacite.org/dois/10.48550/arxiv.2510.05613",
-          "verified_at": "2026-12-05T13:04:13+08:00"
-        },
-        {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2510.05613",
-          "verified_at": "2026-12-06T22:52:04+08:00"
-        }
-      ],
-      "review_status": "source-confirmed",
-      "author_comment": "24 pages; Previously this version appeared as arXiv:2510.05613 which was submitted as a new work by accident",
-      "arxiv_updated_at": "2025-11-30T10:56:30Z",
-      "publication_date_basis": "source-metadata",
-      "id": "paper-ae81aa9d7e59d04b",
-      "year": 2026,
-      "summary_status": "pending",
-      "doi": "10.48550/arxiv.2503.08594",
-      "registry_created_at": "2025-03-12T02:39:32Z",
-      "registry_updated_at": "2025-12-02T04:39:31Z",
-      "registry_registered_at": "2025-03-12T02:39:33Z",
-      "datacite_publication_year": 2025,
-      "datacite_submitted_at": [
-        "2025-03-11T16:30:45Z"
-      ],
-      "datacite_available": [
-        "2025-03"
-      ],
-      "registry_dates": [
-        {
-          "date": "2025-03-11T16:30:45Z",
-          "dateType": "Submitted",
-          "dateInformation": "v1"
-        },
-        {
-          "date": "2025-03-12T01:20:28Z",
-          "dateType": "Updated",
-          "dateInformation": "v1"
-        },
-        {
-          "date": "2025-11-25T16:50:43Z",
-          "dateType": "Submitted",
-          "dateInformation": "v2"
-        },
-        {
-          "date": "2025-11-27T01:02:10Z",
-          "dateType": "Updated",
-          "dateInformation": "v2"
-        },
-        {
-          "date": "2025-11-30T10:56:30Z",
-          "dateType": "Submitted",
-          "dateInformation": "v3"
-        },
-        {
-          "date": "2025-12-02T01:45:08Z",
-          "dateType": "Updated",
-          "dateInformation": "v3"
-        },
-        {
-          "date": "2025-03",
-          "dateType": "Available",
-          "dateInformation": "v1"
-        },
-        {
-          "date": "2025",
-          "dateType": "Issued"
-        }
-      ],
-      "earliest_known_date": "2025-03-11",
       "catalogue_year": 2026,
       "publication_date_note": "",
       "summary_zh": ""
@@ -105005,7 +105099,7 @@
         {
           "name": "DataCite arXiv DOI registry",
           "url": "https://api.datacite.org/dois/10.48550/arxiv.2510.03896",
-          "verified_at": "2026-12-24T13:36:22+08:00"
+          "verified_at": "2026-12-26T13:20:26+08:00"
         },
         {
           "name": "ICML official proceedings",
@@ -107037,12 +107131,12 @@
       "doi": "10.1109/tip.2026.3690315",
       "source_url": "https://doi.org/10.1109/tip.2026.3690315",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2026.3690315",
-      "verified_at": "2026-12-11T20:44:16+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2026.3690315",
-          "verified_at": "2026-12-11T20:44:16+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -111894,12 +111988,12 @@
       "doi": "10.1109/lra.2026.3767251",
       "source_url": "https://doi.org/10.1109/lra.2026.3767251",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2026.3767251",
-      "verified_at": "2026-12-24T13:37:54+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2026.3767251",
-          "verified_at": "2026-12-24T13:37:54+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -111907,10 +112001,10 @@
       "year": 2026,
       "summary_status": "pending",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
-      "summary_zh": "",
       "earliest_known_date": "2026",
-      "catalogue_year": 2026
+      "catalogue_year": 2026,
+      "publication_date_note": "",
+      "summary_zh": ""
     },
     {
       "title": "AutoCompass: Accurate Visual Localization on Public Maps by Learning from Weak Labels",
@@ -113147,6 +113241,47 @@
       "summary_zh": ""
     },
     {
+      "title": "A Unified Hierarchical Framework for Fine-grained Cross-view Geo-localization over Large-scale Scenarios",
+      "authors": [
+        "Zhuo Song",
+        "Ye Zhang",
+        "Kunhong Li",
+        "Longguang Wang",
+        "Yulan Guo"
+      ],
+      "published": "2026",
+      "venue": "TIP",
+      "venue_full": "IEEE Transactions on Image Processing",
+      "venue_issns": [
+        "1057-7149",
+        "1941-0042"
+      ],
+      "publication_status": "published",
+      "categories": [
+        "place-recognition"
+      ],
+      "doi": "10.1109/tip.2026.3765755",
+      "source_url": "https://doi.org/10.1109/tip.2026.3765755",
+      "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2026.3765755",
+      "verified_at": "2026-12-26T13:22:41+08:00",
+      "source_records": [
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/tip.2026.3765755",
+          "verified_at": "2026-12-26T13:22:41+08:00"
+        }
+      ],
+      "review_status": "source-confirmed",
+      "id": "paper-700e511064dc177b",
+      "year": 2026,
+      "summary_status": "pending",
+      "publication_date_basis": "source-metadata",
+      "publication_date_note": "",
+      "summary_zh": "",
+      "earliest_known_date": "2026",
+      "catalogue_year": 2026
+    },
+    {
       "title": "A Steerable Deep Network for Model-Free Diffusion MRI Registration",
       "authors": [
         "Gianfranco Cortés",
@@ -113430,6 +113565,49 @@
       "catalogue_year": 2026,
       "publication_date_note": "",
       "summary_zh": ""
+    },
+    {
+      "title": "A Birotation Solution for Relative Pose Problems",
+      "authors": [
+        "Hongbo Zhao",
+        "Ziwei Long",
+        "Mengtan Zhang",
+        "Hanli Wang",
+        "Qijun Chen",
+        "Rui Fan"
+      ],
+      "published": "2026",
+      "venue": "TPAMI",
+      "venue_full": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "venue_issns": [
+        "0162-8828",
+        "1939-3539",
+        "2160-9292"
+      ],
+      "publication_status": "published",
+      "categories": [
+        "visual-localization"
+      ],
+      "doi": "10.1109/tpami.2026.3767590",
+      "source_url": "https://doi.org/10.1109/tpami.2026.3767590",
+      "evidence_url": "https://api.crossref.org/works/10.1109%2Ftpami.2026.3767590",
+      "verified_at": "2026-12-26T13:22:41+08:00",
+      "source_records": [
+        {
+          "name": "Crossref",
+          "url": "https://doi.org/10.1109/tpami.2026.3767590",
+          "verified_at": "2026-12-26T13:22:41+08:00"
+        }
+      ],
+      "review_status": "source-confirmed",
+      "id": "paper-36554811af0efa15",
+      "year": 2026,
+      "summary_status": "pending",
+      "publication_date_basis": "source-metadata",
+      "publication_date_note": "",
+      "summary_zh": "",
+      "earliest_known_date": "2026",
+      "catalogue_year": 2026
     },
     {
       "title": "4DPC$^2$hat: Towards Dynamic Point Cloud Understanding with Failure-Aware Bootstrapping",
@@ -117299,12 +117477,12 @@
       "doi": "10.1109/lra.2025.3619745",
       "source_url": "https://doi.org/10.1109/lra.2025.3619745",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3619745",
-      "verified_at": "2026-12-24T13:37:38+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3619745",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -117356,7 +117534,7 @@
       "source_url": "https://doi.org/10.1109/lra.2025.3619836",
       "pdf_url": "https://arxiv.org/pdf/2509.08069",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3619836",
-      "verified_at": "2026-12-08T16:58:34+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -117366,7 +117544,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3619836",
-          "verified_at": "2026-12-08T16:58:34+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -118358,7 +118536,7 @@
       "source_url": "https://doi.org/10.1109/lra.2025.3609040",
       "pdf_url": "https://arxiv.org/pdf/2509.07655",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3609040",
-      "verified_at": "2026-12-24T13:37:54+08:00",
+      "verified_at": "2026-12-26T13:23:09+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -118368,7 +118546,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3609040",
-          "verified_at": "2026-12-24T13:37:54+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         },
         {
           "name": "arXiv",
@@ -120387,12 +120565,12 @@
       "doi": "10.1109/iros60139.2025.11247748",
       "source_url": "https://doi.org/10.1109/iros60139.2025.11247748",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11247748",
-      "verified_at": "2026-12-08T01:51:02+08:00",
+      "verified_at": "2026-12-26T13:23:09+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11247748",
-          "verified_at": "2026-12-08T01:51:02+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -123159,12 +123337,12 @@
       "doi": "10.1109/iros60139.2025.11246976",
       "source_url": "https://doi.org/10.1109/iros60139.2025.11246976",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11246976",
-      "verified_at": "2026-12-24T13:37:38+08:00",
+      "verified_at": "2026-12-26T13:23:09+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11246976",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -123200,7 +123378,7 @@
       "source_url": "https://doi.org/10.1109/iros60139.2025.11246943",
       "pdf_url": "https://arxiv.org/pdf/2503.11145",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11246943",
-      "verified_at": "2026-12-06T22:52:56+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -123210,7 +123388,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11246943",
-          "verified_at": "2026-12-06T22:52:56+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -123603,7 +123781,7 @@
       "source_url": "https://doi.org/10.1109/iros60139.2025.11246613",
       "pdf_url": "https://arxiv.org/pdf/2503.12660",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11246613",
-      "verified_at": "2026-12-24T13:38:20+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -123613,7 +123791,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11246613",
-          "verified_at": "2026-12-24T13:38:20+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -123688,7 +123866,7 @@
       "source_url": "https://doi.org/10.1109/iros60139.2025.11246850",
       "pdf_url": "https://arxiv.org/pdf/2507.14820",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11246850",
-      "verified_at": "2026-12-08T16:58:22+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -123698,7 +123876,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11246850",
-          "verified_at": "2026-12-08T16:58:22+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -125159,7 +125337,7 @@
       "source_url": "https://doi.org/10.1109/iros60139.2025.11246821",
       "pdf_url": "https://arxiv.org/pdf/2503.00496",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11246821",
-      "verified_at": "2026-12-18T12:48:00+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -125169,7 +125347,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11246821",
-          "verified_at": "2026-12-18T12:48:00+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -125464,12 +125642,12 @@
       "doi": "10.1109/iros60139.2025.11246816",
       "source_url": "https://doi.org/10.1109/iros60139.2025.11246816",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11246816",
-      "verified_at": "2026-12-24T13:37:38+08:00",
+      "verified_at": "2026-12-26T13:23:09+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11246816",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -126481,7 +126659,7 @@
       "source_url": "https://doi.org/10.1109/iros60139.2025.11245823",
       "pdf_url": "https://arxiv.org/pdf/2509.23375",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11245823",
-      "verified_at": "2026-12-07T13:03:39+08:00",
+      "verified_at": "2026-12-26T13:23:09+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -126491,7 +126669,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11245823",
-          "verified_at": "2026-12-07T13:03:39+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         },
         {
           "name": "arXiv",
@@ -127918,12 +128096,12 @@
       "doi": "10.1109/iros60139.2025.11247379",
       "source_url": "https://doi.org/10.1109/iros60139.2025.11247379",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Firos60139.2025.11247379",
-      "verified_at": "2026-12-07T13:03:42+08:00",
+      "verified_at": "2026-12-26T13:22:41+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iros60139.2025.11247379",
-          "verified_at": "2026-12-07T13:03:42+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -129099,7 +129277,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iccv51701.2025.00557",
-          "verified_at": "2026-12-18T12:48:00+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -130939,7 +131117,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iccv51701.2025.02565",
-          "verified_at": "2026-12-06T22:52:53+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -134712,7 +134890,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3606803",
-          "verified_at": "2026-12-06T22:52:52+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "Author-hosted published IEEE paper; DOI and all authors matched",
@@ -135929,7 +136107,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/iccv51701.2025.02292",
-          "verified_at": "2026-12-18T12:47:52+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "arXiv",
@@ -140624,7 +140802,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3595071",
-          "verified_at": "2026-12-06T22:52:49+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -140926,12 +141104,12 @@
       "doi": "10.1109/lra.2025.3592138",
       "source_url": "https://doi.org/10.1109/lra.2025.3592138",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3592138",
-      "verified_at": "2026-12-24T13:37:38+08:00",
+      "verified_at": "2026-12-26T13:23:09+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3592138",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -142775,7 +142953,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1177/02783649251316881",
-          "verified_at": "2026-12-07T13:03:25+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         }
       ],
       "review_status": "included",
@@ -146689,12 +146867,12 @@
       "doi": "10.1109/cvpr52734.2025.02147",
       "source_url": "https://doi.org/10.1109/cvpr52734.2025.02147",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Fcvpr52734.2025.02147",
-      "verified_at": "2026-12-20T12:29:07+08:00",
+      "verified_at": "2026-12-26T13:22:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.02147",
-          "verified_at": "2026-12-20T12:29:07+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -147848,7 +148026,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.00499",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         },
         {
           "name": "DataCite arXiv DOI registry",
@@ -149774,7 +149952,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.02065",
-          "verified_at": "2026-12-07T13:03:30+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -151013,12 +151191,12 @@
       "doi": "10.1109/lra.2025.3564790",
       "source_url": "https://doi.org/10.1109/lra.2025.3564790",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Flra.2025.3564790",
-      "verified_at": "2026-12-05T22:53:36+08:00",
+      "verified_at": "2026-12-26T13:23:04+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3564790",
-          "verified_at": "2026-12-05T22:53:36+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -153284,7 +153462,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.00128",
-          "verified_at": "2026-12-06T22:52:35+08:00"
+          "verified_at": "2026-12-26T13:22:41+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -153720,7 +153898,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.02068",
-          "verified_at": "2026-12-22T14:10:03+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -155993,7 +156171,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.00353",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:23:09+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -156696,7 +156874,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/cvpr52734.2025.02573",
-          "verified_at": "2026-12-14T19:28:10+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         },
         {
           "name": "CVF Open Access",
@@ -158709,12 +158887,12 @@
       "doi": "10.1109/icra55743.2025.11127720",
       "source_url": "https://doi.org/10.1109/icra55743.2025.11127720",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra55743.2025.11127720",
-      "verified_at": "2026-12-06T12:45:42+08:00",
+      "verified_at": "2026-12-26T13:22:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11127720",
-          "verified_at": "2026-12-06T12:45:42+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -160766,12 +160944,12 @@
       "doi": "10.1109/icra55743.2025.11128503",
       "source_url": "https://doi.org/10.1109/icra55743.2025.11128503",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra55743.2025.11128503",
-      "verified_at": "2026-12-24T13:38:11+08:00",
+      "verified_at": "2026-12-26T13:23:04+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11128503",
-          "verified_at": "2026-12-24T13:38:11+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -160807,12 +160985,12 @@
       "doi": "10.1109/icra55743.2025.11127458",
       "source_url": "https://doi.org/10.1109/icra55743.2025.11127458",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra55743.2025.11127458",
-      "verified_at": "2026-12-24T13:38:11+08:00",
+      "verified_at": "2026-12-26T13:23:04+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11127458",
-          "verified_at": "2026-12-24T13:38:11+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -161548,12 +161726,12 @@
       "doi": "10.1109/icra55743.2025.11128712",
       "source_url": "https://doi.org/10.1109/icra55743.2025.11128712",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ficra55743.2025.11128712",
-      "verified_at": "2026-12-20T12:29:06+08:00",
+      "verified_at": "2026-12-26T13:22:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/icra55743.2025.11128712",
-          "verified_at": "2026-12-20T12:29:06+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -164590,15 +164768,18 @@
       ],
       "published": "2025-05",
       "venue": "RA-L",
+      "venue_full": "IEEE Robotics and Automation Letters",
+      "venue_issns": [
+        "2377-3766",
+        "2377-3774"
+      ],
       "publication_status": "published",
       "categories": [
         "place-recognition",
         "visual-localization"
       ],
-      "abstract": "Visual place recognition (VPR) is crucial for robots to identify previously visited locations, playing an important role in autonomous navigation in both indoor and outdoor environments. However, most existing VPR datasets are limited to single-viewpoint scenarios, leading to reduced recognition accuracy, particularly in multi-directional driving or feature-sparse scenes. Moreover, obtaining additional data to mitigate these limitations is often expensive. This paper introduces a novel training paradigm to improve the performance of existing VPR networks by enhancing multi-view diversity within current datasets through uncertainty estimation and NeRF-based data augmentation. Specifically, we initially train NeRF using the existing VPR dataset. Then, our devised self-supervised uncertainty estimation network identifies places with high uncertainty. The poses of these uncertain places are input into NeRF to generate new synthetic observations for further training of VPR networks. Additionally, we propose an improved storage method for efficient organization of augmented and original training data. We conducted extensive experiments on three datasets and tested three different VPR backbone networks. The results demonstrate that our proposed training paradigm significantly improves VPR performance by fully utilizing existing data, outperforming other training approaches. We further validated the effectiveness of our approach on self-recorded indoor and outdoor datasets, consistently demonstrating superior results. Our dataset and code have been released at \\href{https://github.com/nubot-nudt/UGNA-VPR}{https://github.com/nubot-nudt/UGNA-VPR}.",
-      "arxiv_id": "2503.21338",
+      "doi": "10.1109/lra.2025.3554105",
       "source_url": "https://arxiv.org/abs/2503.21338",
-      "pdf_url": "https://arxiv.org/pdf/2503.21338",
       "evidence_url": "https://api.crossref.org/works/10.1109/lra.2025.3554105",
       "verified_at": "2026-10-21",
       "source_records": [
@@ -164610,7 +164791,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3554105",
-          "verified_at": "2026-12-04T19:59:51+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "arXiv",
@@ -164619,18 +164800,15 @@
         }
       ],
       "review_status": "included",
-      "author_comment": "Accepted to IEEE Robotics and Automation Letters (RA-L)",
-      "arxiv_updated_at": "2025-03-27T10:14:46Z",
-      "publication_date_basis": "Crossref出版社登记出版日期；日/月未知时保留原精度",
       "id": "arxiv-2503-21338",
       "year": 2025,
       "summary_status": "reviewed",
-      "venue_full": "IEEE Robotics and Automation Letters",
-      "venue_issns": [
-        "2377-3766",
-        "2377-3774"
-      ],
-      "doi": "10.1109/lra.2025.3554105",
+      "abstract": "Visual place recognition (VPR) is crucial for robots to identify previously visited locations, playing an important role in autonomous navigation in both indoor and outdoor environments. However, most existing VPR datasets are limited to single-viewpoint scenarios, leading to reduced recognition accuracy, particularly in multi-directional driving or feature-sparse scenes. Moreover, obtaining additional data to mitigate these limitations is often expensive. This paper introduces a novel training paradigm to improve the performance of existing VPR networks by enhancing multi-view diversity within current datasets through uncertainty estimation and NeRF-based data augmentation. Specifically, we initially train NeRF using the existing VPR dataset. Then, our devised self-supervised uncertainty estimation network identifies places with high uncertainty. The poses of these uncertain places are input into NeRF to generate new synthetic observations for further training of VPR networks. Additionally, we propose an improved storage method for efficient organization of augmented and original training data. We conducted extensive experiments on three datasets and tested three different VPR backbone networks. The results demonstrate that our proposed training paradigm significantly improves VPR performance by fully utilizing existing data, outperforming other training approaches. We further validated the effectiveness of our approach on self-recorded indoor and outdoor datasets, consistently demonstrating superior results. Our dataset and code have been released at \\href{https://github.com/nubot-nudt/UGNA-VPR}{https://github.com/nubot-nudt/UGNA-VPR}.",
+      "arxiv_id": "2503.21338",
+      "pdf_url": "https://arxiv.org/pdf/2503.21338",
+      "author_comment": "Accepted to IEEE Robotics and Automation Letters (RA-L)",
+      "arxiv_updated_at": "2025-03-27T10:14:46Z",
+      "publication_date_basis": "Crossref出版社登记出版日期；日/月未知时保留原精度",
       "registry_created_at": "2025-03-28T02:08:12Z",
       "registry_updated_at": "2025-03-28T02:08:13Z",
       "registry_registered_at": "2025-03-28T02:08:13Z",
@@ -165315,7 +165493,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2025.3555937",
-          "verified_at": "2026-12-16T01:30:45+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "arXiv author manuscript",
@@ -166811,12 +166989,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i3.32331",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32331/34486",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i3.32331",
-      "verified_at": "2026-12-04T06:44:47+08:00",
+      "verified_at": "2026-12-26T13:23:04+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i3.32331",
-          "verified_at": "2026-12-04T06:44:47+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -167127,7 +167305,7 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i12.33387",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/33387/35542",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i12.33387",
-      "verified_at": "2026-12-10T19:59:11+08:00",
+      "verified_at": "2026-12-26T13:22:32+08:00",
       "source_records": [
         {
           "name": "DataCite arXiv DOI registry",
@@ -167137,7 +167315,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i12.33387",
-          "verified_at": "2026-12-10T19:59:11+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "arXiv",
@@ -168637,12 +168815,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i5.32535",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32535/34690",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i5.32535",
-      "verified_at": "2026-12-24T13:37:38+08:00",
+      "verified_at": "2026-12-26T13:23:04+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i5.32535",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -169011,7 +169189,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i10.33098",
-          "verified_at": "2026-12-20T12:29:06+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "AAAI official abstract",
@@ -171354,7 +171532,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i14.33617",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         },
         {
           "name": "AAAI official abstract",
@@ -172063,12 +172241,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i5.32537",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32537/34692",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i5.32537",
-      "verified_at": "2026-12-20T12:29:06+08:00",
+      "verified_at": "2026-12-26T13:22:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i5.32537",
-          "verified_at": "2026-12-20T12:29:06+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -172992,12 +173170,12 @@
       "source_url": "https://doi.org/10.1609/aaai.v39i10.33178",
       "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/33178/35333",
       "evidence_url": "https://api.crossref.org/works/10.1609%2Faaai.v39i10.33178",
-      "verified_at": "2026-12-04T19:59:46+08:00",
+      "verified_at": "2026-12-26T13:23:04+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1609/aaai.v39i10.33178",
-          "verified_at": "2026-12-04T19:59:46+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -181597,7 +181775,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/lra.2024.3498779",
-          "verified_at": "2026-12-24T13:37:49+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "arXiv author manuscript",
@@ -181821,7 +181999,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tpami.2024.3462938",
-          "verified_at": "2026-12-24T13:38:11+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "原始摘要核验",
@@ -184044,7 +184222,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2025.3629047",
-          "verified_at": "2026-12-24T13:38:11+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "原始摘要核验",
@@ -185200,7 +185378,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2024.3522155",
-          "verified_at": "2026-12-20T12:29:11+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "arXiv author manuscript",
@@ -188231,7 +188409,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3577026",
-          "verified_at": "2026-12-24T13:37:49+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         },
         {
           "name": "IEEE RAS official article abstract",
@@ -191420,7 +191598,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3619051",
-          "verified_at": "2026-12-20T12:29:11+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "Author manuscript on arXiv",
@@ -196658,7 +196836,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3582809",
-          "verified_at": "2026-12-20T12:29:11+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "arXiv author manuscript",
@@ -197590,7 +197768,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2024.3502198",
-          "verified_at": "2026-12-24T13:37:38+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         }
       ],
       "review_status": "included",
@@ -197811,7 +197989,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3584544",
-          "verified_at": "2026-12-04T06:44:40+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "IEEE Xplore official abstract",
@@ -199174,10 +199352,10 @@
       "year": 2025,
       "summary_status": "pending",
       "publication_date_basis": "source-metadata",
-      "publication_date_note": "",
-      "summary_zh": "",
       "earliest_known_date": "2025",
-      "catalogue_year": 2025
+      "catalogue_year": 2025,
+      "publication_date_note": "",
+      "summary_zh": ""
     },
     {
       "title": "Deep Gaussian from Motion: Exploring 3D Geometric Foundation Models for Gaussian Splatting",
@@ -199853,7 +200031,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2024.3521856",
-          "verified_at": "2026-12-01T01:44:24+08:00"
+          "verified_at": "2026-12-26T13:23:04+08:00"
         },
         {
           "name": "Author manuscript on arXiv",
@@ -200138,7 +200316,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2025.3597041",
-          "verified_at": "2026-12-03T03:03:24+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "PubMed / publisher-deposited abstract",
@@ -201643,12 +201821,12 @@
       "doi": "10.1109/tip.2025.3540586",
       "source_url": "https://doi.org/10.1109/tip.2025.3540586",
       "evidence_url": "https://api.crossref.org/works/10.1109%2Ftip.2025.3540586",
-      "verified_at": "2026-12-20T12:29:11+08:00",
+      "verified_at": "2026-12-26T13:22:32+08:00",
       "source_records": [
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tip.2025.3540586",
-          "verified_at": "2026-12-20T12:29:11+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         }
       ],
       "review_status": "source-confirmed",
@@ -202004,7 +202182,7 @@
         {
           "name": "Crossref",
           "url": "https://doi.org/10.1109/tro.2025.3539171",
-          "verified_at": "2026-12-22T14:10:20+08:00"
+          "verified_at": "2026-12-26T13:22:32+08:00"
         },
         {
           "name": "Author manuscript on arXiv",
@@ -206063,19 +206241,19 @@
   ],
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-24T13:39:34+08:00",
+    "generated_at": "2026-12-26T13:24:38+08:00",
     "last_successful_update": null,
     "coverage_start": "2025-01-01",
-    "coverage_end": "2026-12-24",
+    "coverage_end": "2026-12-26",
     "collection_status": "partial",
     "coverage_complete": false,
     "coverage_note": "关键词检索、元数据缺失及来源可用性会影响召回；本库不承诺穷尽所有相关论文。主题匹配且有录用证据的论文可收录为已录用，分别标注官方确认或作者声明；未录用 arXiv 候选仍须审阅。",
-    "total_papers": 2867,
-    "candidate_count": 495,
+    "total_papers": 2870,
+    "candidate_count": 135,
     "summary_counts": {
       "reviewed": 775,
       "generated": 820,
-      "pending": 1272
+      "pending": 1275
     },
     "summary_errors": [],
     "schedule": {
@@ -206083,7 +206261,7 @@
       "timezone": "Asia/Shanghai",
       "interval_days": 2,
       "at": "08:00",
-      "next_planned_at": "2026-12-26T08:00:00+08:00",
+      "next_planned_at": "2026-12-28T08:00:00+08:00",
       "note": "GitHub Actions may start later than the planned time."
     },
     "source_scope": [
@@ -206117,7 +206295,7 @@
     "venue_watchlist_note": "关注列表不等于完整覆盖；以各来源实际状态为准，未检索到的会议、元数据变体和迟到数据仍需交叉核验。",
     "filters": {
       "since": "2025-01-01",
-      "until": "2026-12-24",
+      "until": "2026-12-26",
       "lookback_days": 45
     },
     "screening": {
@@ -206133,7 +206311,7 @@
       "screening_reserved_seconds": 0
     },
     "publication_counts": {
-      "published": 2257,
+      "published": 2260,
       "accepted": 609,
       "preprint": 1
     },
@@ -206142,7 +206320,7 @@
       2026
     ],
     "catalogue_year_rule": "已录用论文有明确录用年份时按录用年份收录；其余按论文现有年份收录。仅保留2025、2026年，不改写原始公开日期。",
-    "scope_excluded_count": 10,
+    "scope_excluded_count": 4,
     "preprint_count": 72,
     "collection_runtime": "github-actions-public-runner"
   },
@@ -206150,16 +206328,16 @@
     {
       "name": "datacite",
       "status": "incomplete",
-      "last_attempt": "2026-12-24T13:35:54+08:00",
+      "last_attempt": "2026-12-26T13:19:50+08:00",
       "last_success": "2026-12-22T14:09:36+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-12-22",
       "query_start": "2026-11-07",
-      "records_found": 461,
+      "records_found": 73,
       "query_changed": false,
-      "pages_fetched": 12,
       "backfill_complete": true,
-      "message": "Page budget reached; saved cursors will resume on the next run.",
+      "pages_fetched": 6,
+      "message": "Source time budget reached; saved progress will resume on the next run.",
       "coverage_scope": "arxiv-registered-doi-metadata-keyword-search",
       "history_supported": true,
       "discovery_dates": "DataCite updated/created; paper dates retain repository metadata precision",
@@ -206168,10 +206346,10 @@
     {
       "name": "arxiv-rss",
       "status": "ok",
-      "last_attempt": "2026-12-24T13:37:00+08:00",
-      "last_success": "2026-12-24T13:37:06+08:00",
-      "coverage_start": "2026-12-24",
-      "coverage_end": "2026-12-24",
+      "last_attempt": "2026-12-26T13:21:23+08:00",
+      "last_success": "2026-12-26T13:21:29+08:00",
+      "coverage_start": "2026-12-26",
+      "coverage_end": "2026-12-26",
       "query_start": "2025-01-01",
       "records_found": 0,
       "query_changed": false,
@@ -206183,10 +206361,10 @@
         {
           "feed": "cs.CV",
           "source_url": "https://rss.arxiv.org/rss/cs.CV",
-          "last_attempt": "2026-12-24T13:37:00+08:00",
-          "last_success": "2026-12-24T13:37:00+08:00",
-          "feed_date": "2026-12-24",
-          "last_build_date": "Thu, 24 Dec 2026 05:00:00 +0000",
+          "last_attempt": "2026-12-26T13:21:23+08:00",
+          "last_success": "2026-12-26T13:21:23+08:00",
+          "feed_date": "2026-12-26",
+          "last_build_date": "Sat, 26 Dec 2026 05:00:00 +0000",
           "entries": 0,
           "new": 0,
           "cross": 0,
@@ -206198,10 +206376,10 @@
         {
           "feed": "cs.RO",
           "source_url": "https://rss.arxiv.org/rss/cs.RO",
-          "last_attempt": "2026-12-24T13:37:00+08:00",
-          "last_success": "2026-12-24T13:37:03+08:00",
-          "feed_date": "2026-12-24",
-          "last_build_date": "Thu, 24 Dec 2026 05:00:01 +0000",
+          "last_attempt": "2026-12-26T13:21:23+08:00",
+          "last_success": "2026-12-26T13:21:26+08:00",
+          "feed_date": "2026-12-26",
+          "last_build_date": "Sat, 26 Dec 2026 05:00:00 +0000",
           "entries": 0,
           "new": 0,
           "cross": 0,
@@ -206213,10 +206391,10 @@
         {
           "feed": "cs.LG",
           "source_url": "https://rss.arxiv.org/rss/cs.LG",
-          "last_attempt": "2026-12-24T13:37:03+08:00",
-          "last_success": "2026-12-24T13:37:06+08:00",
-          "feed_date": "2026-12-24",
-          "last_build_date": "Thu, 24 Dec 2026 05:00:00 +0000",
+          "last_attempt": "2026-12-26T13:21:26+08:00",
+          "last_success": "2026-12-26T13:21:29+08:00",
+          "feed_date": "2026-12-26",
+          "last_build_date": "Sat, 26 Dec 2026 05:00:00 +0000",
           "entries": 0,
           "new": 0,
           "cross": 0,
@@ -206231,7 +206409,7 @@
     {
       "name": "arxiv",
       "status": "error",
-      "last_attempt": "2026-12-24T13:37:06+08:00",
+      "last_attempt": "2026-12-26T13:21:29+08:00",
       "last_success": "2026-11-29T22:43:38+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-11-29",
@@ -206244,12 +206422,12 @@
     {
       "name": "crossref",
       "status": "incomplete",
-      "last_attempt": "2026-12-24T13:37:34+08:00",
+      "last_attempt": "2026-12-26T13:22:21+08:00",
       "last_success": "2026-11-30T13:00:39+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-11-30",
       "query_start": "2025-01-01",
-      "records_found": 109,
+      "records_found": 123,
       "query_changed": false,
       "pages_fetched": 12,
       "backfill_complete": false,
@@ -206257,14 +206435,64 @@
     },
     {
       "name": "cvf",
-      "status": "incomplete",
-      "last_attempt": "2026-12-24T13:38:42+08:00",
+      "status": "error",
+      "last_attempt": "2026-12-26T13:23:44+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
       "query_start": "2025-01-01",
-      "records_found": 1,
+      "records_found": 0,
       "query_changed": false,
+      "errors": [
+        {
+          "source_url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Towards_Robust_Vision_Transformers_Path_Dependency_Analysis_and_a_Simple_CVPR_2026_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_DiffFNO_Diffusion_Fourier_Neural_Operator_CVPR_2025_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Chen_VisRL_Intention-Driven_Visual_Perception_via_Reinforced_Reasoning_ICCV_2025_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_First_Frame_Is_the_Place_to_Go_for_Video_Content_CVPR_2026_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Huang_CAP-Net_A_Unified_Network_for_6D_Pose_and_Size_Estimation_CVPR_2025_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ota_PINO_Person-Interaction_Noise_Optimization_for_Long-Duration_and_Customizable_Motion_Generation_ICCV_2025_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_High-Quality_and_Efficient_Turbulence_Mitigation_with_Events_CVPR_2026_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Pippi_Zero-Shot_Styled_Text_Image_Generation_but_Make_It_Autoregressive_CVPR_2025_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Gao_MagicDrive-V2_High-Resolution_Long_Video_Generation_for_Autonomous_Driving_with_Adaptive_ICCV_2025_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_HeroGS_Hierarchical_Guidance_for_Robust_3D_Gaussian_Splatting_under_Sparse_CVPR_2026_paper.html",
+          "error": "HTTPError"
+        },
+        {
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Song_Dont_Shake_the_Wheel_Momentum-Aware_Planning_in_End-to-End_Autonomous_Driving_CVPR_2025_paper.html",
+          "error": "HTTPError"
+        }
+      ],
       "pages_fetched": 12,
       "backfill_complete": false,
       "message": "Page budget reached; saved cursors will resume on the next run."
@@ -206272,7 +206500,7 @@
     {
       "name": "pmlr",
       "status": "error",
-      "last_attempt": "2026-12-24T13:38:57+08:00",
+      "last_attempt": "2026-12-26T13:23:56+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
@@ -206285,14 +206513,14 @@
           "error": "ValueError: Missing or mismatched official publication metadata: https://proceedings.mlr.press/v267/ma25k.html"
         }
       ],
-      "pages_fetched": 3,
+      "pages_fetched": 10,
       "backfill_complete": false,
       "message": "Page budget reached; saved cursors will resume on the next run."
     },
     {
       "name": "neurips",
       "status": "incomplete",
-      "last_attempt": "2026-12-24T13:39:02+08:00",
+      "last_attempt": "2026-12-26T13:24:06+08:00",
       "last_success": null,
       "coverage_start": "2025-01-01",
       "coverage_end": "2025-01-01",
@@ -206306,7 +206534,7 @@
     {
       "name": "iclr",
       "status": "incomplete",
-      "last_attempt": "2026-12-24T13:39:15+08:00",
+      "last_attempt": "2026-12-26T13:24:19+08:00",
       "last_success": "2026-11-30T13:01:37+08:00",
       "coverage_start": "2025-01-01",
       "coverage_end": "2026-11-30",
